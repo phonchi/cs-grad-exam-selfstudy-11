@@ -514,7 +514,7 @@ body[class*="page-school-"] .table-scroll, .page-schools .table-scroll { overflo
 .mine-card { background: var(--card); border: 2px solid var(--accent); border-radius: 10px; overflow: hidden; }
 .mine-card > summary { cursor: pointer; padding: .9rem 1rem; font-weight: 700; display: flex; gap: .6rem; align-items: flex-start; min-height: 2.75rem; list-style: none; }
 .mine-card > summary::-webkit-details-marker { display: none; }
-.mine-card > summary::after { content: "翻牌"; margin-left: auto; flex: none; font-size: .75rem; color: var(--accent); align-self: center; }
+.mine-card > summary::after { content: "看解法"; margin-left: auto; flex: none; font-size: .75rem; color: var(--accent); align-self: center; }
 .mine-card[open] > summary::after { content: "收起"; }
 .mine-badge { background: var(--accent); }
 .mine-card p { margin: 0; padding: .8rem 1rem; background: #fbeeea; }
@@ -1114,7 +1114,7 @@ function el(tag, value, className) {
 }
 
 (() => {
-  // 攻略頁：捷運圖的過關勾選（進度只存在本機）。
+  // 攻略頁：建議攻略順序的過關勾選（進度只存在本機）。
   const boxes = [...document.querySelectorAll('[data-guide-key]')];
   if (!boxes.length) return;
   const key = 'cs-grad-exam:guide-v1';
@@ -1139,11 +1139,11 @@ function el(tag, value, className) {
     const next = boxes.find(box => !box.checked);
     if (!cta) return;
     if (!next) {
-      cta.textContent = bossHere ? '全線點亮！去挑戰 Boss →' : '全線點亮！再複習一輪 ↺';
+      cta.textContent = bossHere ? '全部完成！去挑戰 Boss →' : '全部完成！再複習一輪 ↺';
       cta.href = bossHere ? '#boss' : '#route';
     } else if (lit) {
       const card = next.closest('.stop-card');
-      cta.textContent = `接著練：第 ${card.dataset.stop} 站 →`;
+      cta.textContent = `接著練：第 ${card.dataset.stop} 步 →`;
       cta.href = `#${card.id}`;
     } else {
       cta.textContent = '出發，開始主線 ↓';
@@ -1151,7 +1151,7 @@ function el(tag, value, className) {
     }
     if (mini) {
       mini.hidden = !lit;
-      mini.textContent = `已點亮 ${lit}／${boxes.length} 站`;
+      mini.textContent = `已完成 ${lit}／${boxes.length} 步`;
     }
   }
 
