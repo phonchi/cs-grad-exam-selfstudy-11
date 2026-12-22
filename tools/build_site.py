@@ -602,7 +602,9 @@ def main():
             school_choices="".join(f'<label><input type="checkbox" value="{key}">{escape(name)}</label>'
                                    for key, name in schools.items()),
             css=css + ("\n" + asset(page_css) if page_css else ""), body=body, data=embedded({
-                "schools": schools, "subjects": subjects, "short": short, "offered": offered, **data,
+                "schools": schools, "subjects": subjects, "short": short, "offered": offered,
+                "progressSite": "11",  # 步驟勾選與八校站分開存（同網域共用 localStorage，見 shared.js）
+                **data,
             }), script=common + "\n" + script,
         )
         temporary = TMP / f"{page}.html"
