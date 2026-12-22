@@ -422,6 +422,224 @@ body[class*="page-school-"] .table-scroll, .page-schools .table-scroll { overflo
 }
 .school-template-content .school-chart { margin-block: .65rem; }
 
+/* ===== 攻略頁（GUIDE_BRIEF） ===== */
+.guide-switch { align-items: center; }
+.switch-more > summary { cursor: pointer; padding: .45rem .7rem; border: 1px solid var(--card-border); border-radius: 6px; background: var(--card); list-style: none; min-height: 2.75rem; display: flex; align-items: center; }
+.switch-more > summary::-webkit-details-marker { display: none; }
+.switch-more > summary::after { content: " ▾"; color: var(--muted); }
+.switch-more[open] > div { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem; }
+.tier-chip { display: inline-block; font: 700 .72rem/1 var(--sans); padding: .28rem .5rem; border-radius: 999px; margin-left: .4rem; vertical-align: .12em; color: #fff; white-space: nowrap; }
+.tier-must { background: var(--accent); }
+.tier-often { background: var(--accent2); }
+.tier-sometimes { background: var(--accent3); }
+.guide-hero { position: relative; margin: 0 0 2.2rem; padding: clamp(1.2rem, 3vw, 2rem); border: 2px solid var(--accent2); box-shadow: 6px 6px 0 var(--accent2); }
+.guide-kicker { margin: 0 0 .3rem; font: 700 .85rem/1.4 var(--sans); letter-spacing: .08em; color: var(--accent); }
+.guide-persona { font: 700 clamp(1.25rem, 3.2vw, 1.75rem)/1.5 var(--serif); color: var(--ink); margin-bottom: .7rem; }
+.guide-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1.1rem; }
+.guide-tags span { border: 1.5px solid var(--ink); border-radius: 4px; padding: .15rem .55rem; font-size: .85rem; font-weight: 700; background: var(--paper); }
+.guide-h { font-size: 1.05rem; margin: 0 0 .5rem; color: var(--accent2); }
+.guide-quests { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .55rem; }
+.guide-quests li { display: grid; grid-template-columns: auto 1fr; gap: .2rem .8rem; align-items: start; padding: .65rem .8rem; border-radius: 8px; background: var(--paper); }
+.quest-no { font: 900 .9rem/1.6 var(--serif); color: #fff; background: var(--ink); border-radius: 5px; padding: .1rem .5rem; white-space: nowrap; }
+.quest-body strong { font-size: 1.02rem; }
+.quest-move { display: block; color: var(--ink); }
+.guide-exam { display: flex; gap: .6rem; align-items: baseline; margin: 0 0 1rem; }
+.guide-exam > span { flex: none; font-weight: 900; color: var(--accent); }
+.guide-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+.btn-go { background: var(--accent); color: #fff !important; border-color: var(--accent); font-weight: 700; min-height: 2.75rem; padding: .55rem 1.1rem; display: inline-flex; align-items: center; }
+.btn-go:hover { background: var(--accent2); border-color: var(--accent2); }
+.guide-progress-mini { font-weight: 700; color: var(--accent3); }
+.guide-legend { margin: .9rem 0 0; font-size: .8rem; color: var(--muted); }
+.guide-legend .tier-chip { margin: 0 .25rem 0 0; }
+.section-lead { color: var(--muted); }
+.metro-progress { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; font-weight: 700; }
+.metro-progress strong { font-size: 1.4rem; color: var(--accent3); }
+.metro-tip { font-weight: 400; color: var(--muted); font-size: .88rem; }
+.metro-scroll { overflow-x: auto; margin: .4rem 0 1.4rem; padding: .3rem 0 .6rem; }
+.metro-line { list-style: none; margin: 0; padding: 0; display: flex; min-width: max-content; width: 100%; }
+.metro-stop { position: relative; flex: 1 0 6.4rem; text-align: center; }
+.metro-stop::before { content: ""; position: absolute; top: 1.05rem; left: 0; right: 0; height: 6px; background: var(--accent2); }
+.metro-stop:first-child::before { left: 50%; }
+.metro-stop:last-child::before { right: 50%; }
+.metro-stop a { position: relative; display: flex; flex-direction: column; align-items: center; gap: .35rem; text-decoration: none; color: var(--ink); padding: 0 .2rem; min-height: 2.75rem; }
+.metro-dot { width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--card); border: 5px solid var(--muted); display: grid; place-items: center; font: 900 .9rem/1 var(--sans); transition: transform .2s ease, background .2s ease; }
+.metro-stop.stop-must .metro-dot { border-color: var(--accent); }
+.metro-stop.stop-often .metro-dot { border-color: var(--accent2); }
+.metro-stop.stop-sometimes .metro-dot { border-color: var(--accent3); }
+.metro-stop.is-done .metro-dot { background: var(--accent3); border-color: var(--accent3); color: #fff; transform: scale(1.08); }
+.metro-stop.is-done .metro-dot::after { content: "✓"; }
+.metro-stop a:hover .metro-dot { transform: scale(1.12); }
+.metro-name { font-size: .86rem; font-weight: 700; line-height: 1.35; }
+.stop-cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.stop-card { position: relative; margin: 0; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .2rem; }
+.stop-card header { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; }
+.stop-card h3 { margin: 0; color: var(--ink); }
+.stop-no { font: 900 .8rem/1.6 var(--sans); color: #fff; background: var(--accent2); border-radius: 4px; padding: 0 .45rem; }
+.stop-stamp { position: absolute; top: .8rem; right: .8rem; transform: rotate(-12deg) scale(.6); opacity: 0; border: 3px solid var(--accent3); color: var(--accent3); font: 900 1rem/1 var(--serif); padding: .3rem .5rem; border-radius: 6px; transition: opacity .25s ease, transform .25s ease; pointer-events: none; }
+.stop-card.is-done { border-color: var(--accent3); }
+.stop-card.is-done .stop-stamp { opacity: .9; transform: rotate(-12deg) scale(1); }
+.stop-topics { list-style: none; padding: 0; margin: .3rem 0 .4rem; display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .9rem; }
+.stop-topics .tier-chip { margin-left: .3rem; }
+.practice-links { display: flex; flex-wrap: wrap; gap: .4rem; margin: .3rem 0 .6rem; }
+.practice-link { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .3rem .75rem; border: 1px solid var(--card-border); border-radius: 999px; background: var(--paper); text-decoration: none; font-size: .88rem; font-weight: 600; }
+.practice-link.is-q { border-color: var(--accent2); color: var(--accent2); }
+.practice-link:hover { background: var(--card); }
+.stop-check { margin-top: auto; display: flex; gap: .6rem; align-items: flex-start; padding: .65rem .75rem; border: 1.5px dashed var(--accent3); border-radius: 8px; cursor: pointer; }
+.stop-check input { width: 1.4rem; height: 1.4rem; margin-top: .2rem; accent-color: var(--accent3); flex: none; }
+.stop-check strong { display: block; color: var(--accent3); font-size: .85rem; }
+.basis-link { align-self: flex-end; font-size: .78rem; color: var(--muted); margin-top: .3rem; display: inline-flex; gap: .45rem; }
+.basis-link a { color: var(--muted); }
+.guide-hero .basis-link { display: flex; justify-content: flex-end; }
+.move-grid { display: grid; gap: .7rem; }
+.move-card { margin: 0; padding: 0; }
+.move-card > summary { cursor: pointer; padding: .85rem 1rem; font-weight: 700; display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; }
+.move-card[open] > summary { border-bottom: 1px solid var(--card-border); }
+.move-badge, .mine-badge { flex: none; font: 900 .75rem/1 var(--sans); padding: .3rem .45rem; border-radius: 4px; color: #fff; background: var(--accent2); }
+.move-steps { display: grid; grid-template-columns: auto 1fr; gap: .45rem .9rem; margin: .8rem 1rem; }
+.move-steps dt { font-weight: 900; color: var(--accent2); white-space: nowrap; }
+.move-steps dd { margin: 0; }
+.move-card .practice-links, .move-card .basis-link { margin-inline: 1rem; }
+.move-card .basis-link { display: block; text-align: right; margin-bottom: .7rem; }
+.boss-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.boss-card { background: var(--ink); color: var(--paper); border-radius: 10px; padding: 1.2rem 1.3rem; box-shadow: 0 6px 0 var(--accent); }
+.boss-card h3 { color: #fff; margin: .1rem 0 .6rem; }
+.boss-card a { color: #ffd9a8; }
+.boss-label { margin: 0; font: 900 .8rem/1 var(--mono); letter-spacing: .3em; color: var(--accent); background: var(--paper); display: inline-block; padding: .25rem .5rem; border-radius: 3px; }
+.boss-steps { padding-left: 1.3rem; }
+.boss-hint { margin: .6rem 0; }
+.boss-hint > summary { cursor: pointer; font-weight: 700; color: #ffd9a8; min-height: 2.75rem; display: flex; align-items: center; }
+.boss-card .practice-link { background: transparent; border-color: #ffd9a8; color: #ffd9a8; }
+.boss-card .basis-link { display: block; text-align: right; color: #c9c4b8; }
+.mine-grid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.mine-card { background: var(--card); border: 2px solid var(--accent); border-radius: 10px; overflow: hidden; }
+.mine-card > summary { cursor: pointer; padding: .9rem 1rem; font-weight: 700; display: flex; gap: .6rem; align-items: flex-start; min-height: 2.75rem; list-style: none; }
+.mine-card > summary::-webkit-details-marker { display: none; }
+.mine-card > summary::after { content: "翻牌"; margin-left: auto; flex: none; font-size: .75rem; color: var(--accent); align-self: center; }
+.mine-card[open] > summary::after { content: "收起"; }
+.mine-badge { background: var(--accent); }
+.mine-card p { margin: 0; padding: .8rem 1rem; background: #fbeeea; }
+.mine-card p strong { display: block; color: var(--accent); font-size: .85rem; }
+.mine-card .basis-link { display: block; text-align: right; padding: 0 1rem .6rem; background: #fbeeea; }
+.exam-flow { list-style: none; padding: 0; margin: 0; display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); counter-reset: flow; }
+.exam-flow li { position: relative; padding: 1rem 1rem .8rem; border-top: 5px solid var(--accent2); background: var(--card); border-radius: 0 0 8px 8px; counter-increment: flow; display: flex; flex-direction: column; }
+.exam-flow li::before { content: counter(flow); position: absolute; top: -1.05rem; left: .9rem; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--accent2); color: #fff; display: grid; place-items: center; font: 900 .9rem/1 var(--sans); }
+.flow-name { font: 700 1.05rem/1.5 var(--serif); margin: .3rem 0 .3rem; }
+.exam-flow p { margin: 0; }
+.together { max-width: 48rem; }
+.appendix > summary { cursor: pointer; font: 700 1.1rem/1.5 var(--serif); padding: .8rem 1rem; border: 1px dashed var(--card-border); border-radius: 8px; background: var(--card); min-height: 2.75rem; }
+.appendix-body { padding-top: 1rem; }
+.evidence-list { padding-left: 1.3rem; }
+.evidence-list li { margin-bottom: .9rem; }
+.evidence-list li:target { background: #fff6d8; }
+@media (max-width: 600px) {
+  .guide-hero { box-shadow: 4px 4px 0 var(--accent2); }
+  .metro-stop { flex-basis: 5.4rem; }
+  .move-steps { grid-template-columns: 1fr; }
+  .move-steps dt { margin-top: .3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .metro-dot, .stop-stamp { transition: none; }
+}
+.boss-card .basis-link a { color: #c9c4b8; }
+.move-card .basis-link, .mine-card .basis-link, .boss-card .basis-link { display: flex; justify-content: flex-end; gap: .45rem; }
+/* 認識學校、風格分析 */
+.paper-cards { list-style: none; padding: 0; margin: 0 0 1.2rem; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.paper-card { display: flex; flex-direction: column; gap: .25rem; padding: .85rem 1rem; border-radius: 8px; background: var(--paper); border-top: 4px solid var(--accent2); }
+.paper-card strong { font: 700 1.05rem/1.4 var(--serif); }
+.paper-subjects { font-size: .8rem; font-weight: 700; color: var(--accent2); }
+.guide-visuals { display: grid; gap: 1rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.guide-figure { margin: 0; }
+.guide-figure figcaption { font: 700 .95rem/1.4 var(--serif); color: var(--accent2); margin-bottom: .45rem; }
+.weight-bars { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+.weight-bars li { display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; gap: .6rem; font-size: .85rem; }
+.weight-track { height: .75rem; background: var(--paper); border-radius: 999px; overflow: hidden; }
+.weight-fill { display: block; height: 100%; background: linear-gradient(90deg, var(--accent2), #4f63a8); border-radius: 999px; }
+.feel-bar { display: flex; border-radius: 8px; overflow: hidden; min-height: 2.6rem; font-size: .82rem; font-weight: 700; color: #fff; }
+.feel-seg { display: flex; align-items: center; justify-content: center; padding: 0 .4rem; flex-basis: 0; text-align: center; line-height: 1.25; min-width: 3.2rem; }
+.feel-0 { background: var(--accent2); }
+.feel-1 { background: var(--accent3); }
+.feel-2 { background: var(--accent); }
+.style-points { padding-left: 1.2rem; display: grid; gap: .55rem; margin: 0 0 1.2rem; }
+.style-points li::marker { color: var(--accent); }
+.style-points .basis-link { margin-left: .5rem; }
+.love-box { padding: .9rem 1rem; border-radius: 10px; background: var(--card); border: 1px solid var(--card-border); margin-bottom: 1rem; }
+.love-chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.love-chip { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .3rem .85rem; border-radius: 999px; background: #fbeeea; color: var(--accent); font-weight: 700; text-decoration: none; border: 1.5px solid var(--accent); }
+.love-chip:hover { background: var(--accent); color: #fff; }
+.recent-note { display: flex; gap: .6rem; align-items: baseline; flex-wrap: wrap; }
+.recent-note > span:first-child { font-weight: 900; color: var(--accent3); }
+.guide-plan { padding: clamp(1rem, 3vw, 1.6rem); border: 2px solid var(--accent); box-shadow: 5px 5px 0 var(--accent); }
+.guide-plan .basis-link { display: flex; justify-content: flex-end; }
+.style-head { display: block; color: var(--accent2); }
+/* 像素 Boss */
+.hero-top { display: grid; grid-template-columns: 1fr auto; gap: 1rem 1.6rem; align-items: start; margin-bottom: .4rem; }
+.boss-panel { width: 11.5rem; padding: .8rem .8rem .7rem; border-radius: 10px; background: var(--ink); color: var(--paper); text-align: center; box-shadow: 4px 4px 0 var(--accent); }
+.boss-sprite { width: 7.5rem; margin: 0 auto .3rem; animation: boss-bob 1.2s steps(2) infinite; image-rendering: pixelated; }
+.pixel-boss { display: block; width: 100%; height: auto; }
+.boss-name { margin: 0; font: 700 .95rem/1.35 var(--serif); color: #fff; }
+.boss-name span { display: block; font: 900 .65rem/1.4 var(--mono); letter-spacing: .3em; color: #ffb3a8; }
+.boss-hp { display: flex; align-items: center; gap: .35rem; margin: .4rem 0 .2rem; font: 900 .65rem/1 var(--mono); color: #ffb3a8; }
+.boss-hp i { flex: 1; height: .55rem; border: 2px solid #ffb3a8; background: repeating-linear-gradient(90deg, #e74c3c 0 .45rem, transparent .45rem .55rem); }
+.boss-line { margin: .45rem 0 0; font-size: .82rem; line-height: 1.5; color: #f3ead8; text-align: left; position: relative; padding: .45rem .55rem; background: rgba(255,255,255,.08); border-radius: 6px; }
+@keyframes boss-bob { 0% { transform: translateY(0); } 100% { transform: translateY(-4px); } }
+@media (max-width: 600px) {
+  .hero-top { grid-template-columns: 1fr; }
+  .boss-panel { width: 100%; display: grid; grid-template-columns: 5rem 1fr; gap: .2rem .8rem; text-align: left; align-items: center; }
+  .boss-sprite { width: 5rem; grid-row: span 3; margin: 0; }
+  .boss-line { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { .boss-sprite { animation: none; } }
+/* 雷達圖與首屏排版 */
+.feel-figure { margin-top: 1rem; max-width: 34rem; }
+.hero-body { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 1rem 1.6rem; align-items: start; margin-top: 1rem; }
+.hero-body .paper-cards { grid-template-columns: 1fr; }
+.hero-body .guide-visuals { display: block; }
+.radar { display: block; width: 100%; max-width: 20rem; height: auto; margin: 0 auto; overflow: visible; }
+.radar-ring { fill: none; stroke: var(--rule, #d8d0c0); stroke-width: 1; }
+.radar-ring:last-of-type { stroke-width: 1.5; }
+.radar-spoke { stroke: var(--rule, #d8d0c0); stroke-width: 1; }
+.radar-shape { fill: rgba(192, 57, 43, .22); stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
+.radar-dot { fill: var(--accent); stroke: #fff; stroke-width: 1.5; }
+.radar-label { font: 700 13px/1 var(--sans, sans-serif); fill: var(--ink); }
+.radar-figure .small { text-align: center; }
+@media (max-width: 760px) { .hero-body { grid-template-columns: 1fr; } }
+/* 選校導覽 */
+.pick-intro { margin-bottom: 1.4rem; }
+.pick-lead { font: 700 clamp(1.1rem, 2.4vw, 1.4rem)/1.6 var(--serif); margin: 0 0 1rem; }
+.prep-filter { border: 2px solid var(--accent2); border-radius: 12px; padding: .8rem 1rem 1rem; background: var(--card); margin: 0; }
+.prep-filter legend { padding: 0 .4rem; font-weight: 900; color: var(--accent2); }
+.prep-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .4rem; }
+.prep-chip { position: relative; }
+.prep-chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.prep-chip span { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .3rem .9rem; border-radius: 999px; border: 1.5px solid var(--accent2); color: var(--accent2); font-weight: 700; background: var(--paper); }
+.prep-chip input:checked + span { background: var(--accent2); color: #fff; }
+.prep-chip input:checked + span::before { content: "✓ "; }
+.prep-chip input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+.pick-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.pick-card { display: flex; flex-direction: column; gap: .55rem; padding: 1.1rem 1.1rem 1rem; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--accent2); transition: transform .15s, box-shadow .15s; }
+.pick-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--accent); }
+.pick-head { display: flex; gap: .8rem; align-items: center; }
+.pick-sprite { width: 3.6rem; flex: none; padding: .3rem; border-radius: 8px; background: var(--ink); animation: boss-bob 1.2s steps(2) infinite; }
+.pick-head h2 { margin: 0; font-size: 1.45rem; }
+.pick-boss { margin: 0; font-weight: 700; color: var(--accent); font-size: .9rem; }
+.pick-boss span { font: 900 .62rem/1 var(--mono); letter-spacing: .25em; margin-right: .4rem; color: var(--muted, #777); }
+.pick-persona { margin: 0; line-height: 1.65; }
+.pick-subjects { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0; }
+.pick-subjects span { font-size: .78rem; font-weight: 700; padding: .1rem .5rem; border-radius: 4px; background: var(--paper); color: var(--accent2); }
+.pick-quest { display: flex; align-items: center; gap: .45rem; flex-wrap: wrap; margin: 0; padding: .5rem .7rem; border-radius: 8px; background: var(--paper); }
+.pick-quest > span:first-child { font-size: .75rem; font-weight: 900; color: #fff; background: var(--ink); padding: .15rem .45rem; border-radius: 4px; }
+.pick-gap { margin: 0; font-weight: 700; color: var(--accent3); }
+.pick-gap.is-clear { color: var(--accent2); }
+.pick-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: .6rem; flex-wrap: wrap; padding-top: .3rem; }
+.pick-progress { font-size: .85rem; color: var(--muted, #777); font-weight: 700; }
+.pick-progress.is-lit { color: var(--accent3); }
+@media (prefers-reduced-motion: reduce) { .pick-sprite { animation: none; } .pick-card { transition: none; } }
+.pick-card .guide-tags { margin: 0; }
+.pick-subjects::before { content: "考科"; font-size: .75rem; font-weight: 900; color: var(--muted, #777); margin-right: .2rem; align-self: center; }
+#coverage { margin-top: 2rem; }
+.paper-missing { margin: .6rem 0 0; font-size: .88rem; color: var(--muted, #777); padding: .5rem .8rem; border: 1.5px dashed var(--card-border, #ccc); border-radius: 8px; }
+.pick-subjects span.minor { background: transparent; border: 1px dashed var(--card-border, #ccc); color: var(--muted, #777); font-weight: 600; }
+
 /* Keep MathJax's clipped screen-reader copy inside the formula's visible box. */
 .topic-panel mjx-assistive-mml[display="inline"] { max-width: 1px; max-height: 1px; }
 
@@ -800,6 +1018,37 @@ $$</p>
 </ul></div>
   </details>
   <div class="review-actions" data-review-id="os.sched.sched-2"></div>
+</article>
+<article class="exercise" id="q-os.sched.sched-3" data-solution-id="os.sched.sched-3">
+  <h4>排程演算法（FCFS、SJF、SRTF、RR、優先權、多層佇列）與計算</h4>
+  <p class="provenance">清大 107 學年 · 題號 2(a) · 6 分 · <a href="https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf" target="_blank" rel="noopener">原卷</a> · <a href="https://web.archive.org/web/20240509225150id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf" target="_blank" rel="noopener">備份</a></p>
+  <div class="markdown exercise-question"><p>在只有一個中央處理器（Central Processing Unit，CPU）的系統中，五個行程於時間 0 一起進入就緒佇列，初始順序為 $P_1,P_2,P_3,P_4,P_5$。其所需的 CPU 執行時間及優先權如下，優先權數字越小越優先。假設行程皆無其他阻塞，切換行程的時間忽略不計。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格"><table class="cmp-table"><thead><tr><th scope="col">行程</th><th scope="col">CPU 執行時間（毫秒）</th><th scope="col">優先權</th></tr></thead><tbody><tr><td>$P_1$</td><td>12</td><td>2</td></tr><tr><td>$P_2$</td><td>8</td><td>1</td></tr><tr><td>$P_3$</td><td>5</td><td>4</td></tr><tr><td>$P_4$</td><td>10</td><td>5</td></tr><tr><td>$P_5$</td><td>7</td><td>3</td></tr></tbody></table></div>
+<p>分別使用最短工作優先（Shortest Job First，SJF）、不可搶占式優先權排程及輪流排程（Round Robin，RR，時間片 5 毫秒），畫出完整執行過程的甘特圖，標出各區段的起訖時間。</p></div>
+  <details class="solution">
+    <summary><span class="expand-label">展開詳解</span><span class="collapse-label">收合詳解</span></summary>
+    <div class="markdown lazy-math"><h4>解答</h4><p><strong>SJF：</strong> 依所需執行時間 $5,7,8,10,12$ 由小至大排序，由於所有行程都在時間 0 抵達，順序就是 $P_3,P_5,P_2,P_4,P_1$。逐項累加執行時間即可得到各區段終點 $5,12,20,30,42$。</p>
+<p><strong>不可搶占式優先權排程：</strong> 按優先權數字 1 至 5 選取行程，依序執行 $P_2,P_1,P_5,P_3,P_4$，對應執行時間為 $8,12,7,5,10$。各終點為 $8,20,27,32,42$。</p>
+<p><strong>RR：</strong> 每次取出就緒佇列的首位行程，執行至多 5 毫秒。若執行完仍有剩餘工作，就排回佇列尾端。逐次追蹤如下。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格"><table class="cmp-table"><thead><tr><th scope="col">時間區間（毫秒）</th><th scope="col">行程</th><th scope="col">該行程剩餘時間（毫秒）</th><th scope="col">執行後的就緒佇列</th></tr></thead><tbody><tr><td>0–5</td><td>$P_1$</td><td>7</td><td>P2, P3, P4, P5, P1</td></tr><tr><td>5–10</td><td>$P_2$</td><td>3</td><td>P3, P4, P5, P1, P2</td></tr><tr><td>10–15</td><td>$P_3$</td><td>0</td><td>P4, P5, P1, P2</td></tr><tr><td>15–20</td><td>$P_4$</td><td>5</td><td>P5, P1, P2, P4</td></tr><tr><td>20–25</td><td>$P_5$</td><td>2</td><td>P1, P2, P4, P5</td></tr><tr><td>25–30</td><td>$P_1$</td><td>2</td><td>P2, P4, P5, P1</td></tr><tr><td>30–33</td><td>$P_2$</td><td>0</td><td>P4, P5, P1</td></tr><tr><td>33–38</td><td>$P_4$</td><td>0</td><td>P5, P1</td></tr><tr><td>38–40</td><td>$P_5$</td><td>0</td><td>P1</td></tr><tr><td>40–42</td><td>$P_1$</td><td>0</td><td>空</td></tr></tbody></table></div>
+<p>三種排程皆沒有閒置時間，故全部工作完成的時刻都是 $12+8+5+10+7=42$ 毫秒。</p><h4>答案</h4><p>三種甘特圖如下（時間單位為毫秒）。</p>
+<pre><code>SJF
+0    5    12   20   30   42
+| P3 | P5 | P2 | P4 | P1 |
+
+Priority
+0    8    20   27   32   42
+| P2 | P1 | P5 | P3 | P4 |
+
+RR
+0    5    10   15   20   25   30   33   38   40   42
+| P1 | P2 | P3 | P4 | P5 | P1 | P2 | P4 | P5 | P1 |</code></pre><h4>常見錯誤</h4><ul>
+<li><p>SJF 依優先權排序。SJF 應選所需執行時間最短的行程，優先權排程才看優先權數字。</p></li>
+<li><p>RR 每次都執行滿 5 毫秒。行程若提早完成，應立即換下一個行程，例如 $P_2$ 的第二次執行只需 3 毫秒。</p></li>
+<li><p>RR 把用完時間片且未完成的行程放回佇列首端。這會破壞輪流執行的順序，應放在隊尾。</p></li>
+</ul></div>
+  </details>
+  <div class="review-actions" data-review-id="os.sched.sched-3"></div>
 </article></div></div>
 </details>
 <details class="topic reading" id="os.process.process" data-topic-id="os.process.process" data-unit="os.process">
@@ -1064,6 +1313,23 @@ fork();</code></pre>
 </ul></div>
   </details>
   <div class="review-actions" data-review-id="os.memory.demand_paging-2"></div>
+</article>
+<article class="exercise" id="q-os.memory.demand_paging-3" data-solution-id="os.memory.demand_paging-3">
+  <h4>需求分頁、缺頁處理、有效存取時間、工作集與 thrashing</h4>
+  <p class="provenance">成大 113 學年 · 題號 4(1) · 5 分 · <a href="https://exam.lib.ncku.edu.tw/exam/EC24_113_1.pdf" target="_blank" rel="noopener">原卷</a></p>
+  <div class="markdown exercise-question"><p>一部採用需求分頁（demand paging）的電腦要執行加法指令 <code>ADD A, B, C</code>。該指令從直接定址的記憶體位置 $A$、$B$ 讀取數值，相加後將結果存入位置 $C$。目前指令所在的頁面已載入主記憶體。</p>
+<p>假設指令與每個運算元均不跨頁，系統在缺頁處理後會從頭重啟指令，且有足夠頁框保留這條指令所需的所有頁面直到運算完成。問這條指令最多會因缺頁而重新啟動幾次？</p></div>
+  <details class="solution">
+    <summary><span class="expand-label">展開詳解</span><span class="collapse-label">收合詳解</span></summary>
+    <div class="markdown lazy-math"><h4>解答</h4><p>最多需要三個不同的資料頁：讀取 $A$ 的頁、讀取 $B$ 的頁以及寫入 $C$ 的頁。考慮最壞情況，三處資料分屬尚未載入的不同頁面，執行過程如下。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格"><table class="cmp-table"><thead><tr><th scope="col">嘗試次序</th><th scope="col">結果</th></tr></thead><tbody><tr><td>初次執行</td><td>讀取 $A$ 缺頁，載入其頁面</td></tr><tr><td>第 1 次重啟</td><td>$A$ 已可讀取，讀取 $B$ 缺頁，載入其頁面</td></tr><tr><td>第 2 次重啟</td><td>$A$、$B$ 均可讀取，寫入 $C$ 缺頁，載入其頁面</td></tr><tr><td>第 3 次重啟</td><td>指令及三個資料頁均在記憶體，成功完成加法</td></tr></tbody></table></div>
+<p>因為頁面載入後一直保留，每一個尚未載入的資料頁最多造成一次缺頁。故重啟上界為 3，且上述情況確實達到此上界。</p><h4>答案</h4><p>最多重新啟動 $3$ 次（連同初次執行共嘗試 $4$ 次）。</p><h4>常見錯誤</h4><ul>
+<li><p>把取指令也算成缺頁，得出 4 次重啟。指令頁一開始已駐留。</p></li>
+<li><p>只計來源 $A$、$B$ 的讀取，忽略寫入 $C$ 時也可能缺頁。</p></li>
+<li><p>將初次執行計為重新啟動。只有缺頁處理後再執行才算重啟。</p></li>
+</ul></div>
+  </details>
+  <div class="review-actions" data-review-id="os.memory.demand_paging-3"></div>
 </article></div></div>
 </details>
 <details class="topic reading" id="os.storage.fs" data-topic-id="os.storage.fs" data-unit="os.storage">
@@ -1534,6 +1800,31 @@ fork();</code></pre>
 </ul></div>
   </details>
   <div class="review-actions" data-review-id="os.deadlock.deadlock-2"></div>
+</article>
+<article class="exercise" id="q-os.deadlock.deadlock-3" data-solution-id="os.deadlock.deadlock-3">
+  <h4>死結條件、預防、避免（銀行家演算法）、偵測與復原</h4>
+  <p class="provenance">清大 107 學年 · 題號 3 · 10 分 · <a href="https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf" target="_blank" rel="noopener">原卷</a> · <a href="https://web.archive.org/web/20240509225150id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf" target="_blank" rel="noopener">備份</a></p>
+  <div class="markdown exercise-question"><p>系統有 A、B、C、D 四類資源，目前尚未分配的數量依序為 $(1,5,2,0)$。下表列出五個行程已獲分配的資源（Allocation）及執行期間可能要求的最大資源量（Max），每個向量都按 A、B、C、D 排列。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格"><table class="cmp-table"><thead><tr><th scope="col">行程</th><th scope="col">Allocation</th><th scope="col">Max</th></tr></thead><tbody><tr><td>$P_0$</td><td>(0,6,3,2)</td><td>(0,6,5,2)</td></tr><tr><td>$P_1$</td><td>(0,0,1,2)</td><td>(2,0,3,2)</td></tr><tr><td>$P_2$</td><td>(0,0,1,4)</td><td>(2,6,5,6)</td></tr><tr><td>$P_3$</td><td>(1,0,0,0)</td><td>(1,7,5,0)</td></tr><tr><td>$P_4$</td><td>(1,3,5,4)</td><td>(2,3,5,7)</td></tr></tbody></table></div>
+<p>利用銀行家演算法的安全性檢查，按照 $P_0$ 至 $P_4$ 的順序循環掃描。列出各次模擬完成行程並收回其資源之後的可用資源向量，以及每輪掃描結束時的可用量。</p></div>
+  <details class="solution">
+    <summary><span class="expand-label">展開詳解</span><span class="collapse-label">收合詳解</span></summary>
+    <div class="markdown lazy-math"><h4>解答</h4><p>每個行程尚可能要求的資源向量為 $Need_i=Max_i-Allocation_i$。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格"><table class="cmp-table"><thead><tr><th scope="col">行程</th><th scope="col">Need</th></tr></thead><tbody><tr><td>$P_0$</td><td>(0,0,2,0)</td></tr><tr><td>$P_1$</td><td>(2,0,2,0)</td></tr><tr><td>$P_2$</td><td>(2,6,4,2)</td></tr><tr><td>$P_3$</td><td>(0,7,5,0)</td></tr><tr><td>$P_4$</td><td>(1,0,0,3)</td></tr></tbody></table></div>
+<p>令工作向量 $Work=(1,5,2,0)$。每次檢查未完成的 $P_i$，若 $Need_i\le Work$（四個分量皆成立），就能假設該行程取得剩餘資源、執行完畢並釋回資源。其淨效果為</p>
+<p>$$
+Work\leftarrow Work-Need_i+Max_i=Work+Allocation_i.
+$$</p>
+<p>若當前資源不足，保留 $Work$ 並繼續往下檢查。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格"><table class="cmp-table"><thead><tr><th scope="col">輪次</th><th scope="col">行程</th><th scope="col">結果</th><th scope="col">檢查後的 Work</th></tr></thead><tbody><tr><td>1</td><td>$P_0$</td><td>完成，收回 (0,6,3,2)</td><td>(1,11,5,2)</td></tr><tr><td>1</td><td>$P_1$</td><td>A 不足（2 &gt; 1）</td><td>(1,11,5,2)</td></tr><tr><td>1</td><td>$P_2$</td><td>A 不足（2 &gt; 1）</td><td>(1,11,5,2)</td></tr><tr><td>1</td><td>$P_3$</td><td>完成，收回 (1,0,0,0)</td><td>(2,11,5,2)</td></tr><tr><td>1</td><td>$P_4$</td><td>D 不足（3 &gt; 2）</td><td>(2,11,5,2)</td></tr><tr><td>2</td><td>$P_1$</td><td>完成，收回 (0,0,1,2)</td><td>(2,11,6,4)</td></tr><tr><td>2</td><td>$P_2$</td><td>完成，收回 (0,0,1,4)</td><td>(2,11,7,8)</td></tr><tr><td>2</td><td>$P_4$</td><td>完成，收回 (1,3,5,4)</td><td>(3,14,12,12)</td></tr></tbody></table></div>
+<p>第二輪後全部行程都可完成，因此系統處於安全狀態。檢算初始可用量加上所有 Allocation 的總和，恰等於最終 $Work=(3,14,12,12)$。</p><h4>答案</h4><p>安全序列為 $P_0,P_3,P_1,P_2,P_4$，完成每個行程後的 $Work$ 依序為 $(1,11,5,2)$、$(2,11,5,2)$、$(2,11,6,4)$、$(2,11,7,8)$、$(3,14,12,12)$。</p>
+<p>第一輪、第二輪掃描結束時分別為 $(2,11,5,2)$、$(3,14,12,12)$。</p><h4>常見錯誤</h4><ul>
+<li><p>將四類資源的需求全部相加後與可用總量比較。每類資源都必須個別滿足需求。</p></li>
+<li><p>模擬完成時直接增加 Max。暫時借出的 Need 也來自 Work，須先扣掉才能算出正確的淨增加量。</p></li>
+<li><p>某個行程當前無法完成便判定不安全。仍應檢查後續行程，並於下一輪重試。</p></li>
+</ul></div>
+  </details>
+  <div class="review-actions" data-review-id="os.deadlock.deadlock-3"></div>
 </article></div></div>
 </details>
 <details class="topic reading" id="os.storage.disk" data-topic-id="os.storage.disk" data-unit="os.storage">
@@ -1657,6 +1948,28 @@ fork();</code></pre>
 </ul></div>
   </details>
   <div class="review-actions" data-review-id="os.storage.disk-2"></div>
+</article>
+<article class="exercise" id="q-os.storage.disk-3" data-solution-id="os.storage.disk-3">
+  <h4>磁碟排程、RAID 與大量儲存</h4>
+  <p class="provenance">成大 108 學年 · 題號 4(2) · 4 分 · <a href="https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf" target="_blank" rel="noopener">原卷</a></p>
+  <div class="markdown exercise-question"><p>某硬式磁碟每分鐘旋轉 5400 圈，每一條磁軌分成 40 個磁區，每個磁區可容納 512 位元組。已知其存取延遲為 10 毫秒，尋道時間為 30 毫秒。假設磁頭已定位、資料連續讀取，忽略磁區之間的額外開銷，且假設每千位元組（KB）等於 1024 位元組。求以每秒千位元組（KB/s）表示的資料傳輸率。</p></div>
+  <details class="solution">
+    <summary><span class="expand-label">展開詳解</span><span class="collapse-label">收合詳解</span></summary>
+    <div class="markdown lazy-math"><h4>解答</h4><p>磁碟每旋轉一圈，磁頭可依序讀過一條磁軌的全部磁區。每圈傳輸的資料量為</p>
+<p>$$
+40\times512=20480\ \text{位元組}=20\ \text{KB}.
+$$</p>
+<p>每分鐘 5400 圈相當於每秒 $5400/60=90$ 圈。因此穩定傳輸時的速率為</p>
+<p>$$
+20\ \text{KB/圈}\times90\ \text{圈/s}=1800\ \text{KB/s}.
+$$</p>
+<p>存取延遲與尋道時間會影響一次磁碟請求的總完成時間，但資料傳輸率計算的是磁頭定位後連續傳送資料的速率。</p><h4>答案</h4><p>$1800\ \text{KB/s}$（即每秒 1,843,200 位元組）。</p><h4>常見錯誤</h4><ul>
+<li><p>直接以每分鐘 5400 圈乘上每圈資料量，忘了傳輸率的時間單位是秒。</p></li>
+<li><p>把尋道時間與存取延遲加到每圈傳輸時間上，混淆了資料傳輸率與單次請求的平均吞吐率。</p></li>
+<li><p>使用 1000 位元組換算一 KB；依題設應除以 1024。</p></li>
+</ul></div>
+  </details>
+  <div class="review-actions" data-review-id="os.storage.disk-3"></div>
 </article></div></div>
 </details>
 <details class="topic reading" id="os.memory.replacement" data-topic-id="os.memory.replacement" data-unit="os.memory">
