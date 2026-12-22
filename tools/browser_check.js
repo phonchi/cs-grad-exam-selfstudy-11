@@ -178,7 +178,7 @@ async function checkSchoolsAndTopics(page, base, width) {
   assert.notDeepEqual(await order(), all, '首頁前 20 必考應重算');
   assert.equal(await page.locator('[data-nav-subject=co]').evaluate(node => node.classList.contains('no-exam')), true);
   await page.goto(`${base}/ds.html`);
-  assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam:schools'))), ['nccu']);
+  assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam-11:schools'))), ['nccu']);
   const cards = page.locator('.topic');
   assert.equal(await cards.first().getAttribute('id'), 'ds.tree.heap');
   const card = page.locator('[id="ds.sort.compare"]');
@@ -328,11 +328,11 @@ async function checkReview(page, base, width) {
   const newest = 'ds.tree.heap-2';
   await page.goto(`${base}/index.html`);
   await page.evaluate(({ migrated, legacy, newest, time }) => {
-    localStorage.setItem('cs-grad-exam:review-v2', JSON.stringify({
+    localStorage.setItem('cs-grad-exam-11:review-v2', JSON.stringify({
       [migrated]: { streak: 0, due: time - 1000 },
       [newest]: { streak: 2, due: time + 10000 },
     }));
-    localStorage.setItem('cs-grad-exam:wrong-v1', JSON.stringify([legacy]));
+    localStorage.setItem('cs-grad-exam-11:wrong-v1', JSON.stringify([legacy]));
   }, { migrated, legacy, newest, time: +fixedTime });
   await page.goto(`${base}/ds.html#q-${quizId}`);
   const article = page.locator(`[id="q-${quizId}"]`);
@@ -347,14 +347,14 @@ async function checkReview(page, base, width) {
   await checkLayout(page, `展開詳解 ${width}`);
   await capture(page, 'solution', width);
 
-  const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam:review-v2')));
+  const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam-11:review-v2')));
   assert.deepEqual(await state(), {
     [migrated]: { streak: 0, due: +fixedTime - 1000 },
     [newest]: { streak: 2, due: +fixedTime + 10000 },
   });
-  assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam:wrong-v1'))), [legacy]);
+  assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam-11:wrong-v1'))), [legacy]);
   await page.locator(`[id="q-${migrated}"]`).getByRole('button', { name: '答錯' }).click();
-  await page.waitForFunction(() => localStorage.getItem('cs-grad-exam:wrong-v1') === null);
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('cs-grad-exam-11:wrong-v1')) === null);
   const wrong = article.getByRole('button', { name: '答錯' });
   await page.clock.setFixedTime(new Date(+fixedTime + 1000));
   await wrong.click();
@@ -365,7 +365,7 @@ async function checkReview(page, base, width) {
     [legacy]: { added: +fixedTime },
     [quizId]: { added: +fixedTime + 1000 },
   });
-  assert.equal(await page.evaluate(() => localStorage.getItem('cs-grad-exam:wrong-v1')), null);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam-11:wrong-v1'))), null);
   assert.equal(await article.getByRole('status').textContent(), '在錯題本中');
   await page.clock.setFixedTime(new Date(+fixedTime + 2000));
   await wrong.click();
@@ -433,19 +433,19 @@ async function checkReviewTabs(page, base, width, errors) {
     await editor.clock.setFixedTime(fixedTime);
     // Keep the editor's in-memory list stale when testing the read before a mark.
     await editor.addInitScript(() => window.addEventListener('storage', event => {
-      if (window.pauseReviewSync && event.key === 'cs-grad-exam:review-v2') {
+      if (window.pauseReviewSync && event.key === 'cs-grad-exam-11:review-v2') {
         event.stopImmediatePropagation();
       }
     }));
     const standby = 'ds.sort.compare-2';
     const stored = { [quizId]: { streak: 1, due: +fixedTime - 1000 } };
     const storage = () => page.evaluate(() => ({
-      review: JSON.parse(localStorage.getItem('cs-grad-exam:review-v2')),
-      legacy: JSON.parse(localStorage.getItem('cs-grad-exam:wrong-v1')),
+      review: JSON.parse(localStorage.getItem('cs-grad-exam-11:review-v2')),
+      legacy: JSON.parse(localStorage.getItem('cs-grad-exam-11:wrong-v1')),
     }));
     await page.evaluate(({ stored, standby }) => {
-      localStorage.setItem('cs-grad-exam:review-v2', JSON.stringify(stored));
-      localStorage.setItem('cs-grad-exam:wrong-v1', JSON.stringify([standby]));
+      localStorage.setItem('cs-grad-exam-11:review-v2', JSON.stringify(stored));
+      localStorage.setItem('cs-grad-exam-11:wrong-v1', JSON.stringify([standby]));
     }, { stored, standby });
     const quizURL = id => `${base}/quiz.html?${id ? `q=${id}&` : ''}mode=wrong`;
     await page.goto(quizURL(quizId));
@@ -494,7 +494,7 @@ async function checkReviewTabs(page, base, width, errors) {
     await capture(page, 'quiz-review-empty', width);
 
     const queued = 'ds.tree.heap-1';
-    await page.evaluate(ids => localStorage.setItem('cs-grad-exam:review-v2', JSON.stringify(
+    await page.evaluate(ids => localStorage.setItem('cs-grad-exam-11:review-v2', JSON.stringify(
       Object.fromEntries(ids.map((id, index) => [id, { added: index }])),
     )), [quizId, standby, queued]);
     await page.goto(quizURL(quizId));
@@ -513,7 +513,7 @@ async function checkReviewTabs(page, base, width, errors) {
     await familiar.click();
     await page.waitForURL(quizURL(queued));
     assert.equal(await current(), queued, '遠端移除當前錯題應自動跳過歷史中的略過題');
-    await editor.evaluate(() => localStorage.setItem('cs-grad-exam:review-v2', '{}'));
+    await editor.evaluate(() => localStorage.setItem('cs-grad-exam-11:review-v2', '{}'));
   } finally {
     await editor.close();
   }
@@ -582,7 +582,7 @@ async function checkReviewWithoutStorage(editor, base, width, errors) {
     await article.getByRole('button', { name: '已熟' }).click();
     await page.waitForFunction(() => window.remoteReviewChanges === 2);
     assert.equal(await page.evaluate(id => Boolean(HC.review(id)), quizId), true);
-    assert.deepEqual(await editor.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam:review-v2'))), {});
+    assert.deepEqual(await editor.evaluate(() => JSON.parse(localStorage.getItem('cs-grad-exam-11:review-v2'))), {});
 
     await page.evaluate(() => { window.allowStorageWrites = true; });
     await wrong.click();
@@ -590,7 +590,7 @@ async function checkReviewWithoutStorage(editor, base, width, errors) {
     assert.deepEqual(await page.evaluate(id => HC.review(id), quizId), original,
       '成功寫入一題後，另一題的暫存與加入時間應留在本頁');
     assert.deepEqual(await editor.evaluate(() => Object.keys(
-      JSON.parse(localStorage.getItem('cs-grad-exam:review-v2')),
+      JSON.parse(localStorage.getItem('cs-grad-exam-11:review-v2')),
     )), [second]);
   } finally {
     await page.close();
@@ -599,7 +599,7 @@ async function checkReviewWithoutStorage(editor, base, width, errors) {
 
 async function checkSkipRecoveryWithoutWrites(editor, base, errors) {
   const original = { [quizId]: { added: +fixedTime - 1000 } };
-  const reviewKey = 'cs-grad-exam:review-v2';
+  const reviewKey = 'cs-grad-exam-11:review-v2';
   await editor.evaluate(({ reviewKey, original }) => {
     localStorage.setItem(reviewKey, JSON.stringify(original));
   }, { reviewKey, original });
@@ -737,7 +737,7 @@ async function checkSkipMarks(page, base, width, errors) {
   const oldest = +fixedTime - 3600000;
   const quiz = `${base}/quiz.html`;
   const direct = (id, wrong = false) => `${quiz}?q=${id}${wrong ? '&mode=wrong' : ''}`;
-  const reviewKey = 'cs-grad-exam:review-v2';
+  const reviewKey = 'cs-grad-exam-11:review-v2';
   await page.evaluate(({ reviewKey, quizId, other, oldest }) => {
     localStorage.setItem(reviewKey, JSON.stringify({
       [quizId]: { added: oldest }, [other]: { streak: 1, due: oldest + 1000 },
@@ -944,7 +944,7 @@ async function checkQuizRefill(page, base) {
   const { current, next } = quizControls(page);
   const quiz = `${base}/quiz.html`;
   async function seedWrong(ids) {
-    await page.evaluate(ids => localStorage.setItem('cs-grad-exam:review-v2', JSON.stringify(
+    await page.evaluate(ids => localStorage.setItem('cs-grad-exam-11:review-v2', JSON.stringify(
       Object.fromEntries(ids.map((id, index) => [id, { added: index }])),
     )), ids);
     await page.goto(`${quiz}?q=${ids.at(-1)}&mode=wrong`);
