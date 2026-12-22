@@ -133,6 +133,7 @@ summary:focus-visible { outline-offset: 2px; }
 code, pre { font-family: var(--mono); font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
 code { font-size: .92em; background: #efedf1; color: var(--accent2); padding: .08em .3em; border-radius: 4px; }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--code-bg); color: var(--code-fg); padding: .85rem; border-radius: 6px; font-size: .87rem; line-height: 1.55; }
+.text-diagram { white-space: pre; overflow-wrap: normal; overflow-x: auto; scrollbar-width: thin; }
 pre code { color: inherit; background: none; padding: 0; }
 mjx-container[jax="CHTML"][display="true"] { max-width: 100%; overflow: visible; padding-block: .14em; }
 .markdown mjx-container[jax="CHTML"]:not([display="true"]) { overflow: visible; }
@@ -1072,7 +1073,7 @@ $$</p>
 <p><strong>RR：</strong> 每次取出就緒佇列的首位行程，執行至多 5 毫秒。若執行完仍有剩餘工作，就排回佇列尾端。逐次追蹤如下。</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="表格"><table class="cmp-table"><thead><tr><th scope="col">時間區間（毫秒）</th><th scope="col">行程</th><th scope="col">該行程剩餘時間（毫秒）</th><th scope="col">執行後的就緒佇列</th></tr></thead><tbody><tr><td>0–5</td><td>$P_1$</td><td>7</td><td>P2, P3, P4, P5, P1</td></tr><tr><td>5–10</td><td>$P_2$</td><td>3</td><td>P3, P4, P5, P1, P2</td></tr><tr><td>10–15</td><td>$P_3$</td><td>0</td><td>P4, P5, P1, P2</td></tr><tr><td>15–20</td><td>$P_4$</td><td>5</td><td>P5, P1, P2, P4</td></tr><tr><td>20–25</td><td>$P_5$</td><td>2</td><td>P1, P2, P4, P5</td></tr><tr><td>25–30</td><td>$P_1$</td><td>2</td><td>P2, P4, P5, P1</td></tr><tr><td>30–33</td><td>$P_2$</td><td>0</td><td>P4, P5, P1</td></tr><tr><td>33–38</td><td>$P_4$</td><td>0</td><td>P5, P1</td></tr><tr><td>38–40</td><td>$P_5$</td><td>0</td><td>P1</td></tr><tr><td>40–42</td><td>$P_1$</td><td>0</td><td>空</td></tr></tbody></table></div>
 <p>三種排程皆沒有閒置時間，故全部工作完成的時刻都是 $12+8+5+10+7=42$ 毫秒。</p><h4>答案</h4><p>三種甘特圖如下（時間單位為毫秒）。</p>
-<pre><code>SJF
+<pre class="text-diagram"><code>SJF
 0    5    12   20   30   42
 | P3 | P5 | P2 | P4 | P1 |
 
@@ -1185,7 +1186,7 @@ fork();</code></pre>
 </ul></li>
 <li><p><strong>彙總行程樹與執行緒數</strong>：</p></li>
 </ol>
-<pre><code>P0 (主執行緒)
+<pre class="text-diagram"><code>P0 (主執行緒)
 ├── P1 (主執行緒 + T1)
 │   ├── P2 (主執行緒 + T2)
 │   │   └── P5 (主執行緒)
@@ -1245,7 +1246,7 @@ fork();</code></pre>
 </ul></li>
 </ol>
 <p>行程衍生結構如下：</p>
-<pre><code>P0 (跳過 if)
+<pre class="text-diagram"><code>P0 (跳過 if)
 ├── P2 (進 if) ─ 經兩次 fork() 擴增為 4 個行程
 └── P1 (跳過 if)
     └── P3 (進 if) ─ 經兩次 fork() 擴增為 4 個行程</code></pre><h4>答案</h4><p>每次呼叫 <code>fun()</code> 共新建立 <strong>$9$ 個</strong>行程（包含原呼叫行程則共 <strong>$10$ 個</strong>行程）。</p><h4>常見錯誤</h4><ul>
