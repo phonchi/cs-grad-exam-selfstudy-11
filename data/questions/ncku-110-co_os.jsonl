@@ -1,0 +1,18 @@
+{"paper_id": "ncku-110-co_os", "qno": "1(1)", "points": 5, "format": "code", "topics": ["co.isa.asm", "co.arith.float"], "scope": "in", "difficulty": 2, "summary": "將浮點矩陣運算轉寫為MIPS指令"}
+{"paper_id": "ncku-110-co_os", "qno": "1(2)", "points": 5, "format": "short", "topics": ["co.datapath.single"], "scope": "in", "difficulty": 2, "summary": "指出應最佳化的浮點運算資料路徑"}
+{"paper_id": "ncku-110-co_os", "qno": "1(3)", "points": 5, "format": "short", "topics": ["co.arith.float", "co.arith.int"], "scope": "in", "difficulty": 2, "summary": "說明整數運算模擬浮點運算的技術"}
+{"paper_id": "ncku-110-co_os", "qno": "1(4)", "points": 5, "format": "short", "topics": ["co.arith.float"], "scope": "in", "difficulty": 2, "summary": "比較浮點運算的兩種軟體模擬效率"}
+{"paper_id": "ncku-110-co_os", "qno": "1(5)", "points": 10, "format": "code", "topics": ["co.io.gpu"], "scope": "in", "difficulty": 3, "summary": "利用SIMD指令改寫資料平行矩陣運算", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-110-co_os", "qno": "1(6)", "points": 5, "format": "calc", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "計算避免矩陣資料快取衝突的容量需求", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-110-co_os", "qno": "1(7)", "points": 5, "format": "calc", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "求快取容量限制下的區塊矩陣尺寸", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-110-co_os", "qno": "1(8)", "points": 10, "format": "code", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 3, "summary": "將矩陣程式改寫為區塊化存取版本"}
+{"paper_id": "ncku-110-co_os", "qno": "2(1)", "points": 5, "format": "design", "topics": ["ds.hash.hashing", "ds.tree.bst"], "scope": "in", "difficulty": 3, "summary": "設計鍵值儲存的記憶體索引"}
+{"paper_id": "ncku-110-co_os", "qno": "2(2)", "points": 5, "format": "design", "topics": ["ds.tree.btree"], "scope": "in", "difficulty": 3, "summary": "設計鍵值儲存的磁碟索引"}
+{"paper_id": "ncku-110-co_os", "qno": "2(3)", "points": 5, "format": "design", "topics": ["os.storage.io"], "scope": "in", "difficulty": 3, "summary": "設計鍵值儲存的軟體快取"}
+{"paper_id": "ncku-110-co_os", "qno": "2(4)", "points": 5, "format": "design", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 3, "summary": "設計鍵值儲存的分頁機制"}
+{"paper_id": "ncku-110-co_os", "qno": "2(5)", "points": 5, "format": "design", "topics": ["os.storage.io"], "scope": "in", "difficulty": 3, "summary": "設計批次磁碟讀寫以提高吞吐量"}
+{"paper_id": "ncku-110-co_os", "qno": "2(6)", "points": 5, "format": "design", "topics": ["os.process.thread", "os.sched.sched"], "scope": "in", "difficulty": 3, "summary": "設計鍵值儲存的多執行緒排程"}
+{"paper_id": "ncku-110-co_os", "qno": "2(7)", "points": 5, "format": "design", "topics": ["os.sync.semaphore", "os.process.process"], "scope": "in", "difficulty": 3, "summary": "設計共享記憶體及並行一致性機制"}
+{"paper_id": "ncku-110-co_os", "qno": "2(8)", "points": 5, "format": "design", "topics": ["os.misc.other"], "scope": "in", "difficulty": 3, "summary": "設計鍵值資料編解碼〔缺：儲存資料編碼〕", "flags": ["gap"]}
+{"paper_id": "ncku-110-co_os", "qno": "2(9)", "points": 5, "format": "design", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 3, "summary": "設計檔案系統區塊配置"}
+{"paper_id": "ncku-110-co_os", "qno": "2(10)", "points": 5, "format": "design", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 3, "summary": "設計鍵值儲存的檔案壓實機制", "flags": ["ocr_garbled"]}

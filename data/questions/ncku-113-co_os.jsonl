@@ -1,0 +1,37 @@
+{"paper_id": "ncku-113-co_os", "qno": "1(1)", "points": 2, "format": "mc_single", "topics": ["os.intro.structure"], "scope": "in", "difficulty": 1, "summary": "辨識特權指令及核心模式的限制"}
+{"paper_id": "ncku-113-co_os", "qno": "1(2)", "points": 2, "format": "mc_single", "topics": ["os.process.process"], "scope": "in", "difficulty": 1, "summary": "比較訊息傳遞與共享記憶體通訊"}
+{"paper_id": "ncku-113-co_os", "qno": "1(3)", "points": 2, "format": "mc_single", "topics": ["os.intro.structure"], "scope": "in", "difficulty": 1, "summary": "辨識分層作業系統的設計難點"}
+{"paper_id": "ncku-113-co_os", "qno": "1(4)", "points": 2, "format": "mc_single", "topics": ["os.intro.boot"], "scope": "in", "difficulty": 1, "summary": "辨識開機區塊及啟動程式的功能"}
+{"paper_id": "ncku-113-co_os", "qno": "1(5)", "points": 2, "format": "mc_single", "topics": ["os.intro.structure"], "scope": "in", "difficulty": 1, "summary": "辨識支援動態載入的核心模組機制"}
+{"paper_id": "ncku-113-co_os", "qno": "1(6)", "points": 2, "format": "mc_single", "topics": ["os.deadlock.deadlock"], "scope": "in", "difficulty": 1, "summary": "判斷資源配置圖環路與死結的關係"}
+{"paper_id": "ncku-113-co_os", "qno": "1(7)", "points": 2, "format": "mc_single", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 1, "summary": "辨識產生絕對位址程式碼的繫結時機"}
+{"paper_id": "ncku-113-co_os", "qno": "1(8)", "points": 2, "format": "mc_single", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 1, "summary": "辨識動態連結函式庫的執行機制"}
+{"paper_id": "ncku-113-co_os", "qno": "1(9)", "points": 2, "format": "mc_single", "topics": ["os.process.process"], "scope": "in", "difficulty": 1, "summary": "辨識vfork建立行程時的位址空間語義"}
+{"paper_id": "ncku-113-co_os", "qno": "1(10)", "points": 2, "format": "mc_single", "topics": ["os.memory.replacement"], "scope": "in", "difficulty": 1, "summary": "辨識Belady異常的特徵"}
+{"paper_id": "ncku-113-co_os", "qno": "2(1)", "points": 1, "format": "tf", "topics": ["os.storage.ssd"], "scope": "in", "difficulty": 1, "summary": "判斷SSD是否為揮發性儲存"}
+{"paper_id": "ncku-113-co_os", "qno": "2(2)", "points": 1, "format": "tf", "topics": ["os.security.protect"], "scope": "in", "difficulty": 1, "summary": "判斷行程有效使用者識別碼的使用方式"}
+{"paper_id": "ncku-113-co_os", "qno": "2(3)", "points": 1, "format": "tf", "topics": ["os.intro.structure"], "scope": "in", "difficulty": 1, "summary": "判斷macOS的核心架構"}
+{"paper_id": "ncku-113-co_os", "qno": "2(4)", "points": 1, "format": "tf", "topics": ["os.storage.io"], "scope": "in", "difficulty": 1, "summary": "判斷裝置與檔案統一介面的原因"}
+{"paper_id": "ncku-113-co_os", "qno": "2(5)", "points": 1, "format": "tf", "topics": ["os.process.process"], "scope": "in", "difficulty": 1, "summary": "判斷具名管線是否要求親子行程關係"}
+{"paper_id": "ncku-113-co_os", "qno": "2(6)", "points": 1, "format": "tf", "topics": ["os.process.process"], "scope": "in", "difficulty": 1, "summary": "判斷POSIX共享記憶體是否每次均需系統呼叫"}
+{"paper_id": "ncku-113-co_os", "qno": "2(7)", "points": 1, "format": "tf", "topics": ["os.intro.boot"], "scope": "in", "difficulty": 1, "summary": "判斷Linux初始化行程的啟動順序"}
+{"paper_id": "ncku-113-co_os", "qno": "2(8)", "points": 1, "format": "tf", "topics": ["os.process.thread"], "scope": "in", "difficulty": 1, "summary": "比較不同執行緒映射模型的並行性"}
+{"paper_id": "ncku-113-co_os", "qno": "2(9)", "points": 1, "format": "tf", "topics": ["os.process.thread"], "scope": "in", "difficulty": 1, "summary": "判斷隱式執行緒的平行程式應用"}
+{"paper_id": "ncku-113-co_os", "qno": "2(10)", "points": 1, "format": "tf", "topics": ["os.process.thread"], "scope": "in", "difficulty": 1, "summary": "判斷Grand Central Dispatch執行緒需求"}
+{"paper_id": "ncku-113-co_os", "qno": "3", "points": 5, "format": "calc", "topics": ["os.deadlock.deadlock"], "scope": "in", "difficulty": 2, "summary": "由配置表及剩餘需求判斷安全序列"}
+{"paper_id": "ncku-113-co_os", "qno": "4(1)", "points": 5, "format": "calc", "topics": ["os.memory.demand_paging"], "scope": "in", "difficulty": 2, "summary": "計算多運算元指令缺頁重啟的上限"}
+{"paper_id": "ncku-113-co_os", "qno": "4(2)", "points": 5, "format": "calc", "topics": ["os.memory.demand_paging"], "scope": "in", "difficulty": 2, "summary": "求間接定址指令需要的最低頁框數"}
+{"paper_id": "ncku-113-co_os", "qno": "4(3)", "points": 5, "format": "short", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 2, "summary": "比較大頁面的優點及缺點"}
+{"paper_id": "ncku-113-co_os", "qno": "5(1)", "points": 2, "format": "tf", "topics": ["co.memory.dram", "co.memory.cache"], "scope": "in", "difficulty": 1, "summary": "判斷快取與主記憶體的硬體技術"}
+{"paper_id": "ncku-113-co_os", "qno": "5(2)", "points": 2, "format": "tf", "topics": ["co.perf.metrics"], "scope": "in", "difficulty": 1, "summary": "判斷各種處理器效能衡量指標的適用性"}
+{"paper_id": "ncku-113-co_os", "qno": "5(3)", "points": 2, "format": "tf", "topics": ["co.isa.isa"], "scope": "in", "difficulty": 1, "summary": "辨識通用暫存器架構的功能"}
+{"paper_id": "ncku-113-co_os", "qno": "5(4)", "points": 2, "format": "tf", "topics": ["co.arith.float"], "scope": "in", "difficulty": 2, "summary": "判斷浮點平行運算能否保留循序運算結果"}
+{"paper_id": "ncku-113-co_os", "qno": "5(5)", "points": 2, "format": "tf", "topics": ["co.datapath.branch"], "scope": "in", "difficulty": 1, "summary": "判斷延遲分支在長管線中的效果"}
+{"paper_id": "ncku-113-co_os", "qno": "5(6)", "points": 2, "format": "tf", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 1, "summary": "判斷高階語言是否免除記憶體存取最佳化"}
+{"paper_id": "ncku-113-co_os", "qno": "5(7)", "points": 2, "format": "tf", "topics": ["os.storage.disk"], "scope": "in", "difficulty": 1, "summary": "判斷作業系統進行磁碟排程的適切性"}
+{"paper_id": "ncku-113-co_os", "qno": "5(8)", "points": 2, "format": "tf", "topics": ["co.perf.metrics"], "scope": "in", "difficulty": 1, "summary": "判斷指令數與CPI是否獨立"}
+{"paper_id": "ncku-113-co_os", "qno": "5(9)", "points": 2, "format": "tf", "topics": ["co.perf.metrics"], "scope": "in", "difficulty": 1, "summary": "判斷時脈頻率變化與處理器效能關係"}
+{"paper_id": "ncku-113-co_os", "qno": "5(10)", "points": 2, "format": "tf", "topics": ["co.perf.metrics"], "scope": "in", "difficulty": 1, "summary": "判斷僅依時脈能否比較運算密集程式效能"}
+{"paper_id": "ncku-113-co_os", "qno": "6(1)", "points": 10, "format": "code", "topics": ["co.datapath.branch"], "scope": "in", "difficulty": 3, "summary": "用迴圈展開減少分支成本並改寫程式"}
+{"paper_id": "ncku-113-co_os", "qno": "6(2)", "points": 10, "format": "calc", "topics": ["co.io.multicore", "co.perf.metrics"], "scope": "in", "difficulty": 2, "summary": "計算雙核心平行執行的理想加速比"}
+{"paper_id": "ncku-113-co_os", "qno": "6(3)", "points": 10, "format": "calc", "topics": ["co.io.gpu", "co.perf.metrics"], "scope": "in", "difficulty": 2, "summary": "依SIMD暫存器寬度求理想加速比"}

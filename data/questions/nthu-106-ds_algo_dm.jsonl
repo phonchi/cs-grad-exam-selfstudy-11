@@ -1,0 +1,25 @@
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "1-1", "points": 3, "format": "calc", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 1, "summary": "由陣列表示畫出完全二元樹"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "1-2", "points": 3, "format": "short", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 1, "summary": "判斷二元樹是否符合堆積性質及其種類"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "1-3", "points": 4, "format": "calc", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "追蹤堆積插入元素後的陣列表示"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "2-1", "points": 2, "format": "mc_multi", "topics": ["ds.tree.avl"], "scope": "in", "difficulty": 1, "summary": "辨認 AVL 樹的結構與應用性質"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "2-2", "points": 2, "format": "mc_multi", "topics": ["ds.tree.avl"], "scope": "in", "difficulty": 1, "summary": "判斷 AVL 樹的操作時間及空間複雜度"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "2-3", "points": 6, "format": "proof", "topics": ["ds.tree.avl"], "scope": "in", "difficulty": 3, "summary": "由高度與最少節點數推導 AVL 樹高度界"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "3-1", "points": 2, "format": "calc", "topics": ["ds.graph.repr"], "scope": "in", "difficulty": 1, "summary": "將無向圖寫成相鄰矩陣", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "3-2", "points": 3, "format": "calc", "topics": ["ds.graph.repr"], "scope": "in", "difficulty": 1, "summary": "將無向圖寫成相鄰串列", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "3-3", "points": 5, "format": "calc", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "依頂點標號決定邊成本並求最小生成樹", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "4-1", "points": 3, "format": "calc", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 1, "summary": "依桶數與容量求雜湊表負載因子"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "4-2", "points": 4, "format": "short", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "辨認桶容量不足的首次雜湊溢位"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "4-3", "points": 3, "format": "mc_single", "topics": ["ds.hash.chaining"], "scope": "in", "difficulty": 1, "summary": "從雜湊相關方法中辨認溢位處理方式"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "5", "points": 10, "format": "mc_multi", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 2, "summary": "判斷各類函數漸近界並說明理由", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "6", "points": 10, "format": "short", "topics": ["ds.sort.compare", "ds.sort.linear"], "scope": "in", "difficulty": 2, "summary": "比較合併排序與桶排序適用的資料特徵"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "7-1", "points": 3, "format": "tf", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 1, "summary": "判斷 NP 完全與 NP 困難的包含關係"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "7-2", "points": 3, "format": "tf", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 1, "summary": "判斷 NP 類別與多項式時間可解性的關係"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "7-3", "points": 3, "format": "tf", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 2, "summary": "辨認證明 NP 完全性的歸約方向"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "7-4", "points": 3, "format": "tf", "topics": ["algo.np.approx"], "scope": "in", "difficulty": 2, "summary": "判斷旅行推銷員問題的近似比保證"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "8-1", "points": 4, "format": "proof", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 3, "summary": "分析 k-plex 判定問題的計算困難性", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "8-2", "points": 4, "format": "proof", "topics": ["dm.graph.basic"], "scope": "in", "difficulty": 3, "summary": "論證 k-plex 性質是否對非空子集封閉", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "9-1", "points": 3, "format": "calc", "topics": ["dm.count.ie"], "scope": "in", "difficulty": 2, "summary": "計算滿足任一端點樣式的位元串數"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "9-2", "points": 3, "format": "calc", "topics": ["dm.count.basic"], "scope": "in", "difficulty": 2, "summary": "計算含指定長度連續相同位元的字串數", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "9-3", "points": 4, "format": "calc", "topics": ["dm.count.basic"], "scope": "in", "difficulty": 2, "summary": "計算固定個數的 1 有無相鄰限制的位元串數"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "10-1", "points": 3, "format": "calc", "topics": ["dm.count.genfunc"], "scope": "in", "difficulty": 1, "summary": "求幾何級數型生成函數的指定係數"}
+{"paper_id": "nthu-106-ds_algo_dm", "qno": "10-2", "points": 7, "format": "calc", "topics": ["dm.count.genfunc", "dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "以生成函數求線性遞迴數列通項"}

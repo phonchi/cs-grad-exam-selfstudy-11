@@ -1,0 +1,13 @@
+{"paper_id": "ncku-109-dm_la", "qno": "1(a)", "points": 5, "format": "tf", "topics": ["la.space.rank"], "scope": "in", "difficulty": 2, "summary": "判斷原矩陣秩相同能否推出平方矩陣秩相同"}
+{"paper_id": "ncku-109-dm_la", "qno": "1(b)", "points": 5, "format": "tf", "topics": ["la.space.transform"], "scope": "in", "difficulty": 1, "summary": "判斷線性算子合成及其矩陣表示"}
+{"paper_id": "ncku-109-dm_la", "qno": "1(c)", "points": 5, "format": "tf", "topics": ["la.space.transform"], "scope": "in", "difficulty": 1, "summary": "判斷線性算子相加後的線性性質"}
+{"paper_id": "ncku-109-dm_la", "qno": "1(d)", "points": 5, "format": "tf", "topics": ["la.ortho.ls", "la.space.rank"], "scope": "in", "difficulty": 1, "summary": "判斷零空間條件能否保證最小平方解唯一"}
+{"paper_id": "ncku-109-dm_la", "qno": "1(e)", "points": 5, "format": "tf", "topics": ["la.ortho.inner"], "scope": "in", "difficulty": 2, "summary": "判斷標準正交向量組的矩陣乘積性質"}
+{"paper_id": "ncku-109-dm_la", "qno": "2", "points": 10, "format": "calc", "topics": ["la.ortho.gs"], "scope": "in", "difficulty": 2, "summary": "用Gram-Schmidt程序求QR分解"}
+{"paper_id": "ncku-109-dm_la", "qno": "3", "points": 15, "format": "calc", "topics": ["la.eigen.power"], "scope": "in", "difficulty": 2, "summary": "求矩陣指數函數"}
+{"paper_id": "ncku-109-dm_la", "qno": "4", "points": 10, "format": "tf", "topics": ["dm.count.basic"], "scope": "in", "difficulty": 3, "summary": "用鴿籠原理判斷連續區間累計量的存在性"}
+{"paper_id": "ncku-109-dm_la", "qno": "5(a)", "points": 6, "format": "calc", "topics": ["dm.count.recurrence", "la.det.det"], "scope": "in", "difficulty": 2, "summary": "推導含參數三對角矩陣的行列式遞迴"}
+{"paper_id": "ncku-109-dm_la", "qno": "5(b)", "points": 7, "format": "calc", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "求對角與次對角相等時的行列式通式"}
+{"paper_id": "ncku-109-dm_la", "qno": "5(c)", "points": 7, "format": "calc", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "求另一參數比例下的行列式通式"}
+{"paper_id": "ncku-109-dm_la", "qno": "6(a)", "points": 10, "format": "calc", "topics": ["dm.graph.planar", "dm.graph.isomorphism"], "scope": "in", "difficulty": 2, "summary": "求圖與補圖至少一個非平面的頂點數門檻"}
+{"paper_id": "ncku-109-dm_la", "qno": "6(b)", "points": 10, "format": "proof", "topics": ["dm.graph.planar", "dm.graph.isomorphism"], "scope": "in", "difficulty": 3, "summary": "證明圖及補圖不能同時為平面的條件"}

@@ -1,0 +1,11 @@
+{"paper_id": "ncku-108-dm_la", "qno": "1", "points": 15, "format": "calc", "topics": ["la.eigen.eigen"], "scope": "in", "difficulty": 2, "summary": "由循環矩陣及特徵向量求特徵值", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-108-dm_la", "qno": "2(a)", "points": 10, "format": "calc", "topics": ["la.system.matrix"], "scope": "in", "difficulty": 2, "summary": "求三對角矩陣的LU分解"}
+{"paper_id": "ncku-108-dm_la", "qno": "2(b)", "points": 10, "format": "proof", "topics": ["la.sym.definite"], "scope": "in", "difficulty": 2, "summary": "說明三對角對稱矩陣的正定性"}
+{"paper_id": "ncku-108-dm_la", "qno": "3(a)", "points": 10, "format": "calc", "topics": ["la.system.matrix"], "scope": "in", "difficulty": 2, "summary": "計算含參數的相似變換矩陣"}
+{"paper_id": "ncku-108-dm_la", "qno": "3(b)", "points": 5, "format": "proof", "topics": ["la.eigen.diag", "la.eigen.eigen"], "scope": "in", "difficulty": 3, "summary": "利用伴隨矩陣與相似性證明多項式根皆實數"}
+{"paper_id": "ncku-108-dm_la", "qno": "4(a)", "points": 5, "format": "short", "topics": ["dm.set.relation"], "scope": "in", "difficulty": 1, "summary": "列出偏序關係所須滿足的性質"}
+{"paper_id": "ncku-108-dm_la", "qno": "4(b)", "points": 5, "format": "calc", "topics": ["dm.set.relation"], "scope": "in", "difficulty": 2, "summary": "由關係矩陣畫Hasse圖"}
+{"paper_id": "ncku-108-dm_la", "qno": "4(c)", "points": 5, "format": "calc", "topics": ["dm.set.relation"], "scope": "in", "difficulty": 2, "summary": "由偏序關係找不可比較元素對"}
+{"paper_id": "ncku-108-dm_la", "qno": "5", "points": 15, "format": "calc", "topics": ["dm.count.recurrence", "la.eigen.power"], "scope": "in", "difficulty": 2, "summary": "求耦合線性遞迴方程的解"}
+{"paper_id": "ncku-108-dm_la", "qno": "6(a)", "points": 10, "format": "calc", "topics": ["algo.graph.flow"], "scope": "in", "difficulty": 2, "summary": "求邊容量網路的最大流與最小割", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-108-dm_la", "qno": "6(b)", "points": 10, "format": "calc", "topics": ["algo.graph.flow"], "scope": "in", "difficulty": 3, "summary": "求含節點容量限制的最大流與最小割", "flags": ["ocr_figure"]}

@@ -1,0 +1,14 @@
+{"paper_id": "ncku-114-dm_la", "qno": "1(I)", "points": 10, "format": "mc_single", "topics": ["dm.lang.automata", "dm.count.basic"], "scope": "in", "difficulty": 2, "summary": "計數有限狀態機指定長度回起始狀態的輸入串", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-114-dm_la", "qno": "1(II)", "points": 10, "format": "mc_single", "topics": ["dm.lang.automata", "dm.count.basic"], "scope": "in", "difficulty": 2, "summary": "計數較長輸入串使狀態機返回起始狀態的方式", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-114-dm_la", "qno": "2", "points": 10, "format": "mc_single", "topics": ["dm.count.basic"], "scope": "in", "difficulty": 2, "summary": "求有界整數線性方程的解數"}
+{"paper_id": "ncku-114-dm_la", "qno": "3", "points": 10, "format": "mc_single", "topics": ["dm.set.set"], "scope": "in", "difficulty": 1, "summary": "計算含集合元素之集合的冪集基數"}
+{"paper_id": "ncku-114-dm_la", "qno": "4", "points": 10, "format": "mc_single", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "辨識非齊次線性遞迴的解", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-114-dm_la", "qno": "5", "points": 10, "format": "mc_single", "topics": ["la.system.elim", "la.space.rank"], "scope": "in", "difficulty": 2, "summary": "由線性方程解的存在唯一性辨識矩陣秩條件"}
+{"paper_id": "ncku-114-dm_la", "qno": "6", "points": 10, "format": "mc_single", "topics": ["la.det.det"], "scope": "in", "difficulty": 2, "summary": "判斷Vandermonde矩陣可逆的參數條件"}
+{"paper_id": "ncku-114-dm_la", "qno": "7", "points": 10, "format": "mc_single", "topics": ["la.space.rank", "la.ortho.inner"], "scope": "in", "difficulty": 1, "summary": "辨識矩陣秩、正交、核及行列式性質", "flags": ["ambiguous_topic"]}
+{"paper_id": "ncku-114-dm_la", "qno": "8", "points": 10, "format": "mc_single", "topics": ["la.eigen.eigen"], "scope": "in", "difficulty": 2, "summary": "判斷區塊矩陣的特徵值與特徵空間敘述"}
+{"paper_id": "ncku-114-dm_la", "qno": "9(a)", "points": 2, "format": "tf", "topics": ["la.ortho.inner"], "scope": "in", "difficulty": 1, "summary": "判斷標準正交行向量矩陣的保範性"}
+{"paper_id": "ncku-114-dm_la", "qno": "9(b)", "points": 2, "format": "tf", "topics": ["la.ortho.ls"], "scope": "in", "difficulty": 1, "summary": "判斷投影矩陣冪次的性質"}
+{"paper_id": "ncku-114-dm_la", "qno": "9(c)", "points": 2, "format": "tf", "topics": ["la.ortho.inner"], "scope": "in", "difficulty": 1, "summary": "判斷標準正交向量組外積和是否為單位矩陣"}
+{"paper_id": "ncku-114-dm_la", "qno": "9(d)", "points": 2, "format": "tf", "topics": ["la.sym.definite", "la.det.det"], "scope": "in", "difficulty": 2, "summary": "判斷正行列式能否保證對稱矩陣正定"}
+{"paper_id": "ncku-114-dm_la", "qno": "9(e)", "points": 2, "format": "tf", "topics": ["la.sym.definite"], "scope": "in", "difficulty": 1, "summary": "判斷正定矩陣對角元素符號"}

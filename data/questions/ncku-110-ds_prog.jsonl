@@ -1,0 +1,23 @@
+{"paper_id": "ncku-110-ds_prog", "qno": "1", "points": 10, "format": "calc", "topics": ["ds.tree.bst"], "scope": "in", "difficulty": 2, "summary": "由前序走訪重建搜尋樹並求層數"}
+{"paper_id": "ncku-110-ds_prog", "qno": "2", "points": 10, "format": "calc", "topics": ["algo.greedy.greedy"], "scope": "in", "difficulty": 2, "summary": "由字元頻率計算Huffman編碼總位元數"}
+{"paper_id": "ncku-110-ds_prog", "qno": "3(1)", "points": 5, "format": "calc", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "計算字元值加總雜湊的碰撞次數"}
+{"paper_id": "ncku-110-ds_prog", "qno": "3(2)", "points": 5, "format": "calc", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "計算位置加權雜湊的碰撞次數"}
+{"paper_id": "ncku-110-ds_prog", "qno": "4(1)", "points": 5, "format": "code", "topics": ["prog.basic.control"], "scope": "in", "difficulty": 1, "summary": "追蹤兩個迴圈的累加輸出"}
+{"paper_id": "ncku-110-ds_prog", "qno": "4(2)", "points": 5, "format": "calc", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "分析連續迴圈的時間複雜度"}
+{"paper_id": "ncku-110-ds_prog", "qno": "5", "points": 10, "format": "calc", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "求加權圖最小生成樹成本", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-110-ds_prog", "qno": "6(1)", "points": 3, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "以主定理分析平方根成本的分治式"}
+{"paper_id": "ncku-110-ds_prog", "qno": "6(2)", "points": 3, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "判斷逐一遞減遞迴能否使用主定理"}
+{"paper_id": "ncku-110-ds_prog", "qno": "6(3)", "points": 3, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "比較分治子問題與線性對數成本"}
+{"paper_id": "ncku-110-ds_prog", "qno": "6(4)", "points": 3, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "分析平方對數成本的分治遞迴"}
+{"paper_id": "ncku-110-ds_prog", "qno": "6(5)", "points": 3, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "分析多分支平方成本的分治遞迴"}
+{"paper_id": "ncku-110-ds_prog", "qno": "7(1)", "points": 3, "format": "tf", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 2, "summary": "判斷從NP完全問題歸約的複雜度意涵"}
+{"paper_id": "ncku-110-ds_prog", "qno": "7(2)", "points": 3, "format": "tf", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 2, "summary": "判斷歸約方向與多項式可解性的關係"}
+{"paper_id": "ncku-110-ds_prog", "qno": "7(3)", "points": 3, "format": "tf", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 1, "summary": "判斷P與NP的包含關係"}
+{"paper_id": "ncku-110-ds_prog", "qno": "7(4)", "points": 3, "format": "tf", "topics": ["algo.np.approx"], "scope": "in", "difficulty": 2, "summary": "判斷一般旅行推銷員問題的常數近似可能性"}
+{"paper_id": "ncku-110-ds_prog", "qno": "7(5)", "points": 3, "format": "tf", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 1, "summary": "判斷堆積高度與節點數上限"}
+{"paper_id": "ncku-110-ds_prog", "qno": "8(1)", "points": 3, "format": "fill", "topics": ["algo.dp.sequence"], "scope": "in", "difficulty": 2, "summary": "補上交錯字串DP第一欄的初始條件"}
+{"paper_id": "ncku-110-ds_prog", "qno": "8(2)", "points": 3, "format": "fill", "topics": ["algo.dp.sequence"], "scope": "in", "difficulty": 2, "summary": "補上交錯字串DP第一列的初始條件", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-110-ds_prog", "qno": "8(3)", "points": 4, "format": "fill", "topics": ["algo.dp.sequence"], "scope": "in", "difficulty": 2, "summary": "補上交錯字串DP的狀態轉移"}
+{"paper_id": "ncku-110-ds_prog", "qno": "9(1)", "points": 2, "format": "short", "topics": ["algo.graph.apsp"], "scope": "in", "difficulty": 1, "summary": "指出Floyd-Warshall的時間複雜度"}
+{"paper_id": "ncku-110-ds_prog", "qno": "9(2)", "points": 3, "format": "fill", "topics": ["algo.graph.apsp"], "scope": "in", "difficulty": 2, "summary": "寫出Floyd-Warshall狀態轉移式", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-110-ds_prog", "qno": "9(3)", "points": 5, "format": "calc", "topics": ["algo.graph.apsp"], "scope": "in", "difficulty": 2, "summary": "由有向加權圖計算指定最短距離總和", "flags": ["ocr_figure", "ocr_garbled"]}

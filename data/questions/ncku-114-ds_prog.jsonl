@@ -1,0 +1,20 @@
+{"paper_id": "ncku-114-ds_prog", "qno": "1", "points": 3, "format": "mc_single", "topics": ["ds.linear.queue"], "scope": "in", "difficulty": 2, "summary": "追蹤環狀佇列一系列操作後的陣列內容"}
+{"paper_id": "ncku-114-ds_prog", "qno": "2", "points": 3, "format": "mc_single", "topics": ["ds.linear.linkedlist"], "scope": "in", "difficulty": 2, "summary": "辨識僅有節點指標時的單向串列刪除方法"}
+{"paper_id": "ncku-114-ds_prog", "qno": "3", "points": 3, "format": "mc_single", "topics": ["ds.tree.unionfind"], "scope": "in", "difficulty": 2, "summary": "辨識路徑壓縮與集合合併程式的行為"}
+{"paper_id": "ncku-114-ds_prog", "qno": "4", "points": 3, "format": "mc_single", "topics": ["ds.hash.open_addressing"], "scope": "in", "difficulty": 2, "summary": "辨識正確處理平方探查及刪除標記的搜尋程式", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "5", "points": 4, "format": "mc_multi", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 3, "summary": "追蹤左偏堆插入與取最小鍵的結構性質"}
+{"paper_id": "ncku-114-ds_prog", "qno": "6", "points": 4, "format": "mc_multi", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 3, "summary": "追蹤二項堆合併及連續刪除最小鍵"}
+{"paper_id": "ncku-114-ds_prog", "qno": "7", "points": 4, "format": "mc_multi", "topics": ["dm.graph.tree", "ds.tree.avl"], "scope": "in", "difficulty": 2, "summary": "比較生成樹及各種搜尋樹的節點高度與複雜度", "flags": ["ambiguous_topic"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "8", "points": 4, "format": "mc_multi", "topics": ["ds.tree.avl"], "scope": "in", "difficulty": 2, "summary": "判斷AVL插入刪除後的旋轉與平衡因子", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "9", "points": 4, "format": "mc_multi", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "由走訪重建樹並判斷高度、葉數及路徑"}
+{"paper_id": "ncku-114-ds_prog", "qno": "10", "points": 4, "format": "mc_multi", "topics": ["ds.tree.redblack"], "scope": "in", "difficulty": 3, "summary": "判斷紅黑樹多種插入刪除後的性質", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "11", "points": 4, "format": "mc_multi", "topics": ["ds.graph.traversal", "dm.graph.basic"], "scope": "in", "difficulty": 2, "summary": "由相鄰矩陣判斷走訪、度數、割點及連通性", "flags": ["ambiguous_topic", "ocr_figure"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "12", "points": 5, "format": "calc", "topics": ["ds.tree.btree"], "scope": "in", "difficulty": 3, "summary": "追蹤B樹多次插入及刪除後的結構", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "13(a)", "points": 1, "format": "calc", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "求指定加權圖的最大生成樹成本", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "13(b)", "points": 2, "format": "calc", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "找出Kruskal最大生成樹最後加入的邊", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "13(c)", "points": 2, "format": "calc", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "找出Prim最大生成樹指定次序的邊", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-114-ds_prog", "qno": "14", "points": 10, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 3, "summary": "分析子問題為平方根規模的遞迴緊界"}
+{"paper_id": "ncku-114-ds_prog", "qno": "15", "points": 10, "format": "fill", "topics": ["algo.dp.classic"], "scope": "in", "difficulty": 2, "summary": "補足帶權相容活動選擇的最佳值遞迴"}
+{"paper_id": "ncku-114-ds_prog", "qno": "16", "points": 10, "format": "fill", "topics": ["algo.dp.knapsack"], "scope": "in", "difficulty": 2, "summary": "推導教室時間限制下的零一背包遞迴"}
+{"paper_id": "ncku-114-ds_prog", "qno": "17", "points": 10, "format": "calc", "topics": ["algo.greedy.greedy"], "scope": "in", "difficulty": 3, "summary": "求加權完工時間總和最小的排程成本"}
+{"paper_id": "ncku-114-ds_prog", "qno": "18", "points": 10, "format": "fill", "topics": ["algo.graph.apsp"], "scope": "in", "difficulty": 2, "summary": "補上Floyd-Warshall距離遞迴公式"}

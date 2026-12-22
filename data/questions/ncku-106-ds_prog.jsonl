@@ -1,0 +1,15 @@
+{"paper_id": "ncku-106-ds_prog", "qno": "1(a)", "points": 5, "format": "calc", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "由中序及前序重建二元樹"}
+{"paper_id": "ncku-106-ds_prog", "qno": "1(b)", "points": 5, "format": "calc", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "求重建二元樹的後序走訪"}
+{"paper_id": "ncku-106-ds_prog", "qno": "2", "points": 10, "format": "design", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "設計無碰撞除法雜湊並建立表格"}
+{"paper_id": "ncku-106-ds_prog", "qno": "3", "points": 10, "format": "calc", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 1, "summary": "由堆積高度求節點數上下界"}
+{"paper_id": "ncku-106-ds_prog", "qno": "4", "points": 10, "format": "design", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 3, "summary": "設計合併多個有序串列的高效演算法"}
+{"paper_id": "ncku-106-ds_prog", "qno": "5", "points": 10, "format": "calc", "topics": ["algo.dp.interval"], "scope": "in", "difficulty": 2, "summary": "依搜尋機率計算最佳搜尋樹成本"}
+{"paper_id": "ncku-106-ds_prog", "qno": "6(a)", "points": 3, "format": "tf", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "比較同階線性函數的小o關係"}
+{"paper_id": "ncku-106-ds_prog", "qno": "6(b)", "points": 3, "format": "tf", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "比較指數與多項式成長率"}
+{"paper_id": "ncku-106-ds_prog", "qno": "6(c)", "points": 3, "format": "tf", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "比較不同底數的指數成長率"}
+{"paper_id": "ncku-106-ds_prog", "qno": "6(d)", "points": 3, "format": "tf", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "比較常數與平方函數成長率"}
+{"paper_id": "ncku-106-ds_prog", "qno": "6(e)", "points": 3, "format": "tf", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "比較線性與對數成長率"}
+{"paper_id": "ncku-106-ds_prog", "qno": "6(f)", "points": 3, "format": "tf", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "比較常數與倒數函數成長率"}
+{"paper_id": "ncku-106-ds_prog", "qno": "7", "points": 12, "format": "design", "topics": ["ds.graph.traversal"], "scope": "in", "difficulty": 3, "summary": "設計線性頂點時間的無向圖環路偵測"}
+{"paper_id": "ncku-106-ds_prog", "qno": "8", "points": 10, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "以主定理求遞迴式緊界"}
+{"paper_id": "ncku-106-ds_prog", "qno": "9", "points": 10, "format": "design", "topics": ["algo.graph.traversal"], "scope": "in", "difficulty": 3, "summary": "設計半連通有向圖的線性時間判定"}

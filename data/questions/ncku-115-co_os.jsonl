@@ -1,0 +1,29 @@
+{"paper_id": "ncku-115-co_os", "qno": "CO-1(1)", "points": 5, "format": "mc_single", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 1, "summary": "配對管線化對吞吐量與單指令延遲的影響"}
+{"paper_id": "ncku-115-co_os", "qno": "CO-1(2)", "points": 5, "format": "mc_single", "topics": ["co.memory.cache_hierarchy"], "scope": "in", "difficulty": 1, "summary": "配對第二級快取的設計目的"}
+{"paper_id": "ncku-115-co_os", "qno": "CO-1(3)", "points": 5, "format": "mc_single", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 1, "summary": "配對快取區塊與空間區域性的關係"}
+{"paper_id": "ncku-115-co_os", "qno": "CO-1(4)", "points": 5, "format": "mc_single", "topics": ["co.io.coherence"], "scope": "in", "difficulty": 1, "summary": "配對MESI協定的寫入失效機制"}
+{"paper_id": "ncku-115-co_os", "qno": "CO-1(5)", "points": 5, "format": "mc_single", "topics": ["co.isa.isa"], "scope": "in", "difficulty": 1, "summary": "配對PC相對定址的分支範圍限制"}
+{"paper_id": "ncku-115-co_os", "qno": "CO-2(6)", "points": 5, "format": "mc_single", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 1, "summary": "辨識單週期改為管線架構的指令延遲變化", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "CO-2(7)", "points": 5, "format": "mc_single", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 1, "summary": "判斷跨列存取對快取區域性與失誤率的影響", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "CO-2(8)", "points": 5, "format": "mc_single", "topics": ["co.io.coherence"], "scope": "in", "difficulty": 1, "summary": "辨識MESI共享資料寫入的狀態轉換", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "CO-2(9)", "points": 5, "format": "mc_single", "topics": ["co.isa.isa"], "scope": "in", "difficulty": 1, "summary": "辨識超出條件分支可達範圍的程式改寫", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "CO-2(10)", "points": 5, "format": "mc_single", "topics": ["co.memory.cache_hierarchy"], "scope": "in", "difficulty": 1, "summary": "辨識L1失誤而L2命中時的存取延遲", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-1", "points": 2, "format": "mc_single", "topics": ["co.memory.dram", "co.io.io"], "scope": "in", "difficulty": 1, "summary": "辨識ECC可修復儲存位元錯誤的條件"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-2", "points": 2, "format": "mc_single", "topics": ["os.intro.boot"], "scope": "in", "difficulty": 1, "summary": "辨識完整開機程式的儲存位置及弱點"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-3", "points": 2, "format": "mc_single", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 1, "summary": "辨識索引循序存取的磁碟索引結構"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-4", "points": 2, "format": "mc_single", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 1, "summary": "比較動態配置的first fit、best fit及worst fit"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-5", "points": 2, "format": "mc_single", "topics": ["co.io.io"], "scope": "in", "difficulty": 1, "summary": "判斷DMA傳輸與CPU執行的關係"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-6", "points": 2, "format": "mc_single", "topics": ["co.io.io"], "scope": "in", "difficulty": 2, "summary": "比較中斷與輪詢的反應延遲和功耗"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-7", "points": 2, "format": "mc_single", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 2, "summary": "辨識保持當機一致性的檔案寫入順序"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-8", "points": 2, "format": "mc_single", "topics": ["os.memory.demand_paging"], "scope": "in", "difficulty": 2, "summary": "辨識降低分層記憶體頁面反覆遷移的方法"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-9", "points": 2, "format": "mc_single", "topics": ["os.memory.replacement"], "scope": "in", "difficulty": 2, "summary": "計算LRU置換的缺頁次數"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-10", "points": 2, "format": "mc_single", "topics": ["os.memory.alloc", "co.memory.translation"], "scope": "in", "difficulty": 2, "summary": "比較大頁面對TLB涵蓋範圍及記憶體配置的影響"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-11", "points": 2, "format": "mc_single", "topics": ["os.storage.disk"], "scope": "in", "difficulty": 2, "summary": "比較磁碟排程對平均延遲及公平性的影響"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-12", "points": 2, "format": "mc_single", "topics": ["os.storage.ssd"], "scope": "in", "difficulty": 1, "summary": "辨識SSD垃圾回收導致寫入放大的情況", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-13", "points": 2, "format": "mc_single", "topics": ["os.sched.rt"], "scope": "in", "difficulty": 2, "summary": "計算週期工作利用率並判斷EDF與RM可排程性", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-14", "points": 2, "format": "mc_single", "topics": ["os.sched.rt", "os.sync.semaphore"], "scope": "in", "difficulty": 2, "summary": "判斷優先權反轉與上限協定的效果", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "OS-I-15", "points": 2, "format": "mc_single", "topics": ["co.io.coherence", "co.io.io"], "scope": "in", "difficulty": 2, "summary": "判斷非一致性快取下DMA寫入後的失效操作", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-co_os", "qno": "OS-II-1", "points": 8, "format": "code", "topics": ["os.process.process"], "scope": "in", "difficulty": 2, "summary": "補全建立孤兒行程的父子行程程式"}
+{"paper_id": "ncku-115-co_os", "qno": "OS-II-2(a)", "points": 4, "format": "short", "topics": ["ds.misc.other"], "scope": "in", "difficulty": 2, "summary": "解釋LSM樹寫入放大〔缺：LSM樹〕", "flags": ["ocr_figure", "gap"]}
+{"paper_id": "ncku-115-co_os", "qno": "OS-II-2(b)", "points": 4, "format": "short", "topics": ["ds.misc.other"], "scope": "in", "difficulty": 2, "summary": "解釋LSM樹讀取放大〔缺：LSM樹〕", "flags": ["ocr_figure", "gap"]}
+{"paper_id": "ncku-115-co_os", "qno": "OS-II-2(c)", "points": 4, "format": "short", "topics": ["ds.misc.other"], "scope": "in", "difficulty": 3, "summary": "分析LSM樹壓實瓶頸與寫入停滯〔缺：LSM樹〕", "flags": ["ocr_figure", "gap"]}

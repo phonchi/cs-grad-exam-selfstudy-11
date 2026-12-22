@@ -1,0 +1,10 @@
+{"paper_id": "ncku-115-dm_la", "qno": "1", "points": 10, "format": "calc", "topics": ["dm.graph.connectivity", "dm.count.basic"], "scope": "in", "difficulty": 3, "summary": "計數無孤立頂點的指定連通分量數之標號圖"}
+{"paper_id": "ncku-115-dm_la", "qno": "2", "points": 10, "format": "proof", "topics": ["dm.graph.planar"], "scope": "in", "difficulty": 3, "summary": "以Euler公式及最短環長邊界證明網格非平面"}
+{"paper_id": "ncku-115-dm_la", "qno": "3", "points": 10, "format": "calc", "topics": ["dm.count.basic"], "scope": "in", "difficulty": 2, "summary": "以鴿籠原理求兩種整數格點配對條件的門檻"}
+{"paper_id": "ncku-115-dm_la", "qno": "4", "points": 10, "format": "calc", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "由線性非齊次遞迴估算數列超過門檻的最小索引"}
+{"paper_id": "ncku-115-dm_la", "qno": "5", "points": 10, "format": "design", "topics": ["dm.lang.automata"], "scope": "in", "difficulty": 3, "summary": "設計兩種含輸入模式與永久鎖定狀態的Moore機"}
+{"paper_id": "ncku-115-dm_la", "qno": "6(a)", "points": 10, "format": "calc", "topics": ["algo.analysis.asymp", "la.system.matrix"], "scope": "in", "difficulty": 2, "summary": "分析傳統LU分解內層迴圈的時間成本", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-dm_la", "qno": "6(b)", "points": 10, "format": "calc", "topics": ["algo.analysis.recurrence", "algo.dc.divide"], "scope": "in", "difficulty": 3, "summary": "分析區塊LU分解及快速矩陣乘法的遞迴複雜度"}
+{"paper_id": "ncku-115-dm_la", "qno": "6(c)", "points": 10, "format": "calc", "topics": ["la.system.matrix"], "scope": "in", "difficulty": 2, "summary": "依區塊LU分解演算法求矩陣分解"}
+{"paper_id": "ncku-115-dm_la", "qno": "7(a)", "points": 10, "format": "proof", "topics": ["la.sym.definite"], "scope": "in", "difficulty": 2, "summary": "證明秩不足矩陣的正則化Gram矩陣為正定"}
+{"paper_id": "ncku-115-dm_la", "qno": "7(b)", "points": 10, "format": "calc", "topics": ["la.ortho.ls"], "scope": "in", "difficulty": 3, "summary": "推導帶二次正則化的最小平方解"}

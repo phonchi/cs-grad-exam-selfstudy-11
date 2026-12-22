@@ -1,0 +1,14 @@
+{"paper_id": "ncku-112-dm_la", "qno": "1", "points": 10, "format": "calc", "topics": ["dm.count.basic"], "scope": "in", "difficulty": 2, "summary": "利用數位組合計算三位回文數的總和", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-112-dm_la", "qno": "2", "points": 10, "format": "calc", "topics": ["dm.count.genfunc"], "scope": "in", "difficulty": 1, "summary": "求有限個非零項序列的生成函數", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-112-dm_la", "qno": "3", "points": 10, "format": "calc", "topics": ["dm.count.basic", "dm.set.set"], "scope": "in", "difficulty": 1, "summary": "計算等勢有限集合間的雙射數", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-112-dm_la", "qno": "4", "points": 10, "format": "calc", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "求非齊次線性遞迴式特解與通解", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-112-dm_la", "qno": "5", "points": 10, "format": "tf", "topics": ["dm.number.number"], "scope": "in", "difficulty": 2, "summary": "利用同餘關係判斷另一線性組合的整除性", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-112-dm_la", "qno": "6", "points": 9, "format": "calc", "topics": ["la.space.transform"], "scope": "in", "difficulty": 2, "summary": "求向量相對於指定基底的座標"}
+{"paper_id": "ncku-112-dm_la", "qno": "7", "points": 9, "format": "calc", "topics": ["la.ortho.inner"], "scope": "in", "difficulty": 2, "summary": "由範數與正交條件求展開係數"}
+{"paper_id": "ncku-112-dm_la", "qno": "8(a)", "points": 5, "format": "calc", "topics": ["la.space.rank"], "scope": "in", "difficulty": 1, "summary": "利用秩零度定理求齊次解空間維度"}
+{"paper_id": "ncku-112-dm_la", "qno": "8(b)", "points": 5, "format": "short", "topics": ["la.system.elim", "la.space.rank"], "scope": "in", "difficulty": 1, "summary": "由矩陣秩判斷所有右端向量是否有解"}
+{"paper_id": "ncku-112-dm_la", "qno": "9", "points": 10, "format": "calc", "topics": ["la.det.det", "la.eigen.eigen"], "scope": "in", "difficulty": 2, "summary": "利用特徵多項式求反矩陣行列式"}
+{"paper_id": "ncku-112-dm_la", "qno": "10(a)", "points": 3, "format": "tf", "topics": ["la.eigen.eigen"], "scope": "in", "difficulty": 1, "summary": "判斷特徵值非零能否保證矩陣可逆"}
+{"paper_id": "ncku-112-dm_la", "qno": "10(b)", "points": 3, "format": "tf", "topics": ["la.eigen.diag", "la.space.rank"], "scope": "in", "difficulty": 2, "summary": "由秩及零特徵值重數判斷可對角化性"}
+{"paper_id": "ncku-112-dm_la", "qno": "10(c)", "points": 3, "format": "tf", "topics": ["la.det.det"], "scope": "in", "difficulty": 1, "summary": "判斷列等價是否保留行列式"}
+{"paper_id": "ncku-112-dm_la", "qno": "10(d)", "points": 3, "format": "tf", "topics": ["la.space.rank"], "scope": "in", "difficulty": 1, "summary": "判斷可逆矩陣轉置的秩"}

@@ -1,0 +1,30 @@
+{"paper_id": "nthu-108-co_os", "qno": "1(a)", "points": 3, "format": "short", "topics": ["os.intro.structure"], "scope": "in", "difficulty": 2, "summary": "說明以 TRAP 指令進入系統呼叫的步驟"}
+{"paper_id": "nthu-108-co_os", "qno": "1(b)", "points": 2, "format": "short", "topics": ["os.intro.structure"], "scope": "in", "difficulty": 1, "summary": "說明核心如何識別系統呼叫種類"}
+{"paper_id": "nthu-108-co_os", "qno": "1(c)", "points": 2, "format": "short", "topics": ["os.intro.structure"], "scope": "in", "difficulty": 2, "summary": "說明一般程序呼叫無法取代系統呼叫的原因"}
+{"paper_id": "nthu-108-co_os", "qno": "2(a)", "points": 3, "format": "short", "topics": ["os.sched.sched"], "scope": "in", "difficulty": 2, "summary": "分析不同排程演算法造成飢餓的條件"}
+{"paper_id": "nthu-108-co_os", "qno": "2(b)", "points": 3, "format": "short", "topics": ["os.sched.sched"], "scope": "in", "difficulty": 2, "summary": "辨認搶占式與非搶占式排程的等效情形"}
+{"paper_id": "nthu-108-co_os", "qno": "3(a)", "points": 3, "format": "code", "topics": ["os.sync.semaphore"], "scope": "in", "difficulty": 2, "summary": "以號誌實作互斥鎖及其取得釋放操作"}
+{"paper_id": "nthu-108-co_os", "qno": "3(b)", "points": 3, "format": "code", "topics": ["os.sync.semaphore"], "scope": "in", "difficulty": 2, "summary": "以號誌限定互異行程的敘述執行順序"}
+{"paper_id": "nthu-108-co_os", "qno": "4(a)", "points": 3, "format": "short", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 1, "summary": "解釋分頁系統的內部與外部碎裂"}
+{"paper_id": "nthu-108-co_os", "qno": "4(b)", "points": 3, "format": "short", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 2, "summary": "比較分頁與其他虛擬記憶體配置方式"}
+{"paper_id": "nthu-108-co_os", "qno": "5", "points": 8, "format": "code", "topics": ["os.process.thread"], "scope": "in", "difficulty": 3, "summary": "以非區域跳躍函式實作協程的情境切換"}
+{"paper_id": "nthu-108-co_os", "qno": "6", "points": 4, "format": "short", "topics": ["os.process.thread"], "scope": "in", "difficulty": 2, "summary": "說明 GCD 的任務派送機制及效益"}
+{"paper_id": "nthu-108-co_os", "qno": "7(a)", "points": 4, "format": "short", "topics": ["os.sync.cs"], "scope": "in", "difficulty": 2, "summary": "辨認平行迴圈的競爭條件及臨界區保護"}
+{"paper_id": "nthu-108-co_os", "qno": "7(b)", "points": 4, "format": "code", "topics": ["os.sync.cs"], "scope": "in", "difficulty": 3, "summary": "改善平行累加程式並減少臨界區進入次數", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-co_os", "qno": "8", "points": 5, "format": "short", "topics": ["co.perf.metrics"], "scope": "in", "difficulty": 1, "summary": "說明 Amdahl 定律及效能改善原則"}
+{"paper_id": "nthu-108-co_os", "qno": "9", "points": 6, "format": "calc", "topics": ["co.perf.metrics"], "scope": "in", "difficulty": 2, "summary": "依卷積運算量及各操作週期數求執行時間", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-co_os", "qno": "10(a)", "points": 4, "format": "short", "topics": ["co.logic.logic"], "scope": "in", "difficulty": 2, "summary": "由邏輯閘及正反器構成的電路判斷功能", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-108-co_os", "qno": "10(b)", "points": 4, "format": "calc", "topics": ["co.logic.logic"], "scope": "in", "difficulty": 2, "summary": "依循序電路各元件延遲求多位元運算時間", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-108-co_os", "qno": "11(a)", "points": 4, "format": "code", "topics": ["co.isa.asm", "prog.memory.pointers"], "scope": "in", "difficulty": 2, "summary": "將 MIPS 陣列存取迴圈改寫成指標式 C 程式", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-co_os", "qno": "11(b)", "points": 2, "format": "calc", "topics": ["co.isa.asm"], "scope": "in", "difficulty": 1, "summary": "辨認組合語言程式所用暫存器數量", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-co_os", "qno": "12", "points": 6, "format": "calc", "topics": ["co.arith.float"], "scope": "in", "difficulty": 2, "summary": "依指定浮點格式進行乘法與捨入", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-co_os", "qno": "13(a)", "points": 2, "format": "calc", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "由直接對映快取位址欄位求資料容量", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-co_os", "qno": "13(b)", "points": 2, "format": "calc", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "求快取實際儲存空間與資料容量的比值", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-co_os", "qno": "13(c)", "points": 2, "format": "short", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "分析固定資料容量時區塊大小對儲存開銷的影響", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-co_os", "qno": "14(a)", "points": 3, "format": "calc", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "依快取失誤率及讀寫策略推算 CPI"}
+{"paper_id": "nthu-108-co_os", "qno": "14(b)", "points": 3, "format": "calc", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "反推滿足 CPI 目標所需的記憶體頻寬"}
+{"paper_id": "nthu-108-co_os", "qno": "15(a)", "points": 3, "format": "calc", "topics": ["co.perf.metrics"], "scope": "in", "difficulty": 2, "summary": "依可平行部分及處理器數量計算加速比"}
+{"paper_id": "nthu-108-co_os", "qno": "15(b)", "points": 3, "format": "calc", "topics": ["co.io.multicore"], "scope": "in", "difficulty": 2, "summary": "計算平行負載不均時的實際加速比"}
+{"paper_id": "nthu-108-co_os", "qno": "16(a)", "points": 2, "format": "design", "topics": ["co.io.multicore"], "scope": "in", "difficulty": 2, "summary": "畫出多處理器 Omega 互連拓樸", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-108-co_os", "qno": "16(b)", "points": 2, "format": "short", "topics": ["co.io.multicore"], "scope": "in", "difficulty": 2, "summary": "比較 Omega 與交叉開關的硬體成本及能力"}
+{"paper_id": "nthu-108-co_os", "qno": "16(c)", "points": 2, "format": "short", "topics": ["co.io.multicore"], "scope": "in", "difficulty": 2, "summary": "說明互連網路線長差異造成的實體設計限制"}

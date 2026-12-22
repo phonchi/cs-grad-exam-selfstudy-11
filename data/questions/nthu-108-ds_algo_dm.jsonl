@@ -1,0 +1,25 @@
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "1(A)", "points": 7, "format": "calc", "topics": ["dm.count.genfunc", "dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "以生成函數解非齊次遞迴關係"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "1(B)", "points": 3, "format": "calc", "topics": ["dm.count.genfunc"], "scope": "in", "difficulty": 2, "summary": "求有理生成函數指定次方的係數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "2(A)", "points": 5, "format": "calc", "topics": ["dm.set.relation"], "scope": "in", "difficulty": 2, "summary": "計算兼具自反性與對稱性的關係數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "2(B)", "points": 5, "format": "calc", "topics": ["dm.set.relation"], "scope": "in", "difficulty": 2, "summary": "計算既非自反亦非反自反的關係數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "3", "points": 5, "format": "calc", "topics": ["dm.graph.tree", "dm.graph.isomorphism"], "scope": "in", "difficulty": 2, "summary": "枚舉固定頂點數的非同構無根樹"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "4", "points": 5, "format": "mc_multi", "topics": ["ds.hash.open_addressing"], "scope": "in", "difficulty": 2, "summary": "由線性探查的最終位置推測插入順序"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "5", "points": 5, "format": "fill", "topics": ["ds.linear.queue", "ds.linear.stack"], "scope": "in", "difficulty": 2, "summary": "補全雙堆疊實作佇列的程式", "flags": ["ocr_garbled"]}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "6(A)", "points": 2, "format": "calc", "topics": ["ds.tree.avl"], "scope": "in", "difficulty": 2, "summary": "由空樹逐項插入建立 AVL 樹"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "6(B)", "points": 3, "format": "calc", "topics": ["ds.tree.avl"], "scope": "in", "difficulty": 2, "summary": "追蹤 AVL 樹繼續插入與旋轉的結果"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "7", "points": 5, "format": "calc", "topics": ["ds.tree.heap", "ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "依中序走訪重建最大二元堆積"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "8(A)", "points": 1, "format": "calc", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 1, "summary": "分析以雜湊集合消除重複元素的時間界"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "8(B)", "points": 2, "format": "calc", "topics": ["ds.tree.bst"], "scope": "in", "difficulty": 2, "summary": "分析用二元搜尋樹去除重複元素的時間界"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "8(C)", "points": 2, "format": "calc", "topics": ["ds.tree.avl"], "scope": "in", "difficulty": 2, "summary": "分析用 AVL 樹去除重複元素的時間界"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "9", "points": 10, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "比較分治遞迴式的成長率並求參數上限"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "10(A)", "points": 5, "format": "calc", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "追蹤 Kruskal 建構最小生成樹的過程", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "10(B)", "points": 5, "format": "calc", "topics": ["algo.graph.sssp"], "scope": "in", "difficulty": 2, "summary": "追蹤 Dijkstra 從起點求最短路徑", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "10(C)", "points": 5, "format": "calc", "topics": ["ds.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "依邊權優先順序求深度優先走訪", "flags": ["ocr_figure"]}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "11(A)", "points": 3, "format": "calc", "topics": ["ds.sort.search"], "scope": "in", "difficulty": 2, "summary": "追蹤二分搜尋指定鍵值的比較次數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "11(B)", "points": 3, "format": "calc", "topics": ["ds.sort.search"], "scope": "in", "difficulty": 2, "summary": "計算二分搜尋另一鍵值的比較次數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "11(C)", "points": 3, "format": "calc", "topics": ["ds.sort.search"], "scope": "in", "difficulty": 2, "summary": "判定二分搜尋目標鍵值的比較次數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "11(D)", "points": 3, "format": "calc", "topics": ["ds.sort.search"], "scope": "in", "difficulty": 2, "summary": "追蹤費氏搜尋指定鍵值的比較次數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "11(E)", "points": 3, "format": "calc", "topics": ["ds.sort.search"], "scope": "in", "difficulty": 2, "summary": "計算費氏搜尋另一鍵值的比較次數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "11(F)", "points": 3, "format": "calc", "topics": ["ds.sort.search"], "scope": "in", "difficulty": 2, "summary": "判定費氏搜尋目標鍵值的比較次數"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "12(A)", "points": 3, "format": "short", "topics": ["algo.greedy.greedy"], "scope": "in", "difficulty": 1, "summary": "指出分數背包問題的時間複雜度"}
+{"paper_id": "nthu-108-ds_algo_dm", "qno": "12(B)", "points": 4, "format": "short", "topics": ["algo.dp.knapsack", "algo.np.npc"], "scope": "in", "difficulty": 2, "summary": "指出一般零一背包問題的求解時間界"}

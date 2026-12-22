@@ -1,0 +1,33 @@
+{"paper_id": "ncku-115-ds_prog", "qno": "I-I-1", "points": 3, "format": "calc", "topics": ["ds.tree.trie"], "scope": "in", "difficulty": 2, "summary": "建數位搜尋樹並追蹤指定鍵的搜尋路徑"}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-I-2", "points": 4, "format": "calc", "topics": ["ds.tree.trie"], "scope": "in", "difficulty": 2, "summary": "建壓縮二元前綴樹並依層序列出分支位元"}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-I-3", "points": 3, "format": "calc", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "由後序及中序重建樹並求指定層的節點"}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-I-4", "points": 4, "format": "calc", "topics": ["ds.tree.avl", "ds.tree.redblack"], "scope": "in", "difficulty": 2, "summary": "由節點數求AVL樹與紅黑樹的最大高度"}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-II-1", "points": 3, "format": "mc_single", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 1, "summary": "辨識位元雜湊預篩的成員測試性質", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-II-2", "points": 3, "format": "mc_single", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "追蹤Bloom filter預篩與精確查詢的計數", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-II-3", "points": 3, "format": "mc_single", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "找出雜湊預篩的最小偽陽性鍵", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-II-4", "points": 3, "format": "mc_single", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "辨識更新預篩與精確比對集合的必要修改", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-II-5", "points": 3, "format": "mc_single", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 1, "summary": "從程式辨識Kruskal生成樹演算法", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-II-6", "points": 3, "format": "mc_single", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "追蹤Kruskal程式求選邊數與總成本", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-II-7", "points": 3, "format": "mc_single", "topics": ["algo.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "由生成樹找出割點集合"}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-II-8", "points": 3, "format": "mc_single", "topics": ["ds.tree.unionfind"], "scope": "in", "difficulty": 2, "summary": "選出利用不相交集合根節點計數連通分量的程式", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-III-9", "points": 4, "format": "mc_multi", "topics": ["ds.tree.redblack", "ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "比較各種樹及雜湊結構的前驅後繼查詢成本", "flags": ["ambiguous_topic"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-III-10", "points": 4, "format": "mc_multi", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "比較可合併及雙端優先佇列的操作效率"}
+{"paper_id": "ncku-115-ds_prog", "qno": "I-III-11", "points": 4, "format": "mc_multi", "topics": ["ds.tree.btree", "ds.tree.redblack"], "scope": "in", "difficulty": 2, "summary": "比較B樹與紅黑樹的磁碟索引效能"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-I-12", "points": 2, "format": "tf", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "判斷多項式和對數混合函數的漸近上界"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-I-13", "points": 2, "format": "tf", "topics": ["algo.np.npc", "dm.lang.automata"], "scope": "in", "difficulty": 1, "summary": "判斷停機問題的NP困難與NP完全分類"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-I-14", "points": 2, "format": "tf", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 1, "summary": "判斷NP類別的多項式時間驗證定義"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-I-15", "points": 2, "format": "tf", "topics": ["algo.dp.knapsack", "algo.greedy.greedy"], "scope": "in", "difficulty": 1, "summary": "判斷價值重量比貪婪法對零一背包的適用性"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-I-16", "points": 2, "format": "tf", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 1, "summary": "判斷證明NP完全所需的歸約方向"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-1(1)", "points": 3, "format": "calc", "topics": ["algo.analysis.asymp"], "scope": "in", "difficulty": 1, "summary": "分析含固定內迴圈的掃描時間緊界"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-1(2)", "points": 3, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "建立三維分治處理的時間遞迴式"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-1(3)", "points": 4, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "求三維分治時間的漸近緊界"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-2(1)", "points": 4, "format": "calc", "topics": ["algo.dp.classic"], "scope": "in", "difficulty": 2, "summary": "求禁止相鄰工作時的最大總收益排程", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-2(2)", "points": 4, "format": "calc", "topics": ["algo.dp.classic"], "scope": "in", "difficulty": 2, "summary": "求強制選定某工作後的最大收益排程", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-2(3)", "points": 2, "format": "fill", "topics": ["algo.dp.design"], "scope": "in", "difficulty": 2, "summary": "推導需額外冷卻間隔時的最佳值遞迴", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-3(1)", "points": 4, "format": "short", "topics": ["algo.graph.apsp"], "scope": "in", "difficulty": 2, "summary": "為含負權邊的全點對路徑需求選擇演算法", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-3(2)", "points": 2, "format": "calc", "topics": ["algo.graph.apsp"], "scope": "in", "difficulty": 1, "summary": "由加權有向圖建立初始距離矩陣", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-3(3)(a)", "points": 2, "format": "calc", "topics": ["algo.graph.apsp"], "scope": "in", "difficulty": 2, "summary": "求指定頂點對的最短路徑及成本", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-3(3)(b)", "points": 2, "format": "short", "topics": ["algo.graph.apsp"], "scope": "in", "difficulty": 1, "summary": "指出全點對最短路徑演算法的時間複雜度"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-4(1)", "points": 4, "format": "calc", "topics": ["algo.greedy.greedy"], "scope": "in", "difficulty": 2, "summary": "追蹤局部最低能量策略的路徑及總成本"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-4(2)", "points": 4, "format": "calc", "topics": ["algo.graph.sssp"], "scope": "in", "difficulty": 2, "summary": "求非負成本網格的全域最短路徑及代價"}
+{"paper_id": "ncku-115-ds_prog", "qno": "II-II-4(3)", "points": 2, "format": "calc", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 1, "summary": "比較無序陣列與最小堆積的取最小成本"}

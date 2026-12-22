@@ -1,0 +1,15 @@
+{"paper_id": "ncku-107-dm_la", "qno": "1(a)", "points": 5, "format": "calc", "topics": ["la.sym.svd"], "scope": "in", "difficulty": 2, "summary": "求矩陣奇異值分解", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-107-dm_la", "qno": "1(b)", "points": 5, "format": "calc", "topics": ["la.space.rank", "la.ortho.inner"], "scope": "in", "difficulty": 2, "summary": "求矩陣列空間的標準正交基底"}
+{"paper_id": "ncku-107-dm_la", "qno": "1(c)", "points": 5, "format": "calc", "topics": ["la.space.rank", "la.ortho.inner"], "scope": "in", "difficulty": 2, "summary": "求矩陣行空間的標準正交基底"}
+{"paper_id": "ncku-107-dm_la", "qno": "1(d)", "points": 5, "format": "calc", "topics": ["la.space.rank", "la.ortho.inner"], "scope": "in", "difficulty": 2, "summary": "求零空間的標準正交基底"}
+{"paper_id": "ncku-107-dm_la", "qno": "1(e)", "points": 5, "format": "calc", "topics": ["la.space.rank", "la.ortho.inner"], "scope": "in", "difficulty": 2, "summary": "求左零空間的標準正交基底"}
+{"paper_id": "ncku-107-dm_la", "qno": "2(a)", "points": 3, "format": "calc", "topics": ["la.eigen.diag"], "scope": "in", "difficulty": 2, "summary": "求矩陣最小多項式", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-107-dm_la", "qno": "2(b)", "points": 3, "format": "calc", "topics": ["la.eigen.diag"], "scope": "in", "difficulty": 2, "summary": "求Jordan標準形", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-107-dm_la", "qno": "2(c)", "points": 4, "format": "calc", "topics": ["la.eigen.diag"], "scope": "in", "difficulty": 2, "summary": "求廣義特徵向量組成的Jordan基底", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-107-dm_la", "qno": "3(a)", "points": 5, "format": "short", "topics": ["la.sym.definite"], "scope": "in", "difficulty": 2, "summary": "判斷對稱矩陣的正定性"}
+{"paper_id": "ncku-107-dm_la", "qno": "3(b)", "points": 5, "format": "short", "topics": ["la.eigen.eigen", "la.sym.definite"], "scope": "in", "difficulty": 2, "summary": "判斷對稱矩陣特徵值的範圍"}
+{"paper_id": "ncku-107-dm_la", "qno": "4", "points": 5, "format": "calc", "topics": ["la.ortho.ls"], "scope": "in", "difficulty": 2, "summary": "計算向量對矩陣行空間的正交投影"}
+{"paper_id": "ncku-107-dm_la", "qno": "5", "points": 15, "format": "calc", "topics": ["prob.event.conditional"], "scope": "in", "difficulty": 2, "summary": "求整數解在額外條件下的條件機率"}
+{"paper_id": "ncku-107-dm_la", "qno": "6", "points": 15, "format": "calc", "topics": ["prob.event.conditional"], "scope": "in", "difficulty": 2, "summary": "以貝氏定理計算抽球的來源機率"}
+{"paper_id": "ncku-107-dm_la", "qno": "7", "points": 10, "format": "calc", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "依初值求高階齊次遞迴解"}
+{"paper_id": "ncku-107-dm_la", "qno": "8", "points": 10, "format": "calc", "topics": ["dm.number.number"], "scope": "in", "difficulty": 2, "summary": "求聯立同餘式的整數解"}

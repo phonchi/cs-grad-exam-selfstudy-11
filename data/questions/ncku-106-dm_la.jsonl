@@ -1,0 +1,13 @@
+{"paper_id": "ncku-106-dm_la", "qno": "1", "points": 15, "format": "calc", "topics": ["la.eigen.power"], "scope": "in", "difficulty": 2, "summary": "求矩陣冪作用於向量的極限", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-106-dm_la", "qno": "2", "points": 10, "format": "short", "topics": ["la.space.space"], "scope": "in", "difficulty": 1, "summary": "判斷不同向量集合是否為子空間"}
+{"paper_id": "ncku-106-dm_la", "qno": "3", "points": 10, "format": "calc", "topics": ["la.space.space"], "scope": "in", "difficulty": 2, "summary": "求滿足線性限制的子空間基底"}
+{"paper_id": "ncku-106-dm_la", "qno": "4", "points": 15, "format": "calc", "topics": ["la.eigen.eigen", "la.eigen.power"], "scope": "in", "difficulty": 2, "summary": "求多項式線性算子函數的特徵對", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-106-dm_la", "qno": "5(a)", "points": 5, "format": "calc", "topics": ["dm.count.basic"], "scope": "in", "difficulty": 2, "summary": "計算有下限的相同物件分配數"}
+{"paper_id": "ncku-106-dm_la", "qno": "5(b)", "points": 5, "format": "calc", "topics": ["dm.count.ie"], "scope": "in", "difficulty": 2, "summary": "計算兼具上下限的相同物件分配數"}
+{"paper_id": "ncku-106-dm_la", "qno": "6(a)", "points": 5, "format": "calc", "topics": ["dm.count.recurrence", "la.det.det"], "scope": "in", "difficulty": 2, "summary": "建立三對角矩陣行列式遞迴式"}
+{"paper_id": "ncku-106-dm_la", "qno": "6(b)", "points": 5, "format": "calc", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "求行列式遞迴通解"}
+{"paper_id": "ncku-106-dm_la", "qno": "6(c)", "points": 5, "format": "calc", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 1, "summary": "由初值推算指定階行列式"}
+{"paper_id": "ncku-106-dm_la", "qno": "7", "points": 10, "format": "calc", "topics": ["dm.count.recurrence"], "scope": "in", "difficulty": 2, "summary": "求非齊次線性遞迴之解"}
+{"paper_id": "ncku-106-dm_la", "qno": "8(a)", "points": 5, "format": "calc", "topics": ["dm.algebra.algebra"], "scope": "in", "difficulty": 2, "summary": "由自訂域的加法單位元求參數"}
+{"paper_id": "ncku-106-dm_la", "qno": "8(b)", "points": 5, "format": "calc", "topics": ["dm.algebra.algebra"], "scope": "in", "difficulty": 2, "summary": "由加法反元素條件求參數"}
+{"paper_id": "ncku-106-dm_la", "qno": "8(c)", "points": 5, "format": "calc", "topics": ["dm.algebra.algebra"], "scope": "in", "difficulty": 2, "summary": "由乘法反元素條件求參數"}

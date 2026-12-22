@@ -1,0 +1,26 @@
+{"paper_id": "ncku-112-co_os", "qno": "1(1)", "points": 2, "format": "mc_single", "topics": ["os.security.protect"], "scope": "in", "difficulty": 1, "summary": "辨識作業系統存取控制及能力式保護"}
+{"paper_id": "ncku-112-co_os", "qno": "1(2)", "points": 2, "format": "mc_single", "topics": ["os.storage.fs", "os.dist.distributed"], "scope": "in", "difficulty": 1, "summary": "判斷檔案系統掛載及網路檔案語義"}
+{"paper_id": "ncku-112-co_os", "qno": "1(3)", "points": 2, "format": "mc_single", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 1, "summary": "辨識檔案配置表與空閒區塊管理特性"}
+{"paper_id": "ncku-112-co_os", "qno": "1(4)", "points": 2, "format": "mc_single", "topics": ["os.memory.demand_paging"], "scope": "in", "difficulty": 1, "summary": "辨識統一虛擬記憶體的頁面快取"}
+{"paper_id": "ncku-112-co_os", "qno": "1(5)", "points": 2, "format": "mc_single", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 1, "summary": "辨識索引循序檔案存取的索引結構"}
+{"paper_id": "ncku-112-co_os", "qno": "1(6)", "points": 2, "format": "mc_single", "topics": ["co.io.io"], "scope": "in", "difficulty": 1, "summary": "辨識輪詢I/O的主要效能耗損"}
+{"paper_id": "ncku-112-co_os", "qno": "1(7)", "points": 2, "format": "mc_single", "topics": ["os.storage.disk"], "scope": "in", "difficulty": 1, "summary": "說明磁碟排程以尋道距離為依據的原因"}
+{"paper_id": "ncku-112-co_os", "qno": "1(8)", "points": 2, "format": "mc_single", "topics": ["os.memory.demand_paging"], "scope": "in", "difficulty": 2, "summary": "辨識多次寫入指令中缺頁的處理機制"}
+{"paper_id": "ncku-112-co_os", "qno": "1(9)", "points": 2, "format": "mc_single", "topics": ["os.sync.semaphore"], "scope": "in", "difficulty": 1, "summary": "判斷Windows同步物件觸發的喚醒行為"}
+{"paper_id": "ncku-112-co_os", "qno": "1(10)", "points": 2, "format": "mc_single", "topics": ["os.sync.semaphore"], "scope": "in", "difficulty": 1, "summary": "辨識Linux自旋鎖的使用限制"}
+{"paper_id": "ncku-112-co_os", "qno": "2(1)", "points": 4, "format": "calc", "topics": ["os.sched.sched"], "scope": "in", "difficulty": 1, "summary": "依Solaris調度表求指定優先級的時間片", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-co_os", "qno": "2(2)", "points": 3, "format": "calc", "topics": ["os.sched.sched"], "scope": "in", "difficulty": 1, "summary": "由時間片耗盡情形查詢新的優先級", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-co_os", "qno": "2(3)", "points": 3, "format": "calc", "topics": ["os.sched.sched"], "scope": "in", "difficulty": 1, "summary": "由I/O阻塞情形查詢新的優先級", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-co_os", "qno": "3(1)", "points": 5, "format": "short", "topics": ["os.storage.disk", "os.storage.ssd"], "scope": "in", "difficulty": 2, "summary": "說明儲存系統長尾延遲的成因"}
+{"paper_id": "ncku-112-co_os", "qno": "3(2)", "points": 5, "format": "short", "topics": ["os.storage.disk", "os.storage.ssd"], "scope": "in", "difficulty": 3, "summary": "提出降低儲存系統長尾延遲的方法"}
+{"paper_id": "ncku-112-co_os", "qno": "4(1)", "points": 2, "format": "calc", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 2, "summary": "由位址空間及頁大小求頁數與頁框數"}
+{"paper_id": "ncku-112-co_os", "qno": "4(2)", "points": 2, "format": "calc", "topics": ["co.memory.translation"], "scope": "in", "difficulty": 2, "summary": "由有效存取時間限制求最低TLB命中率"}
+{"paper_id": "ncku-112-co_os", "qno": "4(3)", "points": 3, "format": "calc", "topics": ["os.memory.demand_paging"], "scope": "in", "difficulty": 2, "summary": "由缺頁機率及服務時間求有效存取時間"}
+{"paper_id": "ncku-112-co_os", "qno": "4(4)", "points": 3, "format": "calc", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 2, "summary": "計算多層頁表所需層數"}
+{"paper_id": "ncku-112-co_os", "qno": "5(1)", "points": 5, "format": "short", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 1, "summary": "說明管線階段間需要的暫存硬體", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-co_os", "qno": "5(2)", "points": 12, "format": "design", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 3, "summary": "找出並修正載入指令寫回資料路徑缺陷", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-co_os", "qno": "5(3)", "points": 8, "format": "calc", "topics": ["co.datapath.single"], "scope": "in", "difficulty": 2, "summary": "比較單週期資料路徑載入與儲存指令延遲"}
+{"paper_id": "ncku-112-co_os", "qno": "5(4)", "points": 5, "format": "calc", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 2, "summary": "計算管線化的時脈週期"}
+{"paper_id": "ncku-112-co_os", "qno": "6(1)", "points": 5, "format": "code", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 2, "summary": "插入NOP避免指令間資料危障"}
+{"paper_id": "ncku-112-co_os", "qno": "6(2)", "points": 5, "format": "code", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 2, "summary": "重排指令降低資料危障停滯週期"}
+{"paper_id": "ncku-112-co_os", "qno": "6(3)", "points": 10, "format": "calc", "topics": ["co.datapath.branch"], "scope": "in", "difficulty": 2, "summary": "比較兩種固定預測策略的迴圈預測正確率"}

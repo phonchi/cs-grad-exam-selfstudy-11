@@ -1,0 +1,19 @@
+{"paper_id": "ncku-108-ds_prog", "qno": "1(1)", "points": 4, "format": "tf", "topics": ["ds.graph.traversal", "ds.graph.repr"], "scope": "in", "difficulty": 1, "summary": "判斷相鄰矩陣表示下DFS的複雜度"}
+{"paper_id": "ncku-108-ds_prog", "qno": "1(2)", "points": 4, "format": "tf", "topics": ["algo.graph.mst", "algo.graph.sssp"], "scope": "in", "difficulty": 2, "summary": "判斷最小生成樹路徑是否必為最短路徑"}
+{"paper_id": "ncku-108-ds_prog", "qno": "1(3)", "points": 4, "format": "tf", "topics": ["ds.hash.open_addressing", "ds.hash.chaining"], "scope": "in", "difficulty": 2, "summary": "比較開放定址與鏈結雜湊搜尋最壞成本"}
+{"paper_id": "ncku-108-ds_prog", "qno": "2(1)", "points": 7, "format": "calc", "topics": ["algo.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "計算AOE網路各活動最早與最晚開始時間", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-108-ds_prog", "qno": "2(2)", "points": 7, "format": "calc", "topics": ["algo.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "辨識AOE網路的要徑活動", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-108-ds_prog", "qno": "2(3)", "points": 4, "format": "calc", "topics": ["algo.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "列出AOE網路的所有要徑", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-108-ds_prog", "qno": "3(1)", "points": 5, "format": "calc", "topics": ["ds.misc.other"], "scope": "in", "difficulty": 2, "summary": "由有序串列建立勝者樹〔缺：競賽樹〕", "flags": ["ocr_figure", "gap"]}
+{"paper_id": "ncku-108-ds_prog", "qno": "3(2)", "points": 5, "format": "calc", "topics": ["ds.misc.other"], "scope": "in", "difficulty": 2, "summary": "追蹤勝者樹輸出後的更新〔缺：競賽樹〕", "flags": ["ocr_figure", "gap"]}
+{"paper_id": "ncku-108-ds_prog", "qno": "3(3)", "points": 5, "format": "calc", "topics": ["ds.misc.other"], "scope": "in", "difficulty": 2, "summary": "將勝者樹轉為敗者樹〔缺：競賽樹〕", "flags": ["ocr_figure", "gap"]}
+{"paper_id": "ncku-108-ds_prog", "qno": "3(4)", "points": 5, "format": "calc", "topics": ["ds.misc.other"], "scope": "in", "difficulty": 2, "summary": "推導勝者樹多路合併時間〔缺：競賽樹〕", "flags": ["gap"]}
+{"paper_id": "ncku-108-ds_prog", "qno": "4", "points": 10, "format": "short", "topics": ["algo.np.npc"], "scope": "in", "difficulty": 2, "summary": "說明證明問題為NP完全的步驟"}
+{"paper_id": "ncku-108-ds_prog", "qno": "5", "points": 10, "format": "design", "topics": ["ds.graph.traversal"], "scope": "in", "difficulty": 3, "summary": "設計與邊數無關的無向圖環路偵測方法"}
+{"paper_id": "ncku-108-ds_prog", "qno": "6(a)", "points": 2, "format": "tf", "topics": ["algo.dp.knapsack", "algo.greedy.greedy"], "scope": "in", "difficulty": 2, "summary": "判斷貪婪法對零一背包的適用性"}
+{"paper_id": "ncku-108-ds_prog", "qno": "6(b)", "points": 2, "format": "tf", "topics": ["ds.graph.traversal"], "scope": "in", "difficulty": 1, "summary": "辨識無向圖DFS的邊分類"}
+{"paper_id": "ncku-108-ds_prog", "qno": "6(c)", "points": 2, "format": "tf", "topics": ["algo.dp.design"], "scope": "in", "difficulty": 1, "summary": "判斷由上而下記憶化能否減少重複運算"}
+{"paper_id": "ncku-108-ds_prog", "qno": "6(d)", "points": 2, "format": "tf", "topics": ["algo.dp.design"], "scope": "in", "difficulty": 2, "summary": "判斷最長簡單路徑的最佳子結構"}
+{"paper_id": "ncku-108-ds_prog", "qno": "6(e)", "points": 2, "format": "tf", "topics": ["algo.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "判斷拓樸排序與DFS回邊的關係"}
+{"paper_id": "ncku-108-ds_prog", "qno": "7", "points": 10, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "用主定理求遞迴時間界"}
+{"paper_id": "ncku-108-ds_prog", "qno": "8", "points": 10, "format": "calc", "topics": ["ds.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "依指定鄰點次序建立BFS生成樹", "flags": ["ocr_figure"]}

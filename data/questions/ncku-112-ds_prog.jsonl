@@ -1,0 +1,17 @@
+{"paper_id": "ncku-112-ds_prog", "qno": "1", "points": 5, "format": "mc_multi", "topics": ["ds.tree.binary", "ds.tree.bst"], "scope": "in", "difficulty": 2, "summary": "判斷二元樹性質、陣列表示及搜尋成本", "flags": ["ambiguous_topic"]}
+{"paper_id": "ncku-112-ds_prog", "qno": "2", "points": 5, "format": "mc_multi", "topics": ["ds.tree.heap", "ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "判斷最大堆積刪除後的節點及走訪性質", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-ds_prog", "qno": "3", "points": 5, "format": "mc_multi", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "判斷Prim選邊次序與改變邊集合的影響", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-ds_prog", "qno": "4", "points": 5, "format": "mc_multi", "topics": ["ds.tree.avl"], "scope": "in", "difficulty": 2, "summary": "判斷哪些插入刪除會使AVL失衡", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-ds_prog", "qno": "5", "points": 5, "format": "mc_multi", "topics": ["ds.tree.redblack"], "scope": "in", "difficulty": 2, "summary": "判斷紅黑樹連續插入後的結構及顏色", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-ds_prog", "qno": "6", "points": 5, "format": "mc_multi", "topics": ["ds.tree.btree", "ds.tree.multiway"], "scope": "in", "difficulty": 2, "summary": "比較多路搜尋樹與B樹及紅黑樹性質", "flags": ["ambiguous_topic"]}
+{"paper_id": "ncku-112-ds_prog", "qno": "7", "points": 5, "format": "mc_multi", "topics": ["ds.hash.open_addressing"], "scope": "in", "difficulty": 2, "summary": "由線性探查結果反推可能的插入順序", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-112-ds_prog", "qno": "8", "points": 5, "format": "mc_multi", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "判斷交換元素後是否維持min-max堆積"}
+{"paper_id": "ncku-112-ds_prog", "qno": "9", "points": 5, "format": "mc_multi", "topics": ["ds.tree.trie"], "scope": "in", "difficulty": 2, "summary": "追蹤Patricia樹插入與刪除後的指標", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-112-ds_prog", "qno": "10", "points": 5, "format": "mc_multi", "topics": ["ds.tree.trie"], "scope": "in", "difficulty": 2, "summary": "比較前綴樹、數位搜尋樹及Patricia的成本"}
+{"paper_id": "ncku-112-ds_prog", "qno": "11", "points": 10, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 3, "summary": "求含對數分母成本的分治遞迴緊界"}
+{"paper_id": "ncku-112-ds_prog", "qno": "12(a)", "points": 3, "format": "fill", "topics": ["algo.dp.interval"], "scope": "in", "difficulty": 2, "summary": "補上矩陣鏈乘的區間終點索引"}
+{"paper_id": "ncku-112-ds_prog", "qno": "12(b)", "points": 4, "format": "fill", "topics": ["algo.dp.interval"], "scope": "in", "difficulty": 2, "summary": "補上矩陣鏈乘的候選分割成本"}
+{"paper_id": "ncku-112-ds_prog", "qno": "12(c)", "points": 3, "format": "fill", "topics": ["algo.dp.interval"], "scope": "in", "difficulty": 1, "summary": "補上矩陣鏈乘的最佳分割紀錄"}
+{"paper_id": "ncku-112-ds_prog", "qno": "13", "points": 10, "format": "calc", "topics": ["ds.sort.compare"], "scope": "in", "difficulty": 2, "summary": "追蹤堆積排序的建堆與反覆取根步驟"}
+{"paper_id": "ncku-112-ds_prog", "qno": "14", "points": 10, "format": "calc", "topics": ["algo.dp.interval"], "scope": "in", "difficulty": 2, "summary": "求具有指定搜尋機率的最佳BST成本及結構"}
+{"paper_id": "ncku-112-ds_prog", "qno": "15", "points": 10, "format": "calc", "topics": ["algo.graph.flow"], "scope": "in", "difficulty": 2, "summary": "求指定容量網路的最大流量", "flags": ["ocr_figure", "ocr_garbled"]}

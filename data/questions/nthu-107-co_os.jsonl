@@ -1,0 +1,24 @@
+{"paper_id": "nthu-107-co_os", "qno": "1", "points": 3, "format": "calc", "topics": ["os.sched.sched"], "scope": "in", "difficulty": 2, "summary": "依輪轉排程及切換開銷求處理器利用率"}
+{"paper_id": "nthu-107-co_os", "qno": "2(a)", "points": 6, "format": "calc", "topics": ["os.sched.sched"], "scope": "in", "difficulty": 2, "summary": "畫出不同 CPU 排程策略的甘特圖"}
+{"paper_id": "nthu-107-co_os", "qno": "2(b)", "points": 6, "format": "calc", "topics": ["os.sched.sched"], "scope": "in", "difficulty": 2, "summary": "計算各行程在不同排程策略下的等待時間"}
+{"paper_id": "nthu-107-co_os", "qno": "3", "points": 10, "format": "calc", "topics": ["os.deadlock.deadlock"], "scope": "in", "difficulty": 2, "summary": "追蹤銀行家演算法逐輪釋回的可用資源量"}
+{"paper_id": "nthu-107-co_os", "qno": "4(a)", "points": 2, "format": "short", "topics": ["os.memory.demand_paging"], "scope": "in", "difficulty": 1, "summary": "解釋分頁表髒位元在頁面回寫的作用"}
+{"paper_id": "nthu-107-co_os", "qno": "4(b)", "points": 2, "format": "short", "topics": ["os.memory.alloc"], "scope": "in", "difficulty": 2, "summary": "解釋雙層頁表的頁號欄位寬度設計"}
+{"paper_id": "nthu-107-co_os", "qno": "4(c)", "points": 3, "format": "calc", "topics": ["co.memory.translation"], "scope": "in", "difficulty": 2, "summary": "追蹤 TLB 存取序列並計算有效存取時間"}
+{"paper_id": "nthu-107-co_os", "qno": "4(d)", "points": 4, "format": "calc", "topics": ["co.memory.translation"], "scope": "in", "difficulty": 2, "summary": "依虛實位址與內層頁表基址求頁表項目"}
+{"paper_id": "nthu-107-co_os", "qno": "5(a)", "points": 3, "format": "short", "topics": ["co.io.io"], "scope": "in", "difficulty": 2, "summary": "比較輪詢與中斷驅動輸入輸出的使用時機"}
+{"paper_id": "nthu-107-co_os", "qno": "5(b)", "points": 5, "format": "short", "topics": ["co.io.io"], "scope": "in", "difficulty": 2, "summary": "說明 DMA 資料傳輸步驟及效能優點"}
+{"paper_id": "nthu-107-co_os", "qno": "6(a)", "points": 2, "format": "short", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 2, "summary": "選擇適用於交換空間的檔案配置方式"}
+{"paper_id": "nthu-107-co_os", "qno": "6(b)", "points": 2, "format": "short", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 2, "summary": "選擇支援資料庫記錄操作的檔案配置方式"}
+{"paper_id": "nthu-107-co_os", "qno": "6(c)", "points": 2, "format": "short", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 2, "summary": "選擇適合持續追加紀錄的檔案配置方式"}
+{"paper_id": "nthu-107-co_os", "qno": "7(a)", "points": 4, "format": "short", "topics": ["co.isa.isa"], "scope": "in", "difficulty": 2, "summary": "說明不同定址模式適用的高階語言運算"}
+{"paper_id": "nthu-107-co_os", "qno": "7(b)", "points": 4, "format": "short", "topics": ["co.isa.isa"], "scope": "in", "difficulty": 2, "summary": "比較指令集支援多種定址模式的設計取捨"}
+{"paper_id": "nthu-107-co_os", "qno": "7(c)", "points": 4, "format": "short", "topics": ["co.isa.isa"], "scope": "in", "difficulty": 2, "summary": "解釋算術指令限制記憶體運算元的原因"}
+{"paper_id": "nthu-107-co_os", "qno": "8(a)", "points": 4, "format": "short", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 1, "summary": "解釋管線化的三種主要危障"}
+{"paper_id": "nthu-107-co_os", "qno": "8(b)", "points": 5, "format": "calc", "topics": ["co.datapath.branch"], "scope": "in", "difficulty": 2, "summary": "依分支預測正確率及懲罰週期計算 CPI"}
+{"paper_id": "nthu-107-co_os", "qno": "8(c)", "points": 4, "format": "short", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 2, "summary": "說明縮短處理器管線深度的設計考量"}
+{"paper_id": "nthu-107-co_os", "qno": "9", "points": 6, "format": "design", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 3, "summary": "構造直接對映快取優於全相聯快取的存取序列"}
+{"paper_id": "nthu-107-co_os", "qno": "10(a)", "points": 2, "format": "short", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 1, "summary": "說明快取寫入緩衝區的功能"}
+{"paper_id": "nthu-107-co_os", "qno": "10(b)", "points": 2, "format": "short", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 1, "summary": "說明直寫式快取的寫入政策"}
+{"paper_id": "nthu-107-co_os", "qno": "10(c)", "points": 10, "format": "calc", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "依統一快取失誤率及記憶體延遲求有效 CPI"}
+{"paper_id": "nthu-107-co_os", "qno": "11", "points": 5, "format": "calc", "topics": ["os.storage.disk"], "scope": "in", "difficulty": 2, "summary": "由尋道旋轉及傳輸延遲計算平均磁區讀取時間"}

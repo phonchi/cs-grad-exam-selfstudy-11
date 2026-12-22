@@ -1,0 +1,21 @@
+{"paper_id": "ncku-113-ds_prog", "qno": "1(i)", "points": 3, "format": "mc_single", "topics": ["ds.tree.bst"], "scope": "in", "difficulty": 2, "summary": "追蹤BST插入後指定節點所在層"}
+{"paper_id": "ncku-113-ds_prog", "qno": "1(ii)", "points": 2, "format": "mc_single", "topics": ["ds.tree.bst"], "scope": "in", "difficulty": 2, "summary": "辨識BST刪除根節點的合適替代鍵"}
+{"paper_id": "ncku-113-ds_prog", "qno": "2(i)", "points": 1, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "由鍵序列建最大堆並判斷節點層數"}
+{"paper_id": "ncku-113-ds_prog", "qno": "2(ii)", "points": 1, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "由鍵序列建最小堆並判斷結構"}
+{"paper_id": "ncku-113-ds_prog", "qno": "2(iii)", "points": 3, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "建立對稱min-max堆積並判斷刪除及結構"}
+{"paper_id": "ncku-113-ds_prog", "qno": "3(i)", "points": 2, "format": "mc_single", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "由後序及中序重建樹並求層序"}
+{"paper_id": "ncku-113-ds_prog", "qno": "3(ii)", "points": 3, "format": "mc_single", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "由後序及中序重建樹並求前序"}
+{"paper_id": "ncku-113-ds_prog", "qno": "4(i)", "points": 2, "format": "mc_single", "topics": ["ds.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "由圖判斷BFS及DFS可能走訪順序", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-113-ds_prog", "qno": "4(ii)", "points": 3, "format": "mc_single", "topics": ["algo.graph.mst"], "scope": "in", "difficulty": 2, "summary": "求最大生成樹並判斷其性質", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-113-ds_prog", "qno": "5(i)", "points": 3, "format": "mc_single", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "依Bloom filter狀態判斷插入刪除與查詢"}
+{"paper_id": "ncku-113-ds_prog", "qno": "5(ii)", "points": 2, "format": "mc_single", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "求Bloom filter最低偽陽性率的雜湊函數數量"}
+{"paper_id": "ncku-113-ds_prog", "qno": "6", "points": 5, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "追蹤左偏堆刪除最小鍵後的結構", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-113-ds_prog", "qno": "7", "points": 5, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 3, "summary": "追蹤Fibonacci heap降鍵、刪除及插入", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-113-ds_prog", "qno": "8", "points": 5, "format": "mc_single", "topics": ["ds.tree.redblack"], "scope": "in", "difficulty": 2, "summary": "辨識紅黑樹插入後的顏色與結構", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-113-ds_prog", "qno": "9", "points": 5, "format": "mc_single", "topics": ["ds.tree.btree"], "scope": "in", "difficulty": 2, "summary": "判斷B+樹插入或刪除後的索引鍵", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-113-ds_prog", "qno": "10", "points": 5, "format": "mc_single", "topics": ["ds.tree.trie"], "scope": "in", "difficulty": 2, "summary": "辨認二元前綴樹轉換Patricia的正確結果", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-113-ds_prog", "qno": "11", "points": 10, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "分析區塊矩陣分治遞迴的漸近緊界"}
+{"paper_id": "ncku-113-ds_prog", "qno": "12", "points": 10, "format": "calc", "topics": ["algo.dp.interval"], "scope": "in", "difficulty": 2, "summary": "將多層線性神經網路轉為矩陣鏈乘最佳化"}
+{"paper_id": "ncku-113-ds_prog", "qno": "13", "points": 10, "format": "fill", "topics": ["algo.dp.sequence"], "scope": "in", "difficulty": 2, "summary": "寫出最長共同子序列的遞迴關係"}
+{"paper_id": "ncku-113-ds_prog", "qno": "14", "points": 10, "format": "short", "topics": ["algo.analysis.lowerbound"], "scope": "in", "difficulty": 1, "summary": "求比較交換式排序的最壞時間下界"}
+{"paper_id": "ncku-113-ds_prog", "qno": "15", "points": 10, "format": "calc", "topics": ["algo.graph.sssp"], "scope": "in", "difficulty": 2, "summary": "以差分限制建圖判斷可行性並求解"}

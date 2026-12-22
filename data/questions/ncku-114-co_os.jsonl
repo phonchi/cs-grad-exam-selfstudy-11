@@ -1,0 +1,20 @@
+{"paper_id": "ncku-114-co_os", "qno": "1(a)", "points": 5, "format": "tf", "topics": ["co.memory.cache_hierarchy"], "scope": "in", "difficulty": 1, "summary": "判斷兩級記憶體適當的延遲關係"}
+{"paper_id": "ncku-114-co_os", "qno": "1(b)", "points": 5, "format": "tf", "topics": ["co.memory.cache_hierarchy"], "scope": "in", "difficulty": 2, "summary": "判斷兩級記憶體容量及成本的最佳配置"}
+{"paper_id": "ncku-114-co_os", "qno": "1(c)", "points": 5, "format": "tf", "topics": ["co.memory.cache_hierarchy"], "scope": "in", "difficulty": 2, "summary": "綜合判斷兩級記憶體的成本及延遲設計"}
+{"paper_id": "ncku-114-co_os", "qno": "2(a)", "points": 5, "format": "tf", "topics": ["prob.random.distribution", "prob.event.conditional"], "scope": "in", "difficulty": 2, "summary": "判斷指數執行時間的無記憶性"}
+{"paper_id": "ncku-114-co_os", "qno": "2(b)", "points": 5, "format": "tf", "topics": ["os.sched.sched", "prob.random.moments"], "scope": "in", "difficulty": 2, "summary": "依執行時間分布判斷最短工作優先次序"}
+{"paper_id": "ncku-114-co_os", "qno": "2(c)", "points": 5, "format": "tf", "topics": ["prob.random.moments", "os.sched.sched"], "scope": "in", "difficulty": 2, "summary": "判斷行程總完成時間的期望值"}
+{"paper_id": "ncku-114-co_os", "qno": "3(a)", "points": 5, "format": "tf", "topics": ["os.storage.fs", "ds.tree.balanced_other"], "scope": "in", "difficulty": 2, "summary": "評估鍵值檔案區塊快取與記憶體索引設計"}
+{"paper_id": "ncku-114-co_os", "qno": "3(b)", "points": 5, "format": "tf", "topics": ["os.storage.io"], "scope": "in", "difficulty": 1, "summary": "判斷鍵值檔案的延遲寫回機制"}
+{"paper_id": "ncku-114-co_os", "qno": "3(c)", "points": 5, "format": "tf", "topics": ["os.storage.fs"], "scope": "in", "difficulty": 2, "summary": "判斷檔案索引的快取副本一致性"}
+{"paper_id": "ncku-114-co_os", "qno": "3(d)", "points": 5, "format": "tf", "topics": ["os.deadlock.deadlock"], "scope": "in", "difficulty": 2, "summary": "判斷鍵值更新同時取得兩個鎖的死結風險"}
+{"paper_id": "ncku-114-co_os", "qno": "4(a)", "points": 5, "format": "tf", "topics": ["co.isa.isa"], "scope": "in", "difficulty": 1, "summary": "判斷指令集架構對實體實作的抽象程度"}
+{"paper_id": "ncku-114-co_os", "qno": "4(b)", "points": 5, "format": "tf", "topics": ["co.io.multicore"], "scope": "in", "difficulty": 1, "summary": "辨識平行運算的強擴展性"}
+{"paper_id": "ncku-114-co_os", "qno": "4(c)", "points": 5, "format": "tf", "topics": ["co.memory.cache_hierarchy"], "scope": "in", "difficulty": 1, "summary": "判斷多級快取命中時間及失誤率設計目標"}
+{"paper_id": "ncku-114-co_os", "qno": "4(d)", "points": 5, "format": "tf", "topics": ["co.datapath.pipeline"], "scope": "in", "difficulty": 1, "summary": "判斷管線各指令週期數對吞吐量的影響"}
+{"paper_id": "ncku-114-co_os", "qno": "4(e)", "points": 5, "format": "tf", "topics": ["co.arith.int"], "scope": "in", "difficulty": 2, "summary": "判斷加法器位元數及進位延遲的關係"}
+{"paper_id": "ncku-114-co_os", "qno": "4(f)", "points": 5, "format": "tf", "topics": ["co.isa.isa"], "scope": "in", "difficulty": 2, "summary": "判斷RISC-V分支與跳躍位移可達範圍"}
+{"paper_id": "ncku-114-co_os", "qno": "5(a)", "points": 5, "format": "short", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 1, "summary": "辨識矩陣迴圈中的時間區域性"}
+{"paper_id": "ncku-114-co_os", "qno": "5(b)", "points": 5, "format": "short", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 1, "summary": "辨識矩陣迴圈中的空間區域性"}
+{"paper_id": "ncku-114-co_os", "qno": "5(c)", "points": 5, "format": "calc", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "計算存放所有被參考元素所需快取區塊數"}
+{"paper_id": "ncku-114-co_os", "qno": "5(d)", "points": 5, "format": "short", "topics": ["co.memory.cache"], "scope": "in", "difficulty": 2, "summary": "說明依循序存取預取快取區塊的技術"}

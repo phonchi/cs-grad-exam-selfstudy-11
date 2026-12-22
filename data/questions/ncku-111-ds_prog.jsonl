@@ -1,0 +1,29 @@
+{"paper_id": "ncku-111-ds_prog", "qno": "1(A)", "points": 2, "format": "code", "topics": ["ds.linear.stack"], "scope": "in", "difficulty": 1, "summary": "補全鏈結堆疊的彈出操作"}
+{"paper_id": "ncku-111-ds_prog", "qno": "1(B)", "points": 2, "format": "code", "topics": ["ds.linear.stack"], "scope": "in", "difficulty": 1, "summary": "補全鏈結堆疊的推入操作"}
+{"paper_id": "ncku-111-ds_prog", "qno": "2", "points": 2, "format": "mc_single", "topics": ["ds.tree.unionfind"], "scope": "in", "difficulty": 2, "summary": "依樹高合併規則選出集合樹結果", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "3(i)", "points": 2, "format": "mc_single", "topics": ["ds.tree.redblack"], "scope": "in", "difficulty": 2, "summary": "辨識紅黑樹插入後的拓樸與配色", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "3(ii)", "points": 3, "format": "calc", "topics": ["ds.tree.multiway", "ds.tree.redblack"], "scope": "in", "difficulty": 2, "summary": "將插入調整後的紅黑樹轉為2-3-4樹", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "4", "points": 4, "format": "mc_multi", "topics": ["ds.hash.hashing"], "scope": "in", "difficulty": 2, "summary": "依Bloom filter位元與雜湊判定成員資格"}
+{"paper_id": "ncku-111-ds_prog", "qno": "5", "points": 2, "format": "calc", "topics": ["ds.tree.btree"], "scope": "in", "difficulty": 2, "summary": "追蹤B樹連續刪除後的結構", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "6(i)", "points": 2, "format": "calc", "topics": ["ds.tree.trie"], "scope": "in", "difficulty": 2, "summary": "追蹤Patricia樹連續插入後的結構", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "6(ii)", "points": 3, "format": "calc", "topics": ["ds.tree.trie"], "scope": "in", "difficulty": 2, "summary": "將Patricia樹轉為壓縮二元前綴樹", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "7", "points": 2, "format": "mc_multi", "topics": ["ds.graph.traversal"], "scope": "in", "difficulty": 2, "summary": "選出圖上可能的DFS訪問順序", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "8", "points": 4, "format": "fill", "topics": ["ds.hash.open_addressing"], "scope": "in", "difficulty": 2, "summary": "以線性探查完成雜湊表插入"}
+{"paper_id": "ncku-111-ds_prog", "qno": "9(A)", "points": 1, "format": "code", "topics": ["ds.sort.compare"], "scope": "in", "difficulty": 2, "summary": "補上快速排序分割時的索引更新", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "9(B)", "points": 1, "format": "code", "topics": ["ds.sort.compare"], "scope": "in", "difficulty": 1, "summary": "補上快速排序分割的傳回值", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "9(C)", "points": 1, "format": "code", "topics": ["ds.sort.compare"], "scope": "in", "difficulty": 2, "summary": "補上快速排序左側遞迴參數", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "9(D)", "points": 1, "format": "code", "topics": ["ds.sort.compare"], "scope": "in", "difficulty": 2, "summary": "補上快速排序右側遞迴參數", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "10(i)", "points": 2, "format": "mc_single", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 1, "summary": "辨識二元樹遞迴函數的走訪次序"}
+{"paper_id": "ncku-111-ds_prog", "qno": "10(ii)", "points": 2, "format": "mc_single", "topics": ["ds.tree.binary"], "scope": "in", "difficulty": 2, "summary": "追蹤二元樹鏡射後的葉節點", "flags": ["ocr_figure"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "11(i)", "points": 2, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "追蹤最小堆積刪除根後的陣列內容", "flags": ["ocr_garbled"]}
+{"paper_id": "ncku-111-ds_prog", "qno": "11(ii)", "points": 2, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "追蹤最小堆積再次刪除後的陣列內容"}
+{"paper_id": "ncku-111-ds_prog", "qno": "11(iii)", "points": 2, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "追蹤最小堆積插入後的陣列內容"}
+{"paper_id": "ncku-111-ds_prog", "qno": "12(i)", "points": 2, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "補足Fibonacci heap降鍵的切割條件"}
+{"paper_id": "ncku-111-ds_prog", "qno": "12(ii)", "points": 2, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 2, "summary": "補足Fibonacci heap切割時的父指標更新"}
+{"paper_id": "ncku-111-ds_prog", "qno": "12(iii)", "points": 2, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 1, "summary": "辨識Fibonacci heap降鍵的攤銷時間"}
+{"paper_id": "ncku-111-ds_prog", "qno": "12(iv)", "points": 2, "format": "mc_single", "topics": ["ds.tree.heap"], "scope": "in", "difficulty": 1, "summary": "辨識Fibonacci heap插入的時間複雜度"}
+{"paper_id": "ncku-111-ds_prog", "qno": "13", "points": 10, "format": "calc", "topics": ["algo.analysis.recurrence"], "scope": "in", "difficulty": 2, "summary": "求多分支遞迴式的漸近緊界"}
+{"paper_id": "ncku-111-ds_prog", "qno": "14", "points": 10, "format": "calc", "topics": ["algo.dp.interval"], "scope": "in", "difficulty": 2, "summary": "依成功與失敗搜尋機率算最佳BST成本"}
+{"paper_id": "ncku-111-ds_prog", "qno": "15", "points": 10, "format": "design", "topics": ["algo.graph.traversal", "dm.graph.bipartite"], "scope": "in", "difficulty": 3, "summary": "設計強連通有向圖的奇數長環偵測"}
+{"paper_id": "ncku-111-ds_prog", "qno": "16", "points": 10, "format": "calc", "topics": ["algo.graph.sssp"], "scope": "in", "difficulty": 2, "summary": "以最短路徑方法求差分限制的可行解"}
+{"paper_id": "ncku-111-ds_prog", "qno": "17", "points": 10, "format": "calc", "topics": ["algo.np.approx"], "scope": "in", "difficulty": 3, "summary": "推導貪婪集合覆蓋演算法的近似比"}
