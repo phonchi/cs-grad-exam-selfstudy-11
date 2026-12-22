@@ -1,0 +1,1818 @@
+{
+  "ncku-style-1": {
+    "section": "style",
+    "claim": "以卷計，程式設計、計算機數學與計算機組織與系統的題幹和選項以英文為主，中文可見於卷首、分段標題、作答指示及題內名詞註解。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 30,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "卷",
+    "hits": [
+      {
+        "key": "ncku-106-co_os#1(1)",
+        "year": 106,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-dm_la#1",
+        "year": 106,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-ds_prog#1(a)",
+        "year": 106,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-107-co_os#1(1)",
+        "year": 107,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-107-dm_la#1(a)",
+        "year": 107,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_6.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-107-ds_prog#1",
+        "year": 107,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-co_os#1(1)",
+        "year": 108,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-dm_la#1",
+        "year": 108,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#1(1)",
+        "year": 108,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-co_os#1",
+        "year": 109,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-dm_la#1(a)",
+        "year": 109,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-1(1)",
+        "year": 109,
+        "qno": "I-1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-co_os#1(1)",
+        "year": 110,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-dm_la#1(a)",
+        "year": 110,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#1",
+        "year": 110,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-co_os#1(a)",
+        "year": 111,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-dm_la#1(a)",
+        "year": 111,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#1(A)",
+        "year": 111,
+        "qno": "1(A)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-co_os#1(1)",
+        "year": 112,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-dm_la#1",
+        "year": 112,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#1",
+        "year": 112,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-co_os#1(1)",
+        "year": 113,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-dm_la#1",
+        "year": 113,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#1(i)",
+        "year": 113,
+        "qno": "1(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-co_os#1(a)",
+        "year": 114,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-dm_la#1(I)",
+        "year": 114,
+        "qno": "1(I)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#1",
+        "year": 114,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#CO-1(1)",
+        "year": 115,
+        "qno": "CO-1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-dm_la#1",
+        "year": 115,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#I-I-1",
+        "year": 115,
+        "qno": "I-I-1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-style-2": {
+    "section": "style",
+    "claim": "以卷計，收錄考科未另列演算法卷，程式設計卷前段為資料結構，後段為演算法，配分各占一半。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 10,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "卷",
+    "hits": [
+      {
+        "key": "ncku-106-ds_prog#6(a)",
+        "year": 106,
+        "qno": "6(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-107-ds_prog#6",
+        "year": 107,
+        "qno": "6",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#4",
+        "year": 108,
+        "qno": "4",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#II-1",
+        "year": 109,
+        "qno": "II-1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#6(1)",
+        "year": 110,
+        "qno": "6(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#13",
+        "year": 111,
+        "qno": "13",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#11",
+        "year": 112,
+        "qno": "11",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#11",
+        "year": 113,
+        "qno": "11",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#14",
+        "year": 114,
+        "qno": "14",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-12",
+        "year": 115,
+        "qno": "II-I-12",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-style-3": {
+    "section": "style",
+    "claim": "計組與系統卷給定程式片段，比較多核心或 SIMD 與原執行方式的效能，要求計算加速比或比較快慢。",
+    "hit_years": [
+      108,
+      113
+    ],
+    "hit_count": 5,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-108-co_os#2(1)",
+        "year": 108,
+        "qno": "2(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-co_os#2(2)",
+        "year": 108,
+        "qno": "2(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-co_os#2(3)",
+        "year": 108,
+        "qno": "2(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-co_os#6(2)",
+        "year": 113,
+        "qno": "6(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-co_os#6(3)",
+        "year": 113,
+        "qno": "6(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-style-4": {
+    "section": "style",
+    "claim": "以卷計，程式設計自 111 起連續出現選擇題，107 已有搜尋路徑選擇題。計組與系統在 112、113、115 有選擇或配對題，計算機數學在 114 採單選與是非，115 回到寫答。",
+    "hit_years": [
+      107,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 10,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "卷",
+    "hits": [
+      {
+        "key": "ncku-107-ds_prog#1",
+        "year": 107,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#2",
+        "year": 111,
+        "qno": "2",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-co_os#1(1)",
+        "year": 112,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#1",
+        "year": 112,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-co_os#1(1)",
+        "year": 113,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#1(i)",
+        "year": 113,
+        "qno": "1(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-dm_la#1(I)",
+        "year": 114,
+        "qno": "1(I)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#1",
+        "year": 114,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#CO-1(1)",
+        "year": 115,
+        "qno": "CO-1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#I-II-1",
+        "year": 115,
+        "qno": "I-II-1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-style-5": {
+    "section": "style",
+    "claim": "跨年可見最小生成樹路徑必為最短路徑、列等價必保留行列式這些命題重現，以及索引循序存取題整組選項重現。",
+    "hit_years": [
+      108,
+      109,
+      112,
+      114,
+      115
+    ],
+    "hit_count": 6,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-108-ds_prog#1(2)",
+        "year": 108,
+        "qno": "1(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-1(3)",
+        "year": 109,
+        "qno": "I-1(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-co_os#1(5)",
+        "year": 112,
+        "qno": "1(5)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-dm_la#10(c)",
+        "year": 112,
+        "qno": "10(c)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-dm_la#7",
+        "year": 114,
+        "qno": "7",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#OS-I-3",
+        "year": 115,
+        "qno": "OS-I-3",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-template-1": {
+    "section": "template",
+    "claim": "給程式設計卷的時間遞迴式或分治程序，分析執行時間的漸近成長，按題意交緊界或遞迴的解。指定主定理時依指令使用，要求說明不適用原因時須另作說明。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 15,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "regular"
+    },
+    "hits": [
+      {
+        "key": "ncku-106-ds_prog#8",
+        "year": 106,
+        "qno": "8",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-107-ds_prog#9",
+        "year": 107,
+        "qno": "9",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#7",
+        "year": 108,
+        "qno": "7",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#II-2",
+        "year": 109,
+        "qno": "II-2",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#II-5",
+        "year": 109,
+        "qno": "II-5",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#6(1)",
+        "year": 110,
+        "qno": "6(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#6(2)",
+        "year": 110,
+        "qno": "6(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#6(3)",
+        "year": 110,
+        "qno": "6(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#6(4)",
+        "year": 110,
+        "qno": "6(4)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#6(5)",
+        "year": 110,
+        "qno": "6(5)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#13",
+        "year": 111,
+        "qno": "13",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#11",
+        "year": 112,
+        "qno": "11",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#11",
+        "year": 113,
+        "qno": "11",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#14",
+        "year": 114,
+        "qno": "14",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-II-1(3)",
+        "year": 115,
+        "qno": "II-II-1(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-template-2": {
+    "section": "template",
+    "claim": "給已排序鍵及成功、失敗搜尋機率，求使期望搜尋成本最低的二元搜尋樹成本，112 另交樹的結構。",
+    "hit_years": [
+      106,
+      111,
+      112
+    ],
+    "hit_count": 3,
+    "checked_years_count": 5,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    },
+    "hits": [
+      {
+        "key": "ncku-106-ds_prog#5",
+        "year": 106,
+        "qno": "5",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#14",
+        "year": 111,
+        "qno": "14",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#14",
+        "year": 112,
+        "qno": "14",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-template-3": {
+    "section": "template",
+    "claim": "給加權無向圖或實作選邊的程式，依題意求最小或最大生成樹的成本、結構、指定次序的邊或程式輸出，或選出關於生成樹的正確敘述。",
+    "hit_years": [
+      107,
+      109,
+      110,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 9,
+    "checked_years_count": 9,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    },
+    "hits": [
+      {
+        "key": "ncku-107-ds_prog#2",
+        "year": 107,
+        "qno": "2",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-3",
+        "year": 109,
+        "qno": "I-3",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#5",
+        "year": 110,
+        "qno": "5",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#3",
+        "year": 112,
+        "qno": "3",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#4(ii)",
+        "year": 113,
+        "qno": "4(ii)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#13(a)",
+        "year": 114,
+        "qno": "13(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#13(b)",
+        "year": 114,
+        "qno": "13(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#13(c)",
+        "year": 114,
+        "qno": "13(c)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#I-II-6",
+        "year": 115,
+        "qno": "I-II-6",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-template-4": {
+    "section": "template",
+    "claim": "給非程式題的具體樹、圖、雜湊或集合資料，依指定操作、查詢、走訪或轉換條件，選出相符的結果、可行序列或違反性質的選項。",
+    "hit_years": [
+      107,
+      111,
+      112,
+      113,
+      114
+    ],
+    "hit_count": 36,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    },
+    "hits": [
+      {
+        "key": "ncku-107-ds_prog#1",
+        "year": 107,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#11(i)",
+        "year": 111,
+        "qno": "11(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#11(ii)",
+        "year": 111,
+        "qno": "11(ii)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#11(iii)",
+        "year": 111,
+        "qno": "11(iii)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#2",
+        "year": 111,
+        "qno": "2",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#3(i)",
+        "year": 111,
+        "qno": "3(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#4",
+        "year": 111,
+        "qno": "4",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#7",
+        "year": 111,
+        "qno": "7",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#2",
+        "year": 112,
+        "qno": "2",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#3",
+        "year": 112,
+        "qno": "3",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#4",
+        "year": 112,
+        "qno": "4",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#5",
+        "year": 112,
+        "qno": "5",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#7",
+        "year": 112,
+        "qno": "7",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#8",
+        "year": 112,
+        "qno": "8",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#9",
+        "year": 112,
+        "qno": "9",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#1(i)",
+        "year": 113,
+        "qno": "1(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#1(ii)",
+        "year": 113,
+        "qno": "1(ii)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#10",
+        "year": 113,
+        "qno": "10",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#2(i)",
+        "year": 113,
+        "qno": "2(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#2(ii)",
+        "year": 113,
+        "qno": "2(ii)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#2(iii)",
+        "year": 113,
+        "qno": "2(iii)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#3(i)",
+        "year": 113,
+        "qno": "3(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#3(ii)",
+        "year": 113,
+        "qno": "3(ii)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#4(i)",
+        "year": 113,
+        "qno": "4(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#4(ii)",
+        "year": 113,
+        "qno": "4(ii)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#5(i)",
+        "year": 113,
+        "qno": "5(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#6",
+        "year": 113,
+        "qno": "6",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#7",
+        "year": 113,
+        "qno": "7",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#8",
+        "year": 113,
+        "qno": "8",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#9",
+        "year": 113,
+        "qno": "9",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#10",
+        "year": 114,
+        "qno": "10",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#11",
+        "year": 114,
+        "qno": "11",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#5",
+        "year": 114,
+        "qno": "5",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#6",
+        "year": 114,
+        "qno": "6",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#8",
+        "year": 114,
+        "qno": "8",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#9",
+        "year": 114,
+        "qno": "9",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-template-5": {
+    "section": "template",
+    "claim": "給資料結構或演算法敘述，逐句交真偽。108 第 1 題與 109 第一部分第 1 題須依指示處理錯句，108 第 6 題及 110 第 7 題每句要說明。115 演算法是非段須劃卡，答錯倒扣。",
+    "hit_years": [
+      106,
+      108,
+      109,
+      110,
+      115
+    ],
+    "hit_count": 29,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    },
+    "hits": [
+      {
+        "key": "ncku-106-ds_prog#6(a)",
+        "year": 106,
+        "qno": "6(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-ds_prog#6(b)",
+        "year": 106,
+        "qno": "6(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-ds_prog#6(c)",
+        "year": 106,
+        "qno": "6(c)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-ds_prog#6(d)",
+        "year": 106,
+        "qno": "6(d)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-ds_prog#6(e)",
+        "year": 106,
+        "qno": "6(e)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-ds_prog#6(f)",
+        "year": 106,
+        "qno": "6(f)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#1(1)",
+        "year": 108,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#1(2)",
+        "year": 108,
+        "qno": "1(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#1(3)",
+        "year": 108,
+        "qno": "1(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#6(a)",
+        "year": 108,
+        "qno": "6(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#6(b)",
+        "year": 108,
+        "qno": "6(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#6(c)",
+        "year": 108,
+        "qno": "6(c)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#6(d)",
+        "year": 108,
+        "qno": "6(d)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#6(e)",
+        "year": 108,
+        "qno": "6(e)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-1(1)",
+        "year": 109,
+        "qno": "I-1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-1(2)",
+        "year": 109,
+        "qno": "I-1(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-1(3)",
+        "year": 109,
+        "qno": "I-1(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-1(4)",
+        "year": 109,
+        "qno": "I-1(4)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-1(5)",
+        "year": 109,
+        "qno": "I-1(5)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#7(1)",
+        "year": 110,
+        "qno": "7(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#7(2)",
+        "year": 110,
+        "qno": "7(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#7(3)",
+        "year": 110,
+        "qno": "7(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#7(4)",
+        "year": 110,
+        "qno": "7(4)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#7(5)",
+        "year": 110,
+        "qno": "7(5)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-12",
+        "year": 115,
+        "qno": "II-I-12",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-13",
+        "year": 115,
+        "qno": "II-I-13",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-14",
+        "year": 115,
+        "qno": "II-I-14",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-15",
+        "year": 115,
+        "qno": "II-I-15",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-16",
+        "year": 115,
+        "qno": "II-I-16",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-template-6": {
+    "section": "template",
+    "claim": "給常係數線性遞迴或聯立遞迴與初值，求符合初值的數列解，寫出通式或從選項辨認。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      112,
+      113,
+      114
+    ],
+    "hit_count": 6,
+    "checked_years_count": 9,
+    "counter_count": 1,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    },
+    "hits": [
+      {
+        "key": "ncku-106-dm_la#7",
+        "year": 106,
+        "qno": "7",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-107-dm_la#7",
+        "year": 107,
+        "qno": "7",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_6.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-dm_la#5",
+        "year": 108,
+        "qno": "5",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-dm_la#4",
+        "year": 112,
+        "qno": "4",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-dm_la#1",
+        "year": 113,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-dm_la#4",
+        "year": 114,
+        "qno": "4",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-template-7": {
+    "section": "template",
+    "claim": "給子問題定義或未完成的動態規劃程序，依指定空格補初值、索引、候選成本、切割紀錄或轉移，交所缺的式子或程式片段。",
+    "hit_years": [
+      110,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 12,
+    "checked_years_count": 9,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    },
+    "hits": [
+      {
+        "key": "ncku-110-ds_prog#8(1)",
+        "year": 110,
+        "qno": "8(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#8(2)",
+        "year": 110,
+        "qno": "8(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#8(3)",
+        "year": 110,
+        "qno": "8(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#9(2)",
+        "year": 110,
+        "qno": "9(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#12(a)",
+        "year": 112,
+        "qno": "12(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#12(b)",
+        "year": 112,
+        "qno": "12(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#12(c)",
+        "year": 112,
+        "qno": "12(c)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#13",
+        "year": 113,
+        "qno": "13",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#15",
+        "year": 114,
+        "qno": "15",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#16",
+        "year": 114,
+        "qno": "16",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-ds_prog#18",
+        "year": 114,
+        "qno": "18",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-II-2(3)",
+        "year": 115,
+        "qno": "II-II-2(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-template-8": {
+    "section": "template",
+    "claim": "給五級管線與指令序列，按題設分析相依或執行時序，依小題列相依與危障、填各指令完成週期，或判斷是否需停頓並依指示插入 NOP、重排及說明。",
+    "hit_years": [
+      106,
+      111,
+      112
+    ],
+    "hit_count": 7,
+    "checked_years_count": 8,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    },
+    "hits": [
+      {
+        "key": "ncku-106-co_os#2(1)",
+        "year": 106,
+        "qno": "2(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-co_os#2(2)",
+        "year": 106,
+        "qno": "2(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-106-co_os#2(3)",
+        "year": 106,
+        "qno": "2(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-co_os#2(a)",
+        "year": 111,
+        "qno": "2(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-co_os#2(b)",
+        "year": 111,
+        "qno": "2(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-co_os#6(1)",
+        "year": 112,
+        "qno": "6(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-co_os#6(2)",
+        "year": 112,
+        "qno": "6(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-trap-1": {
+    "section": "trap",
+    "claim": "演算法是非題會把歸約的推論方向寫反、由 NP 困難直接推出 NP 完全，或聲稱貪婪法能解零一背包、最長簡單路徑具有最佳子結構。",
+    "hit_years": [
+      108,
+      110,
+      115
+    ],
+    "hit_count": 7,
+    "checked_years_count": 4,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-108-ds_prog#6(a)",
+        "year": 108,
+        "qno": "6(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-ds_prog#6(d)",
+        "year": 108,
+        "qno": "6(d)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#7(1)",
+        "year": 110,
+        "qno": "7(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-ds_prog#7(2)",
+        "year": 110,
+        "qno": "7(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-13",
+        "year": 115,
+        "qno": "II-I-13",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-15",
+        "year": 115,
+        "qno": "II-I-15",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-ds_prog#II-I-16",
+        "year": 115,
+        "qno": "II-I-16",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-trap-2": {
+    "section": "trap",
+    "claim": "靜態雜湊的成功搜尋最壞比較次數，改用一般串列鏈結仍可達線性，改用平衡搜尋樹才有題述的對數上界。",
+    "hit_years": [
+      108,
+      109
+    ],
+    "hit_count": 2,
+    "checked_years_count": 5,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-108-ds_prog#1(3)",
+        "year": 108,
+        "qno": "1(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-ds_prog#I-1(1)",
+        "year": 109,
+        "qno": "I-1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_4.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-trap-3": {
+    "section": "trap",
+    "claim": "線代是非與選擇題反覆放入行列式性質的誤述：列等價則行列式相等、行列式對減法線性、對稱且行列式為正即正定。",
+    "hit_years": [
+      112,
+      113,
+      114
+    ],
+    "hit_count": 4,
+    "checked_years_count": 3,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-112-dm_la#10(c)",
+        "year": 112,
+        "qno": "10(c)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-dm_la#10(b)",
+        "year": 113,
+        "qno": "10(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-dm_la#7",
+        "year": 114,
+        "qno": "7",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-dm_la#9(d)",
+        "year": 114,
+        "qno": "9(d)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-trap-4": {
+    "section": "trap",
+    "claim": "計組與系統卷有選項或是非敘述用 always、clearly 斷言效果，或僅憑時脈推論效能，須檢查成立條件。",
+    "hit_years": [
+      108,
+      112,
+      113,
+      115
+    ],
+    "hit_count": 9,
+    "checked_years_count": 5,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-108-co_os#3(3)",
+        "year": 108,
+        "qno": "3(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-co_os#1(3)",
+        "year": 112,
+        "qno": "1(3)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-co_os#5(10)",
+        "year": 113,
+        "qno": "5(10)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-co_os#5(9)",
+        "year": 113,
+        "qno": "5(9)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#OS-I-10",
+        "year": 115,
+        "qno": "OS-I-10",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#OS-I-11",
+        "year": 115,
+        "qno": "OS-I-11",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#OS-I-4",
+        "year": 115,
+        "qno": "OS-I-4",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#OS-I-6",
+        "year": 115,
+        "qno": "OS-I-6",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#OS-I-8",
+        "year": 115,
+        "qno": "OS-I-8",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-trap-5": {
+    "section": "trap",
+    "claim": "多層快取題會混淆各層的命中時間、失誤率與失誤代價，或把次層容量較小、與首層等速列成干擾選項。",
+    "hit_years": [
+      108,
+      114,
+      115
+    ],
+    "hit_count": 4,
+    "checked_years_count": 4,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-108-co_os#3(4)",
+        "year": 108,
+        "qno": "3(4)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-co_os#4(c)",
+        "year": 114,
+        "qno": "4(c)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#CO-1(2)",
+        "year": 115,
+        "qno": "CO-1(2)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#CO-2(10)",
+        "year": 115,
+        "qno": "CO-2(10)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-trap-6": {
+    "section": "trap",
+    "claim": "強擴展是非題分別檢驗固定規模下的加速上限，以及能否由固定總規模推得每核的記憶體用量。",
+    "hit_years": [
+      106,
+      114
+    ],
+    "hit_count": 2,
+    "checked_years_count": 5,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-106-co_os#3(1)",
+        "year": 106,
+        "qno": "3(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-co_os#4(b)",
+        "year": 114,
+        "qno": "4(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-trap-7": {
+    "section": "trap",
+    "claim": "是非題主張浮點加法和整數一樣滿足結合律，或主張循序改平行後結果不變；浮點捨入使兩者都不成立。",
+    "hit_years": [
+      108,
+      113
+    ],
+    "hit_count": 2,
+    "checked_years_count": 3,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-108-co_os#3(5)",
+        "year": 108,
+        "qno": "3(5)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-co_os#5(4)",
+        "year": 113,
+        "qno": "5(4)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-trap-8": {
+    "section": "trap",
+    "claim": "判斷 TLB 未命中時還能發生什麼，須分清頁表仍有有效映射與頁面不在記憶體的情況，涉及實體快取時再看轉譯與查找順序。",
+    "hit_years": [
+      106,
+      111
+    ],
+    "hit_count": 2,
+    "checked_years_count": 5,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-106-co_os#1(5)",
+        "year": 106,
+        "qno": "1(5)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-co_os#1(j)",
+        "year": 111,
+        "qno": "1(j)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-strategy-1": {
+    "section": "strategy",
+    "claim": "以卷計，106、107 計算機數學全卷，以及 108–110、115 的離散數學段，明定只寫答案不給分。111 第 5 題明示免說明。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      115
+    ],
+    "hit_count": 6,
+    "checked_years_count": 10,
+    "counter_count": 1,
+    "unit": "卷",
+    "hits": [
+      {
+        "key": "ncku-106-dm_la#1",
+        "year": 106,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-107-dm_la#1(a)",
+        "year": 107,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_6.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-dm_la#4(a)",
+        "year": 108,
+        "qno": "4(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-109-dm_la#4",
+        "year": 109,
+        "qno": "4",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_109_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-dm_la#1(a)",
+        "year": 110,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-dm_la#1",
+        "year": 115,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-strategy-2": {
+    "section": "strategy",
+    "claim": "以卷計，部分卷要求按指定表格彙整全卷或指定段落的答案。106–108 計組與系統全卷、112 與 113 程式設計資料結構段明定未依要求填表不予計分。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 8,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "卷",
+    "hits": [
+      {
+        "key": "ncku-106-co_os#1(1)",
+        "year": 106,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_106_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-107-co_os#1(1)",
+        "year": 107,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_107_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-co_os#1(1)",
+        "year": 108,
+        "qno": "1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-ds_prog#1(A)",
+        "year": 111,
+        "qno": "1(A)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-112-ds_prog#1",
+        "year": 112,
+        "qno": "1",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_112_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-113-ds_prog#1(i)",
+        "year": 113,
+        "qno": "1(i)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-114-co_os#1(a)",
+        "year": 114,
+        "qno": "1(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_114_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-co_os#CO-1(1)",
+        "year": 115,
+        "qno": "CO-1(1)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_1.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  },
+  "ncku-strategy-3": {
+    "section": "strategy",
+    "claim": "演算法除了程式設計卷後半，也出在計算機數學卷（流量與最小割、最小生成樹證明、分治與 LU 分解的複雜度），準備演算法時兩卷要一起練。",
+    "hit_years": [
+      108,
+      110,
+      111,
+      115
+    ],
+    "hit_count": 6,
+    "checked_years_count": 4,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "ncku-108-dm_la#6(a)",
+        "year": 108,
+        "qno": "6(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-108-dm_la#6(b)",
+        "year": 108,
+        "qno": "6(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_108_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-110-dm_la#3(c)",
+        "year": 110,
+        "qno": "3(c)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_110_5.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-111-dm_la#2",
+        "year": 111,
+        "qno": "2",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_111_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-dm_la#6(a)",
+        "year": 115,
+        "qno": "6(a)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      },
+      {
+        "key": "ncku-115-dm_la#6(b)",
+        "year": 115,
+        "qno": "6(b)",
+        "link": "<a href=\"https://exam.lib.ncku.edu.tw/exam/EC24_115_3.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a>"
+      }
+    ]
+  }
+}

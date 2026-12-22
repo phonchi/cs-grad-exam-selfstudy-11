@@ -1,0 +1,14 @@
+{"qno": "2", "skill": "calc", "by": "opus", "note": "須依合併規則模擬並比對選項", "checked_by": "astra"}
+{"qno": "3(i)", "skill": "calc", "by": "opus", "note": "須模擬插入與重新著色", "checked_by": "astra"}
+{"qno": "4", "skill": "calc", "by": "opus", "note": "須對各值計算雜湊位置並查表"}
+{"qno": "7", "skill": "calc", "by": "opus", "note": "須在給定圖上逐一檢查序列"}
+{"qno": "8", "skill": "calc", "by": "opus", "note": "須逐一計算雜湊並模擬探查"}
+{"qno": "10(i)", "skill": "concept", "by": "opus", "note": "辨認程式的整體功能或所用演算法，不要求特定輸出。", "prev": "trace", "checked_by": "astra"}
+{"qno": "10(ii)", "skill": "trace", "by": "opus", "note": "須對給定輸入執行程式求結果", "checked_by": "astra"}
+{"qno": "11(i)", "skill": "calc", "by": "opus", "note": "須模擬堆積刪除"}
+{"qno": "11(ii)", "skill": "calc", "by": "opus", "note": "須模擬堆積刪除"}
+{"qno": "11(iii)", "skill": "calc", "by": "opus", "note": "須模擬堆積插入"}
+{"qno": "12(i)", "skill": "code", "by": "opus", "note": "以選項形式補全虛擬碼"}
+{"qno": "12(ii)", "skill": "code", "by": "opus", "note": "以選項形式補全虛擬碼"}
+{"qno": "12(iii)", "skill": "concept", "by": "opus"}
+{"qno": "12(iv)", "skill": "concept", "by": "opus"}

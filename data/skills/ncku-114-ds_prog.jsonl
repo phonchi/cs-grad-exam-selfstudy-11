@@ -1,0 +1,14 @@
+{"qno": "1", "skill": "trace", "by": "opus", "note": "須執行給定程式的操作序列"}
+{"qno": "2", "skill": "concept", "by": "opus", "note": "辨認程式的整體功能或所用演算法，不要求特定輸出。", "prev": "trace", "checked_by": "astra"}
+{"qno": "3", "skill": "trace", "by": "opus", "note": "須讀程式求輸出並判斷功能", "checked_by": "astra"}
+{"qno": "4", "skill": "concept", "by": "opus", "note": "依實作的必要條件判別正確性，毋須求執行結果。", "prev": "trace", "checked_by": "astra"}
+{"qno": "5", "skill": "calc", "by": "opus", "note": "須模擬插入與刪除"}
+{"qno": "6", "skill": "calc", "by": "opus", "note": "須模擬插入與刪除"}
+{"qno": "7", "skill": "concept", "by": "opus"}
+{"qno": "8", "skill": "calc", "by": "opus", "note": "須模擬插入刪除與旋轉", "checked_by": "astra"}
+{"qno": "9", "skill": "calc", "by": "opus", "note": "須重建樹再判斷"}
+{"qno": "10", "skill": "calc", "by": "opus", "note": "須模擬插入與刪除"}
+{"qno": "11", "skill": "calc", "by": "opus", "note": "須由矩陣建圖再判斷"}
+{"qno": "15", "skill": "code", "by": "opus", "note": "虛擬碼填空", "checked_by": "astra"}
+{"qno": "16", "skill": "code", "by": "opus", "note": "須寫出可計算下一狀態的演算法步驟。", "prev": "concept", "checked_by": "astra"}
+{"qno": "18", "skill": "code", "by": "opus", "note": "須寫出可計算下一狀態的演算法步驟。", "prev": "concept", "checked_by": "astra"}

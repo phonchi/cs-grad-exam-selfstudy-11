@@ -1,0 +1,3 @@
+{"qno": "1", "skill": "calc", "by": "opus", "note": "須逐一檢查各序列是否符合搜尋區間限制"}
+{"qno": "6", "skill": "concept", "by": "opus", "note": "說明複雜度類別的推論"}
+{"qno": "7", "skill": "concept", "by": "opus", "note": "寫出比較排序下界並說明理由", "checked_by": "astra"}

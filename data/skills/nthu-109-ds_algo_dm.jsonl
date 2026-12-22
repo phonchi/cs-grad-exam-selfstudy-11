@@ -1,0 +1,6 @@
+{"qno": "1", "skill": "calc", "by": "sol"}
+{"qno": "2(a)", "skill": "concept", "by": "sol"}
+{"qno": "10(a)", "skill": "proof", "by": "sol", "prev": "concept", "checked_by": "astra"}
+{"qno": "10(b)", "skill": "proof", "by": "sol", "prev": "concept", "checked_by": "astra"}
+{"qno": "10(c)", "skill": "proof", "by": "sol", "prev": "concept", "checked_by": "astra"}
+{"qno": "10(d)", "skill": "proof", "by": "sol", "prev": "concept", "checked_by": "astra"}

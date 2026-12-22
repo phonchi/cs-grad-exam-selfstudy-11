@@ -1,0 +1,22 @@
+{"qno": "1(a)", "skill": "concept", "by": "opus"}
+{"qno": "1(b)", "skill": "calc", "by": "opus", "note": "須由給定數據算出 MIPS 與執行時間比較"}
+{"qno": "1(c)", "skill": "calc", "by": "opus", "note": "須計算分支位移可達範圍"}
+{"qno": "1(d)", "skill": "calc", "by": "opus", "note": "須核對浮點編碼位元"}
+{"qno": "1(e)", "skill": "calc", "by": "opus", "note": "須實際做浮點編碼換算", "checked_by": "astra"}
+{"qno": "1(f)", "skill": "concept", "by": "opus"}
+{"qno": "1(g)", "skill": "concept", "by": "opus"}
+{"qno": "1(h)", "skill": "concept", "by": "opus", "checked_by": "astra"}
+{"qno": "1(i)", "skill": "concept", "by": "opus", "note": "依圖讀取所在區域判斷，不需計算"}
+{"qno": "1(j)", "skill": "concept", "by": "opus"}
+{"qno": "4(a)", "skill": "concept", "by": "opus"}
+{"qno": "4(b)", "skill": "concept", "by": "opus"}
+{"qno": "4(c)", "skill": "concept", "by": "opus", "checked_by": "astra"}
+{"qno": "4(d)(i)", "skill": "concept", "by": "opus", "note": "依敘述辨識名詞"}
+{"qno": "4(d)(ii)", "skill": "concept", "by": "opus", "note": "依敘述辨識名詞"}
+{"qno": "4(d)(iii)", "skill": "concept", "by": "opus", "note": "依敘述辨識名詞"}
+{"qno": "4(e)", "skill": "concept", "by": "opus"}
+{"qno": "4(f)", "skill": "concept", "by": "opus"}
+{"qno": "4(g)", "skill": "concept", "by": "opus"}
+{"qno": "4(h)", "skill": "concept", "by": "opus", "note": "以不等式表達條件，不需數值計算"}
+{"qno": "4(i)", "skill": "concept", "by": "opus"}
+{"qno": "4(j)", "skill": "concept", "by": "opus"}

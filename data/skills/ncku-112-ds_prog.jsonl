@@ -1,0 +1,13 @@
+{"qno": "1", "skill": "concept", "by": "opus"}
+{"qno": "2", "skill": "calc", "by": "opus", "note": "須模擬刪除並推出走訪結果"}
+{"qno": "3", "skill": "calc", "by": "opus", "note": "須在給定圖上執行最小生成樹演算法"}
+{"qno": "4", "skill": "calc", "by": "opus", "note": "須逐一模擬插入刪除檢查平衡"}
+{"qno": "5", "skill": "calc", "by": "opus", "note": "須模擬插入與重新著色"}
+{"qno": "6", "skill": "concept", "by": "opus"}
+{"qno": "7", "skill": "calc", "by": "opus", "note": "須逐一模擬探查比對結果"}
+{"qno": "8", "skill": "calc", "by": "opus", "note": "須逐一交換後檢查堆積性質"}
+{"qno": "9", "skill": "calc", "by": "opus", "note": "須模擬插入與刪除"}
+{"qno": "10", "skill": "concept", "by": "opus"}
+{"qno": "12(a)", "skill": "code", "by": "opus", "note": "虛擬碼填空", "checked_by": "astra"}
+{"qno": "12(b)", "skill": "code", "by": "opus", "note": "虛擬碼填空", "checked_by": "astra"}
+{"qno": "12(c)", "skill": "code", "by": "opus", "note": "虛擬碼填空", "checked_by": "astra"}

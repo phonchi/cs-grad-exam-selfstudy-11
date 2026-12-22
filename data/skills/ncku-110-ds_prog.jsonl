@@ -1,0 +1,10 @@
+{"qno": "7(1)", "skill": "concept", "by": "opus"}
+{"qno": "7(2)", "skill": "concept", "by": "opus"}
+{"qno": "7(3)", "skill": "concept", "by": "opus"}
+{"qno": "7(4)", "skill": "concept", "by": "opus"}
+{"qno": "7(5)", "skill": "concept", "by": "opus"}
+{"qno": "8(1)", "skill": "code", "by": "opus", "note": "虛擬碼填空", "checked_by": "astra"}
+{"qno": "8(2)", "skill": "code", "by": "opus", "note": "虛擬碼填空", "checked_by": "astra"}
+{"qno": "8(3)", "skill": "code", "by": "opus", "note": "虛擬碼填空", "checked_by": "astra"}
+{"qno": "9(1)", "skill": "concept", "by": "opus", "checked_by": "astra"}
+{"qno": "9(2)", "skill": "code", "by": "opus", "note": "須寫出可計算下一狀態的演算法步驟。", "prev": "concept", "checked_by": "astra"}

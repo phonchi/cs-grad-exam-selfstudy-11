@@ -1,0 +1,19 @@
+{"qno": "I-II-1", "skill": "trace", "by": "opus", "note": "須讀程式判斷其實際作用"}
+{"qno": "I-II-2", "skill": "trace", "by": "opus", "note": "須對給定輸入執行程式求輸出"}
+{"qno": "I-II-3", "skill": "calc", "by": "opus", "note": "反求最小符合條件的輸入，須計算雜湊位置。", "prev": "trace", "checked_by": "astra"}
+{"qno": "I-II-4", "skill": "concept", "by": "opus", "note": "依程式結構判斷需修改之處，不需追蹤執行"}
+{"qno": "I-II-5", "skill": "concept", "by": "opus", "note": "辨認程式的整體功能或所用演算法，不要求特定輸出。", "prev": "trace", "checked_by": "astra"}
+{"qno": "I-II-6", "skill": "trace", "by": "opus", "note": "須對給定輸入執行程式求輸出"}
+{"qno": "I-II-7", "skill": "calc", "by": "opus", "note": "須在求得的生成樹上找割點"}
+{"qno": "I-II-8", "skill": "code", "by": "opus", "note": "以選項形式補上程式修改", "checked_by": "astra"}
+{"qno": "I-III-9", "skill": "concept", "by": "opus"}
+{"qno": "I-III-10", "skill": "concept", "by": "opus"}
+{"qno": "I-III-11", "skill": "concept", "by": "opus"}
+{"qno": "II-I-12", "skill": "concept", "by": "opus"}
+{"qno": "II-I-13", "skill": "concept", "by": "opus"}
+{"qno": "II-I-14", "skill": "concept", "by": "opus"}
+{"qno": "II-I-15", "skill": "concept", "by": "opus"}
+{"qno": "II-I-16", "skill": "concept", "by": "opus"}
+{"qno": "II-II-2(3)", "skill": "code", "by": "opus", "note": "須寫出可計算下一狀態的演算法步驟。", "prev": "concept", "checked_by": "astra"}
+{"qno": "II-II-3(1)", "skill": "concept", "by": "opus", "note": "依圖的特性選擇演算法並說明"}
+{"qno": "II-II-3(3)(b)", "skill": "concept", "by": "opus"}

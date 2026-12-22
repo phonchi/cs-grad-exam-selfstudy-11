@@ -1,0 +1,764 @@
+{
+  "nthu-style-1": {
+    "section": "style",
+    "claim": "收錄卷的題幹採英文，頁首或封面作答規定用中文（以卷計）。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109
+    ],
+    "hit_count": 7,
+    "checked_years_count": 4,
+    "counter_count": 0,
+    "unit": "卷",
+    "hits": [
+      {
+        "key": "nthu-106-co_os#1",
+        "year": 106,
+        "qno": "1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-ds_algo_dm#1-1",
+        "year": 106,
+        "qno": "1-1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-co_os#1",
+        "year": 107,
+        "qno": "1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225150id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#1(a)",
+        "year": 107,
+        "qno": "1(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-co_os#1(a)",
+        "year": 108,
+        "qno": "1(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#1(A)",
+        "year": 108,
+        "qno": "1(A)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#1",
+        "year": 109,
+        "qno": "1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-style-2": {
+    "section": "style",
+    "claim": "基礎計算機科學會沿用同一張圖，分問圖的表示、生成樹及選邊順序、最短路徑或走訪，邊權也可能到子題才指定。",
+    "hit_years": [
+      106,
+      108,
+      109
+    ],
+    "hit_count": 8,
+    "checked_years_count": 4,
+    "counter_count": 2,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-106-ds_algo_dm#3-1",
+        "year": 106,
+        "qno": "3-1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-ds_algo_dm#3-2",
+        "year": 106,
+        "qno": "3-2",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-ds_algo_dm#3-3",
+        "year": 106,
+        "qno": "3-3",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#10(A)",
+        "year": 108,
+        "qno": "10(A)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#10(B)",
+        "year": 108,
+        "qno": "10(B)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#10(C)",
+        "year": 108,
+        "qno": "10(C)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#2(b)",
+        "year": 109,
+        "qno": "2(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#2(c)",
+        "year": 109,
+        "qno": "2(c)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-style-3": {
+    "section": "style",
+    "claim": "系統卷會比較輪詢和中斷驅動 I/O，要求解釋給定裝置的選擇，或自行指出各自適用的情境。",
+    "hit_years": [
+      106,
+      107
+    ],
+    "hit_count": 2,
+    "checked_years_count": 3,
+    "counter_count": 1,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-106-co_os#7",
+        "year": 106,
+        "qno": "7",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-co_os#5(a)",
+        "year": 107,
+        "qno": "5(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225150id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-style-4": {
+    "section": "style",
+    "claim": "題幹先定義概念並舉例，再問性質是否成立、是否存在某種情形，或要求證明恆等式、設計多項式時間演算法或證明計算困難性，依問法給證明、實例或反例。",
+    "hit_years": [
+      106,
+      107,
+      109
+    ],
+    "hit_count": 7,
+    "checked_years_count": 4,
+    "counter_count": 1,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-106-ds_algo_dm#8-1",
+        "year": 106,
+        "qno": "8-1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-ds_algo_dm#8-2",
+        "year": 106,
+        "qno": "8-2",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#3",
+        "year": 107,
+        "qno": "3",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#12(a)",
+        "year": 109,
+        "qno": "12(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#12(b-i)",
+        "year": 109,
+        "qno": "12(b-i)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#12(b-ii)",
+        "year": 109,
+        "qno": "12(b-ii)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#9",
+        "year": 109,
+        "qno": "9",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-template-1": {
+    "section": "template",
+    "claim": "給定無向加權圖或邊權規則，依 Kruskal 由小權重起選不成環的邊，求最小生成樹或列出選邊過程。",
+    "hit_years": [
+      106,
+      108,
+      109
+    ],
+    "hit_count": 3,
+    "checked_years_count": 4,
+    "counter_count": 1,
+    "unit": "題",
+    "template": {
+      "slots": 4,
+      "grade": "recurring"
+    },
+    "hits": [
+      {
+        "key": "nthu-106-ds_algo_dm#3-3",
+        "year": 106,
+        "qno": "3-3",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#10(A)",
+        "year": 108,
+        "qno": "10(A)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#2(c)",
+        "year": 109,
+        "qno": "2(c)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-template-2": {
+    "section": "template",
+    "claim": "給初始 AVL 樹（可為空）及鍵值操作順序，依搜尋樹規則插入或刪除並作所需旋轉，畫出最後 AVL 樹。",
+    "hit_years": [
+      108,
+      109
+    ],
+    "hit_count": 4,
+    "checked_years_count": 4,
+    "counter_count": 4,
+    "unit": "題",
+    "template": {
+      "slots": 4,
+      "grade": "repeated"
+    },
+    "hits": [
+      {
+        "key": "nthu-108-ds_algo_dm#6(A)",
+        "year": 108,
+        "qno": "6(A)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#6(B)",
+        "year": 108,
+        "qno": "6(B)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#11(a)",
+        "year": 109,
+        "qno": "11(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#11(b)",
+        "year": 109,
+        "qno": "11(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-template-3": {
+    "section": "template",
+    "claim": "給遞迴式與初值，題目指定用生成函數求數列通項，可先把遞迴轉成函數等式，再展開讀出係數。",
+    "hit_years": [
+      106,
+      108
+    ],
+    "hit_count": 2,
+    "checked_years_count": 4,
+    "counter_count": 5,
+    "unit": "題",
+    "template": {
+      "slots": 4,
+      "grade": "repeated"
+    },
+    "hits": [
+      {
+        "key": "nthu-106-ds_algo_dm#10-2",
+        "year": 106,
+        "qno": "10-2",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#1(A)",
+        "year": 108,
+        "qno": "1(A)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-template-4": {
+    "section": "template",
+    "claim": "給定有理生成函數及指定次方，展開或使用級數係數公式，求該次方的係數。",
+    "hit_years": [
+      106,
+      108
+    ],
+    "hit_count": 2,
+    "checked_years_count": 4,
+    "counter_count": 2,
+    "unit": "題",
+    "template": {
+      "slots": 4,
+      "grade": "repeated"
+    },
+    "hits": [
+      {
+        "key": "nthu-106-ds_algo_dm#10-1",
+        "year": 106,
+        "qno": "10-1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#1(B)",
+        "year": 108,
+        "qno": "1(B)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-template-5": {
+    "section": "template",
+    "claim": "給串行工作量、平行工作量及多核心配置，分別求兩部分耗時並合計，據此計算加速比或反求串行比例。",
+    "hit_years": [
+      106,
+      108
+    ],
+    "hit_count": 6,
+    "checked_years_count": 3,
+    "counter_count": 1,
+    "unit": "題",
+    "template": {
+      "slots": 3,
+      "grade": "repeated"
+    },
+    "hits": [
+      {
+        "key": "nthu-106-co_os#15(a)",
+        "year": 106,
+        "qno": "15(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-co_os#15(b)",
+        "year": 106,
+        "qno": "15(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-co_os#15(c)",
+        "year": 106,
+        "qno": "15(c)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-co_os#15(d)",
+        "year": 106,
+        "qno": "15(d)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-co_os#15(a)",
+        "year": 108,
+        "qno": "15(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-co_os#15(b)",
+        "year": 108,
+        "qno": "15(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-trap-1": {
+    "section": "trap",
+    "claim": "直接判斷函數間的漸近關係時，要檢查常數因子與起始門檻，具體函數則比較主導項的成長率。",
+    "hit_years": [
+      106,
+      107,
+      109
+    ],
+    "hit_count": 8,
+    "checked_years_count": 4,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-106-ds_algo_dm#5",
+        "year": 106,
+        "qno": "5",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#5(a)",
+        "year": 107,
+        "qno": "5(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#5(b)",
+        "year": 107,
+        "qno": "5(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#5(c)",
+        "year": 107,
+        "qno": "5(c)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#5(d)",
+        "year": 107,
+        "qno": "5(d)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#5(e)",
+        "year": 107,
+        "qno": "5(e)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#5(f)",
+        "year": 107,
+        "qno": "5(f)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#10(a)",
+        "year": 109,
+        "qno": "10(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-trap-2": {
+    "section": "trap",
+    "claim": "用歸約證難時須由已知困難問題歸約到目標，證 NP 完全還須驗證屬於 NP。指定方向的歸約構造要說明轉換為多項式時間且保留是非答案。",
+    "hit_years": [
+      106,
+      107,
+      109
+    ],
+    "hit_count": 5,
+    "checked_years_count": 4,
+    "counter_count": 3,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-106-ds_algo_dm#7-3",
+        "year": 106,
+        "qno": "7-3",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-ds_algo_dm#8-1",
+        "year": 106,
+        "qno": "8-1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#8(a)",
+        "year": 107,
+        "qno": "8(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#8(b)",
+        "year": 107,
+        "qno": "8(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#9",
+        "year": 109,
+        "qno": "9",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-trap-3": {
+    "section": "trap",
+    "claim": "多核心加速比題會限制序列工作與平行工作可用的核心或分配比例，使用題給的核心效能與負載配置求時間。",
+    "hit_years": [
+      106,
+      108
+    ],
+    "hit_count": 6,
+    "checked_years_count": 3,
+    "counter_count": 0,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-106-co_os#15(a)",
+        "year": 106,
+        "qno": "15(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-co_os#15(b)",
+        "year": 106,
+        "qno": "15(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-co_os#15(c)",
+        "year": 106,
+        "qno": "15(c)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-co_os#15(d)",
+        "year": 106,
+        "qno": "15(d)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-co_os#15(a)",
+        "year": 108,
+        "qno": "15(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-co_os#15(b)",
+        "year": 108,
+        "qno": "15(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-trap-4": {
+    "section": "trap",
+    "claim": "快取效能題的讀寫政策與緩衝條件會影響每次存取的成本，須辨認題面給的 write-through、write-allocate 及緩衝規則；條件缺少時要指出依賴的假設。",
+    "hit_years": [
+      107,
+      108
+    ],
+    "hit_count": 3,
+    "checked_years_count": 3,
+    "counter_count": 4,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-107-co_os#10(c)",
+        "year": 107,
+        "qno": "10(c)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225150id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-co_os#14(a)",
+        "year": 108,
+        "qno": "14(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-co_os#14(b)",
+        "year": 108,
+        "qno": "14(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-trap-5": {
+    "section": "trap",
+    "claim": "基礎計算機科學明文規定部分題目欠缺指定的論證時不給分或可能不給分。",
+    "hit_years": [
+      106,
+      107,
+      109
+    ],
+    "hit_count": 13,
+    "checked_years_count": 4,
+    "counter_count": 6,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-106-ds_algo_dm#7-1",
+        "year": 106,
+        "qno": "7-1",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-ds_algo_dm#7-2",
+        "year": 106,
+        "qno": "7-2",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-ds_algo_dm#7-3",
+        "year": 106,
+        "qno": "7-3",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-106-ds_algo_dm#7-4",
+        "year": 106,
+        "qno": "7-4",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2101.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#3",
+        "year": 107,
+        "qno": "3",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#4(a)",
+        "year": 107,
+        "qno": "4(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#4(b)",
+        "year": 107,
+        "qno": "4(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#8(a)",
+        "year": 107,
+        "qno": "8(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-107-ds_algo_dm#8(b)",
+        "year": 107,
+        "qno": "8(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250516045020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/107/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#10(a)",
+        "year": 109,
+        "qno": "10(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#10(b)",
+        "year": 109,
+        "qno": "10(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#10(c)",
+        "year": 109,
+        "qno": "10(c)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#10(d)",
+        "year": 109,
+        "qno": "10(d)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-strategy-1": {
+    "section": "strategy",
+    "claim": "先看要交過程、順序或終圖。部分 Kruskal 題指定列選邊順序或畫過程，Dijkstra 有畫過程的要求，AVL 或堆積重建也有明示只交終圖的題目。",
+    "hit_years": [
+      108,
+      109
+    ],
+    "hit_count": 7,
+    "checked_years_count": 4,
+    "counter_count": 9,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-108-ds_algo_dm#10(A)",
+        "year": 108,
+        "qno": "10(A)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#10(B)",
+        "year": 108,
+        "qno": "10(B)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#6(A)",
+        "year": 108,
+        "qno": "6(A)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-ds_algo_dm#7",
+        "year": 108,
+        "qno": "7",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225155id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#11(a)",
+        "year": 109,
+        "qno": "11(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#11(b)",
+        "year": 109,
+        "qno": "11(b)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-109-ds_algo_dm#2(c)",
+        "year": 109,
+        "qno": "2(c)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20250326031924id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/109/2301.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  },
+  "nthu-strategy-2": {
+    "section": "strategy",
+    "claim": "系統卷的 MIPS 與 C 互譯練習要從元素位址及 load/store 追蹤資料，涵蓋 C 轉組合語言與組合語言轉指標程式兩個方向。",
+    "hit_years": [
+      106,
+      108
+    ],
+    "hit_count": 2,
+    "checked_years_count": 3,
+    "counter_count": 3,
+    "unit": "題",
+    "hits": [
+      {
+        "key": "nthu-106-co_os#11",
+        "year": 106,
+        "qno": "11",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240511005020id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/106/2102.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      },
+      {
+        "key": "nthu-108-co_os#11(a)",
+        "year": 108,
+        "qno": "11(a)",
+        "link": "<a href=\"https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">原卷</a> · <a href=\"https://web.archive.org/web/20240509225146id_/https://www.lib.nthu.edu.tw/library/department/ref/exam/eecs/cs/108/2302.pdf\" target=\"_blank\" rel=\"noopener\">備份</a>"
+      }
+    ]
+  }
+}

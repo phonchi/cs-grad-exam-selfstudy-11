@@ -1,0 +1,364 @@
+{
+  "nycu-style-1": {
+    "section": "style",
+    "claim": "以卷計，計算機系統第一段複選逐項計分，錯判選項會扣分，整題未答不給分。扣分下限依學年分為單題或整科。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 10,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "卷"
+  },
+  "nycu-style-3": {
+    "section": "style",
+    "claim": "線性代數有跨學年沿用相同矩陣、要求相同運算的題目。",
+    "hit_years": [
+      108,
+      112
+    ],
+    "hit_count": 4,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題"
+  },
+  "nycu-style-4": {
+    "section": "style",
+    "claim": "計算機系統卷在作業系統與計組之外，也出資訊安全的觀念題，範圍包括實作層面的攻擊與防護、密碼學元件，以及安全目標能保護到的範圍。",
+    "hit_years": [
+      106,
+      107,
+      109,
+      113
+    ],
+    "hit_count": 8,
+    "checked_years_count": 6,
+    "counter_count": 0,
+    "unit": "題"
+  },
+  "nycu-style-5": {
+    "section": "style",
+    "claim": "資料結構與演算法有題目給程式或虛擬碼，要求追蹤執行、辨認用途、重建結構、補寫、除錯，或分析正確性和效率。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 45,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題"
+  },
+  "nycu-style-6": {
+    "section": "style",
+    "claim": "離散數學的數論題有些要求計算整數解或極值，有些要求說明整除性或補足證明。",
+    "hit_years": [
+      107,
+      109,
+      110,
+      112,
+      113,
+      115
+    ],
+    "hit_count": 7,
+    "checked_years_count": 7,
+    "counter_count": 0,
+    "unit": "題"
+  },
+  "nycu-template-1": {
+    "section": "template",
+    "claim": "分頁題組給定位址或記憶體條件，要求計算或判斷頁數、位址欄位、分頁表配置、存取時間或轉換後的位址。",
+    "hit_years": [
+      107,
+      108,
+      110,
+      111,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 8,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "regular"
+    }
+  },
+  "nycu-template-2": {
+    "section": "template",
+    "claim": "快取題給定組態、存取條件或效能參數，要求計算或判斷快取配置、存取結果、失誤類別或效能。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 17,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "regular"
+    }
+  },
+  "nycu-template-3": {
+    "section": "template",
+    "claim": "給定並行程式或共享資料的操作順序，依行程、執行緒或同步條件判斷執行結果與正確性，或補全同步設定。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      115
+    ],
+    "hit_count": 15,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "regular"
+    }
+  },
+  "nycu-template-4": {
+    "section": "template",
+    "claim": "給定文字敘述與可用記號，依題意選用連接詞或量詞，寫出相應的邏輯式。",
+    "hit_years": [
+      106,
+      107,
+      112,
+      113,
+      114
+    ],
+    "hit_count": 7,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    }
+  },
+  "nycu-template-5": {
+    "section": "template",
+    "claim": "給定向量與子空間、線性方程組或擬合資料，作正交投影或最小平方近似，按題意寫出分解結果、最近點、係數或殘差平方和。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      110,
+      111,
+      112,
+      113
+    ],
+    "hit_count": 11,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "regular"
+    }
+  },
+  "nycu-template-6": {
+    "section": "template",
+    "claim": "線性代數題組給出數學敘述，要求逐項判斷真偽，部分題組另要求對判為假的敘述說明理由或舉反例。",
+    "hit_years": [
+      106,
+      107,
+      110,
+      114,
+      115
+    ],
+    "hit_count": 37,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    }
+  },
+  "nycu-template-7": {
+    "section": "template",
+    "claim": "給定樹、堆積或雜湊表與更新操作，追蹤插入或刪除，畫出結構或判斷內容、位置、走訪順序及調整過程。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "hit_count": 33,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "regular"
+    }
+  },
+  "nycu-template-8": {
+    "section": "template",
+    "claim": "動態規劃題給定最佳化目標，依子問題間的關係寫出遞迴式，部分另須定義子問題或分析時間複雜度。",
+    "hit_years": [
+      112,
+      113,
+      114
+    ],
+    "hit_count": 3,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題",
+    "template": {
+      "slots": 10,
+      "grade": "recurring"
+    }
+  },
+  "nycu-trap-1": {
+    "section": "trap",
+    "claim": "以卷計，離散數學與線性代數有些試卷只對指定題目訂出答錯扣分的規則，須分辨適用題目與扣分下限的範圍。",
+    "hit_years": [
+      110,
+      111,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 5,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "卷"
+  },
+  "nycu-trap-2": {
+    "section": "trap",
+    "claim": "選擇題有時要求指出錯誤、不可能或不符合條件的項目，須辨認題幹要求的判斷方向。",
+    "hit_years": [
+      106,
+      109,
+      110,
+      111,
+      113
+    ],
+    "hit_count": 11,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題"
+  },
+  "nycu-trap-3": {
+    "section": "trap",
+    "claim": "以卷計，計算機系統第二段有整組全對才給分的規定。資料結構與演算法的選擇段依卷別可見整組全對或逐題選齊正確選項的要求。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 17,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "卷"
+  },
+  "nycu-trap-4": {
+    "section": "trap",
+    "claim": "有些選擇題要求按位作答，或判斷計算結果的數值性質與各量之間的等式。",
+    "hit_years": [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "hit_count": 12,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題"
+  },
+  "nycu-trap-5": {
+    "section": "trap",
+    "claim": "程式題有時要求辨認錯誤、指出位置並修正，或比較不同實作能否符合要求。",
+    "hit_years": [
+      110,
+      112,
+      114,
+      115
+    ],
+    "hit_count": 8,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題"
+  },
+  "nycu-trap-6": {
+    "section": "trap",
+    "claim": "判斷題有時須說明理由、提出證明或舉反例，須看清哪些判斷結果才要求附上論證。",
+    "hit_years": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "hit_count": 42,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "題"
+  },
+  "nycu-strategy-1": {
+    "section": "strategy",
+    "claim": "以卷計，部分離散數學與線性代數試卷要求依題序作答，先列答案，再說明推導。",
+    "hit_years": [
+      106,
+      107,
+      112,
+      113
+    ],
+    "hit_count": 4,
+    "checked_years_count": 10,
+    "counter_count": 0,
+    "unit": "卷"
+  }
+}

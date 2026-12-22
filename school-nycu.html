@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3eb">
+  <title>交大｜考試分析｜資工所考古題衝刺站</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@600;700;900&amp;display=swap">
+  <style>:root {
+  --ink: #1a1a2e;
+  --paper: #f7f3eb;
+  --accent: #c0392b;
+  --accent2: #2c3e7a;
+  --accent3: #1a6b4a;
+  --card: #fffdf7;
+  --card-border: #e1dacc;
+  --muted: #635e54;
+  --code-bg: #2d2d3f;
+  --code-fg: #e8e6df;
+  --serif: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif;
+  --sans: 'Noto Sans TC', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { color-scheme: light; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.75 var(--sans);
+  overflow-wrap: anywhere;
+}
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+a { color: var(--accent2); text-underline-offset: .21em; }
+a:hover { color: var(--accent); }
+h1, h2, h3, h4, h5, h6 { margin: 0; font: 700 1rem/1.45 var(--serif); }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: .6rem; }
+h3 { color: var(--accent2); font-size: 1.2rem; margin: 1.4rem 0 .65rem; }
+h4 { font-size: 1.04rem; }
+p { margin: 0 0 .8rem; text-wrap: pretty; }
+hr { border: 0; border-top: 1px solid var(--card-border); margin: 1.4rem 0; }
+small, .small { font-size: .85rem; }
+.muted, .unit { color: var(--muted); }
+.container { width: min(100% - 3rem, 72rem); margin-inline: auto; min-width: 0; }
+.skip-link { position: absolute; left: .75rem; top: .5rem; z-index: 5; background: var(--card); padding: .5rem .8rem; }
+.skip-link:not(:focus) { transform: translateY(-130%); }
+.masthead { background: var(--card); border-block: 3px solid var(--accent2); border-bottom: 1px solid var(--card-border); }
+.masthead-inner { min-height: 3.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; }
+.site-title { color: var(--ink); font: 900 1rem/1.5 var(--serif); text-decoration: none; white-space: nowrap; }
+.site-nav, .toc { display: flex; flex-wrap: wrap; gap: .2rem .45rem; align-items: center; }
+.site-nav a, .toc a { text-decoration: none; padding: .4rem .55rem; border-radius: 5px; }
+.site-nav a { color: var(--ink); font-size: .88rem; }
+.site-nav a:hover, .toc a:hover { color: var(--accent); background: var(--paper); }
+.site-nav a[aria-current="page"] { color: #fff; background: var(--accent2); }
+.page-head { padding: clamp(1.3rem, 4vw, 3rem) 0 1.25rem; }
+.page-head h1 { font-size: clamp(1.8rem, 4vw, 3.3rem); font-weight: 900; letter-spacing: -.035em; }
+.page-head p { margin: .45rem 0 0; color: var(--muted); }
+.toc { padding: .65rem .55rem; border: 1px solid var(--card-border); border-radius: 8px; background: var(--card); margin-bottom: 2.45rem; }
+.toc a { font-size: .92rem; font-weight: 600; }
+section { padding-bottom: 2.1rem; margin-bottom: 2.1rem; border-bottom: 1px solid var(--card-border); min-width: 0; }
+section:last-child { border-bottom: 0; }
+.section-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .15rem 1.4rem; }
+.section-head label { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-top: .25rem; }
+.footer { display: flex; justify-content: space-between; gap: .7rem; color: var(--muted); border-top: 1px solid var(--card-border); padding: 1.4rem 0 2.5rem; font-size: .87rem; }
+[id] { scroll-margin-top: 1rem; }
+
+.table-scroll {
+  max-width: 100%;
+  overflow: visible;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  margin: .75rem 0 1rem;
+  background: var(--card);
+}
+.cmp-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: .9rem; }
+.cmp-table th, .cmp-table td { padding: .62rem .75rem; text-align: left; border-bottom: 1px solid var(--card-border); }
+.cmp-table thead th { font-size: .85rem; background: var(--accent2); color: #fff; white-space: nowrap; }
+.cmp-table thead a { color: inherit; }
+.cmp-table tbody tr:last-child > * { border-bottom: 0; }
+.cmp-table tbody th { font-weight: 600; }
+.cmp-table tbody tr:nth-child(even) { background: #f9f6ee; }
+.cmp-table td:first-of-type small { display: block; }
+.cmp-table td small { display: block; color: var(--muted); }
+.cmp-table td { font-variant-numeric: tabular-nums; }
+#top-topics td:nth-child(n+3) { white-space: nowrap; }
+.heat-table { min-width: 35rem; }
+.heat-table th:first-child { position: sticky; left: 0; z-index: 1; }
+.heat-table tbody th:first-child { background: var(--card); }
+.heat-table tbody tr:nth-child(even) th:first-child { background: #f9f6ee; }
+.heat-table td { padding: .36rem .3rem; text-align: center; }
+.heat-table thead th:not(:first-child) { text-align: center; }
+.heat {
+  display: block;
+  border-radius: 4px;
+  min-width: 2.55rem;
+  padding: .35rem .2rem;
+  text-align: center;
+  background: var(--paper);
+  color: var(--ink);
+  font: 600 .81rem/1.4 var(--mono);
+}
+.heat[data-level="1"] { background: color-mix(in srgb, var(--accent2) 20%, var(--paper)); }
+.heat[data-level="2"] { background: color-mix(in srgb, var(--accent2) 40%, var(--paper)); }
+.heat[data-level="3"] { background: color-mix(in srgb, var(--accent2) 60%, var(--paper)); }
+.heat[data-level="4"] { background: color-mix(in srgb, var(--accent2) 80%, var(--paper)); color: var(--card); }
+.heat[data-level="5"] { background: var(--accent2); color: #fff; }
+.heat.empty { background: transparent; color: var(--muted); }
+
+.trend.up { color: var(--accent3); }
+.trend.down { color: var(--accent); }
+
+.reading, .info-card, .quiz-box, .viz-panel {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+}
+.reading { margin-bottom: .55rem; }
+.reading > summary { padding: .75rem 1rem; }
+summary { color: var(--accent2); font-weight: 700; cursor: pointer; }
+summary:hover { color: var(--accent); }
+summary:focus-visible { outline-offset: 2px; }
+.reading[open] > summary { border-bottom: 1px solid var(--card-border); }
+.reading > .markdown, .topic-content { padding: clamp(.85rem, 2vw, 1.4rem); }
+.concept, .viz-panel { padding: clamp(.85rem, 2vw, 1.25rem); }
+.concept h4:first-child, .quiz-box h3:first-child { margin-top: 0; }
+.markdown { min-width: 0; }
+.markdown :is(h3, h4, h5, h6) { margin: 1.2rem 0 .6rem; }
+.markdown li > p { margin: 0; }
+.markdown :is(ol, ul) { padding-left: 1.4rem; margin: .4rem 0 .9rem; }
+.markdown blockquote { margin: .8rem 0; padding: .65rem 1rem; border-left: 3px solid var(--accent2); background: var(--paper); }
+.markdown blockquote > :last-child { margin-bottom: 0; }
+code, pre { font-family: var(--mono); font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+code { font-size: .92em; background: #efedf1; color: var(--accent2); padding: .08em .3em; border-radius: 4px; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--code-bg); color: var(--code-fg); padding: .85rem; border-radius: 6px; font-size: .87rem; line-height: 1.55; }
+pre code { color: inherit; background: none; padding: 0; }
+mjx-container[jax="CHTML"][display="true"] { max-width: 100%; overflow: visible; padding-block: .14em; }
+.markdown mjx-container[jax="CHTML"]:not([display="true"]) { overflow: visible; }
+/* 只有內容真的比容器寬時（由 shared.js 量測後加上 .is-wide）才允許水平捲動 */
+.is-wide { overflow-x: auto !important; overflow-y: hidden; scrollbar-width: thin; }
+mjx-container.is-wide:not([display="true"]) { display: inline-block; max-width: 100%; vertical-align: middle; }
+.exercise { padding: .9rem 0 .75rem; border-bottom: 1px solid var(--card-border); }
+.exercise:last-child { border-bottom: 0; }
+.exercise h4 { color: var(--ink); }
+.provenance { font-size: .82rem; margin: .25rem 0 .8rem; color: var(--muted); }
+.notice { border-left: 3px solid var(--accent); background: var(--card); padding: .4rem .7rem; color: var(--ink); }
+.paper-steps { color: var(--muted); }
+.paper-down { color: var(--accent); font-weight: 700; }
+.solution { background: var(--paper); border-radius: 6px; margin-top: .8rem; }
+.solution summary { padding: .55rem .8rem; }
+.solution[open] .expand-label, .solution:not([open]) .collapse-label { display: none; }
+.solution > .markdown { padding: .25rem .8rem .8rem; }
+.solution > .markdown h4:first-child { margin-top: .4rem; }
+.quiz-box { padding: clamp(1rem, 3vw, 1.5rem); margin-top: 1rem; }
+.quiz-answer-label { display: grid; gap: .3rem; }
+.quiz-title { margin-top: 0; }
+.btn, input, select, textarea { font: inherit; color: var(--ink); }
+.btn, input:not([type="checkbox"]), select, textarea {
+  border-radius: 6px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  max-width: 100%;
+  min-height: 2.55rem;
+}
+input:not([type="checkbox"]), select, textarea { padding: .36rem .55rem; }
+textarea { width: 100%; line-height: 1.55; resize: vertical; }
+input[type="checkbox"] { width: 1.1rem; height: 1.1rem; accent-color: var(--accent2); flex: 0 0 auto; }
+.btn { cursor: pointer; padding: .38rem .75rem; font-weight: 700; }
+.btn:hover { border-color: var(--accent2); }
+.btn-step, .btn[aria-pressed="true"] { background: var(--accent2); color: #fff; border-color: var(--accent2); }
+.btn-step:hover { background: #1f2e5f; }
+.btn:disabled { opacity: .55; cursor: default; }
+.controls-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .75rem; margin: .75rem 0; }
+.controls-bar label { display: flex; align-items: center; cursor: pointer; gap: .3rem; }
+.status-banner { background: var(--code-bg); color: #fff; padding: .55rem .8rem; border-radius: 6px; }
+.status-banner:empty { display: none; }
+.viz-panel { margin: .95rem 0 0; }
+.viz-panel .small { margin-top: .3rem; }
+.sim-form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem .8rem; }
+.sim-form label { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: .25rem; font-size: .9rem; font-weight: 600; }
+.sim-form :is(input, select, textarea) { width: 100%; min-width: 0; }
+.sim-form label.full, .sim-form .controls-bar { grid-column: 1 / -1; }
+.sim-form textarea { font-family: var(--mono); }
+.sim-form .controls-bar { margin: .05rem 0; }
+.sim-errors { color: var(--accent); font-weight: 700; margin: .45rem 0; }
+.sim-errors:empty { display: none; }
+.sim-results { margin-top: 1rem; }
+.sim-results h5 { font-size: .98rem; color: var(--accent2); margin-bottom: .4rem; }
+.gantt { display: flex; width: 100%; margin: .5rem 0; border: 1px solid var(--card-border); border-radius: 6px; overflow: hidden; }
+.gantt-segment { min-width: 0; text-align: center; padding: .4rem 0; overflow: hidden; white-space: nowrap; color: #fff; background: var(--accent2); font: 600 .82rem/1.6 var(--mono); }
+.gantt-segment:nth-child(even) { background: var(--accent3); }
+.gantt-segment.idle { background: var(--card-border); color: var(--ink); }
+.gantt-segment + .gantt-segment { box-shadow: inset 1px 0 var(--card); }
+.timeline-list { display: flex; flex-wrap: wrap; gap: .3rem; list-style: none; padding: 0; margin: 0 0 .7rem; font: 400 .8rem/1.5 var(--mono); }
+.timeline-list li { background: var(--paper); border: 1px solid var(--card-border); border-radius: .25rem; padding: .15rem .35rem; }
+.frame-list { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; }
+.frame-list li { min-width: 2.7rem; padding: .3rem .5rem; background: var(--paper); border: 1px solid var(--card-border); border-radius: 5px; text-align: center; font-family: var(--mono); }
+.frame-list li.current { background: var(--accent2); color: #fff; }
+.cache-table td { font-family: var(--mono); white-space: nowrap; }
+.cache-table thead th { white-space: pre; }
+@media (max-width: 450px) {
+  .cache-table thead th { font-size: .76rem; }
+}
+.cache-table td small { white-space: normal; }
+.cache-table td span { display: block; min-width: 2rem; }
+.cache-table td small { font-family: var(--sans); }
+.cache-table .hit { color: var(--accent3); }
+.cache-table .miss { color: var(--accent); }
+
+@media (max-width: 740px) {
+  .container { width: calc(100% - 1.65rem); }
+  .sim-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cmp-table th, .cmp-table td { padding: .5rem .54rem; }
+  .heat-table td { padding: .3rem .22rem; }
+}
+@media (max-width: 540px) {
+  #overview-heatmap .heat-table { min-width: 0; }
+  #overview-heatmap th { padding-inline: .24rem; font-size: .72rem; }
+  #overview-heatmap .heat { min-width: 0; padding-inline: .12rem; }
+}
+.empty-quiz { padding: .8rem 1rem; }
+main { overflow-x: clip; }  /* MathJax 的隱藏 MathML 不得撐寬頁面 */
+
+
+.nav-strip { background: var(--card); border-bottom: 1px solid var(--card-border); }
+.site-nav { gap: .2rem .28rem; padding-block: .35rem; }
+.nav-group { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem; }
+.nav-group > span { padding-inline: .6rem .2rem; border-left: 1px solid var(--card-border); color: var(--muted); font-size: .75rem; }
+.nav-group a { white-space: nowrap; }
+.nav-group small { display: block; color: inherit; font-size: .7em; }
+.site-nav .no-exam { opacity: .55; }
+.school-picker { position: relative; flex: 0 0 auto; }
+.school-picker > summary { padding: .45rem 0 .45rem .3rem; }
+#school-count { margin-left: .25rem; color: var(--muted); font-size: .77rem; }
+.school-choices {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 8;
+  width: min(19rem, calc(100vw - 1.65rem));
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .25rem .65rem;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  padding: .7rem;
+}
+.school-choices label { display: flex; align-items: center; gap: .35rem; min-height: 2.75rem; cursor: pointer; }   /* 觸控目標至少 44px */
+.school-choices :is(p, button) { grid-column: 1 / -1; }
+.school-choices p { margin: 0; }
+
+.sprint-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1rem; }
+.sprint-today, .week-card { padding: clamp(.85rem, 2.5vw, 1.35rem); border-radius: 10px; }
+.sprint-today { background: var(--accent2); color: var(--card); }
+.sprint-today :is(a, h2) { color: var(--card); }
+.sprint-today a:hover { text-decoration-thickness: 2px; }
+.sprint-today :focus-visible { outline-color: var(--card); }
+.sprint-grid h2 { font-size: clamp(1.05rem, 2.3vw, 1.35rem); margin-bottom: .55rem; }
+.countdown { display: flex; align-items: baseline; gap: .6rem; margin-bottom: .6rem; }
+.countdown strong { font: 700 clamp(2.6rem, 6vw, 4.6rem)/1 var(--mono); }
+.countdown span { font-size: .87rem; }
+.today-topics { display: grid; gap: .32rem; margin: .4rem 0 0; padding-left: 1.45rem; }
+.topic-subject { font-size: .78rem; margin-right: .42rem; }
+.sprint-actions { margin: .85rem 0 0; }
+.sprint-actions .btn { color: var(--accent2); background: var(--card); }
+.sprint-actions .btn + .btn { color: var(--card); background: transparent; border-color: var(--card); }
+a.btn { display: inline-flex; align-items: center; text-decoration: none; }
+.week-grid ul, .weekly-guide ul { list-style: none; margin: .45rem 0; padding: 0; }
+.week-grid li { display: flex; gap: .45rem; margin: .3rem 0; }
+.week-grid input { align-self: start; margin: .37rem 0 0; }
+.week-grid .dates { font: 400 .83rem/1.5 var(--mono); color: var(--muted); margin-bottom: .25rem; }
+.week-focus { font-weight: 700; margin-bottom: .25rem; }
+.weekly-guide { font-size: .88rem; }
+.weekly-guide li { margin-bottom: .3rem; }
+.top-table th:first-child { width: 58%; }
+.top-table thead th { white-space: normal; }
+
+.subject-unavailable { padding: .65rem 1rem; color: var(--accent2); font-weight: 700; }
+.unavailable { opacity: .77; }
+.subject-tools { padding-bottom: .75rem; margin-bottom: .75rem; }
+.subject-tools .controls-bar:last-child { margin-bottom: 0; }
+.subject-tools input { width: min(13rem, 52vw); }
+.topic-tier { margin-bottom: 1.45rem; padding-bottom: 1.1rem; }
+.topic-tier h2, .rare-tier > summary { font: 700 1.45rem/1.6 var(--serif); }
+.tier-count { font: 400 .92rem var(--mono); color: var(--muted); margin-left: .25rem; }
+.rare-tier > summary { margin-bottom: .7rem; }
+.rare-tier:not([open]) { margin-bottom: 1rem; }
+.topic > summary { position: relative; padding-left: 1.85rem; display: block; }
+.topic > summary::-webkit-details-marker { display: none; }
+.topic > summary::before { content: '›'; position: absolute; left: .76rem; top: .68rem; }
+.topic[open] > summary::before { transform: rotate(90deg); }
+.topic-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: .15rem .75rem; }
+.topic-name { line-height: 1.5; }
+.topic-score, .topic-stats { color: var(--muted); font-size: .81rem; font-weight: 400; }
+.topic-score strong { color: var(--ink); font-weight: 700; }
+.topic-stats { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .65rem; margin-top: .42rem; }
+.topic-schools { display: flex; flex-wrap: wrap; gap: .25rem; margin-left: auto; }
+.school-cell { display: inline-flex; flex-direction: column; align-items: center; }
+.school-cell small { font-size: .7rem; }
+.school-cell .heat { padding: .14rem .16rem; min-width: 2.4rem; font-size: .67rem; }
+.topic-content { min-width: 0; }
+.topic-tabs { display: flex; flex-wrap: wrap; gap: .25rem; margin-bottom: .8rem; }
+.topic-tabs > .btn { padding: .35rem .6rem; font-size: .88rem; }
+.topic-tabs [aria-selected="true"] { background: var(--accent2); border-color: var(--accent2); color: var(--card); }
+.topic-panel > h4:first-child, .viz-panel > h3:first-child { margin-top: 0; }
+.topic-panel .exercise:first-child { padding-top: 0; }
+.history-index .history-results { list-style: none; padding: 0; }
+.history-results li { border-top: 1px solid var(--card-border); padding: .6rem 0; }
+.history-results li p, .history-results .provenance { margin: 0; }
+.history-results li p { font-weight: 600; margin-bottom: .2rem; }
+.review-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: .65rem; }
+.controls-bar .review-actions { margin-top: 0; }
+.review-feedback { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.wrong-group > ul { margin: 0; padding: .6rem 1.2rem .6rem 2rem; }
+.wrong-group li { margin-bottom: .4rem; }
+.wrong-group li > span { margin: 0 .5rem; }
+.wrong-empty { display: inline-block; margin-right: .85rem; }
+.quiz-help { margin-bottom: .75rem; }
+.quiz-help ul { margin: .65rem 0 .35rem; padding-left: 1.25rem; }
+.quiz-help p { margin: 0; }
+#skipped-overview { margin-top: 1rem; }
+.skipped-content { padding: .55rem 1rem; }
+.skipped-questions { list-style: none; margin: 0; padding: 0; }
+.skipped-questions li { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-bottom: .4rem; }
+.papers-table :is(th, td):nth-child(-n+2) { white-space: nowrap; }
+.pipeline-table :is(th, td):not(:first-child) { text-align: center; white-space: nowrap; padding-inline: .48rem; }
+.pipeline-table td { font-family: var(--mono); }
+.pipeline-table td:first-child { min-width: 9rem; }
+.sim-form > .full { grid-column: 1 / -1; }
+.subnet-table td { font-family: var(--mono); }
+
+@media (max-width: 599px) {
+  .masthead-inner { min-height: 2.75rem; gap: .3rem .5rem; }
+  .site-title { white-space: normal; font-size: .89rem; }
+  .school-picker summary { font-size: .8rem; }
+  .nav-strip { position: sticky; top: 0; z-index: 4; }
+  .site-nav { flex-wrap: nowrap; gap: .2rem; padding: .35rem .18rem; scrollbar-width: thin; white-space: nowrap; }
+  .site-nav.is-wide { scrollbar-width: none; }
+  .nav-group { flex-wrap: nowrap; }
+  .site-nav a { font-size: .79rem; padding: .48rem .38rem; }
+  .site-nav a:focus-visible { outline-offset: -3px; }
+  .page-head { padding: 1rem 0 .8rem; }
+  [id] { scroll-margin-top: 4.4rem; }
+  .sprint-grid { grid-template-columns: 1fr; gap: .7rem; }
+  .sprint-today h2 { margin: 0; }
+  .sprint-actions { margin-top: .4rem; }
+  .top-table :is(th, td), .papers-table :is(th, td) { padding-inline: .3rem; font-size: .81rem; }
+  .topic-heading { grid-template-columns: minmax(0, 1fr); }
+  .topic:not([open]) .topic-stats { display: none; }
+  .topic-schools { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); width: 100%; margin-left: 0; }
+  .school-cell .heat { min-width: 0; width: 100%; }
+  .topic-tabs > .btn { padding-inline: .45rem; }
+  .subnet-table :is(th, td) { padding-inline: .28rem; font-size: .78rem; }
+}
+
+/* 各校總覽與分析 */
+.school-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.school-overview-card, .school-chart, .school-hero {
+  min-width: 0;
+  padding: clamp(.9rem, 2vw, 1.4rem);
+}
+.school-overview-card h2, .school-chart h3 { margin-top: 0; }
+.school-overview-card .btn { margin-top: .5rem; }
+.school-switch { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
+.school-switch [aria-current="page"] { color: var(--card); background: var(--accent2); }
+.school-switch a, .school-overview-card a.btn, .school-details > summary,
+body[class*="page-school-"] .toc a, #year-filter { min-height: 44px; }
+.school-hero { margin: 0 0 2rem; }
+.school-hero > strong { font: 700 clamp(1.5rem, 4vw, 2.2rem)/1.4 var(--serif); color: var(--accent2); }
+.school-hero > span { display: block; color: var(--muted); margin-bottom: .6rem; }
+.school-chart { margin-bottom: .8rem; }
+.school-stack { width: 100%; display: flex; overflow: hidden; height: 1.6rem; background: var(--paper); border-radius: 5px; }
+.stack-piece { flex: 0 0 auto; border-right: 1px solid var(--card); }
+.tone-0 { background: var(--accent2); }
+.tone-1 { background: var(--accent3); }
+.tone-2 { background: var(--accent); }
+.tone-3 { background: color-mix(in srgb, var(--accent2) 58%, var(--card)); }
+.tone-4 { background: color-mix(in srgb, var(--accent3) 58%, var(--card)); }
+.tone-5 { background: color-mix(in srgb, var(--accent) 58%, var(--card)); }
+.tone-6 { background: var(--muted); }
+.tone-7 { background: repeating-linear-gradient(135deg, var(--accent2) 0 3px, var(--card) 3px 6px); }
+.tone-8 { background: repeating-linear-gradient(135deg, var(--accent3) 0 3px, var(--card) 3px 6px); }
+.stack-legend { list-style: none; padding: 0; margin: .7rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .32rem 1rem; }
+.stack-legend li { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto auto; align-items: center; gap: .45rem; font-size: .86rem; }
+.stack-swatch { width: 12px; height: 12px; border-radius: 2px; }
+.stack-legend li > :last-child { color: var(--muted); text-align: right; }
+.school-bars { list-style: none; padding: 0; margin: .7rem 0 1rem; display: grid; gap: .65rem; }
+.school-bars li { display: grid; grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr); gap: .25rem .75rem; align-items: center; }
+.school-bars li > div:first-child { grid-row: span 2; }
+.school-bars small { display: block; color: var(--muted); }
+.school-bar-line { display: grid; grid-template-columns: minmax(0, 1fr) minmax(5.5rem, auto); align-items: center; gap: .55rem; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.school-bar-track { display: block; background: var(--card-border); height: .75rem; border-radius: 4px; overflow: hidden; }
+.school-bar-fill { display: block; height: 100%; background: var(--accent2); }
+.school-bar-fill.peer { background: var(--accent3); }
+.school-details-body { min-width: 0; padding: .65rem .9rem; }
+.claim-summary { display: block; color: var(--muted); font-size: .85rem; margin: .3rem 0; }
+.school-dots { min-width: 40rem; }
+.school-dots td:not(:first-child) { text-align: center; white-space: nowrap; padding-inline: .3rem; }
+.trend-dot { display: inline-block; font-size: 1.05rem; font-weight: 700; }
+.trend-dot.hit { color: var(--accent2); }
+.trend-dot.miss, .trend-dot.no_slot { color: var(--muted); }
+.trend-dot.missing { color: var(--accent); }
+.school-metrics { display: grid; grid-template-columns: 1fr auto; gap: .35rem .75rem; margin: .5rem 0 0; }
+.school-metrics dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+body[class*="page-school-"] .table-scroll, .page-schools .table-scroll { overflow-x: auto; }
+.page-schools #overview-heatmap .heat-table { min-width: 35rem; }
+@media (max-width: 599px) {
+  .school-switch { gap: .35rem; }
+  .school-bars li { grid-template-columns: minmax(0, 1fr); gap: .15rem; }
+  .school-bars li > div:first-child { grid-row: auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; }
+}
+.page-schools .toc a, .school-details-body a,
+.school-card-grid h3 a { min-height: 44px; display: inline-flex; align-items: center; }
+.page-schools .site-nav a, body[class*="page-school-"] .site-nav a {
+  display: flex; flex-direction: column; justify-content: center; min-height: 44px;
+}
+.school-template-content .school-chart { margin-block: .65rem; }
+</style>
+  <script>
+    window.MathJax = {
+      tex: {inlineMath: [['$', '$'], ['\\(', '\\)']], processEscapes: true},
+      options: {ignoreHtmlClass: 'lazy-math'},
+      startup: {typeset: false}
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body class="page-school-nycu">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="masthead" id="top">
+    <div class="container masthead-inner">
+      <a href="index.html" class="site-title">資工所考古題衝刺站</a>
+      <details class="school-picker" id="school-picker">
+        <summary>我的學校 <span id="school-count">全部</span></summary>
+        <div class="school-choices" role="group" aria-label="選擇目標學校">
+          <label><input type="checkbox" value="ccu">中正</label><label><input type="checkbox" value="nccu">政大</label><label><input type="checkbox" value="nchu">中興</label><label><input type="checkbox" value="ncku">成大</label><label><input type="checkbox" value="ncu">中央</label><label><input type="checkbox" value="nsysu">中山</label><label><input type="checkbox" value="nthu">清大</label><label><input type="checkbox" value="ntnu">臺師大</label><label><input type="checkbox" value="ntu">臺大</label><label><input type="checkbox" value="ntut">北科</label><label><input type="checkbox" value="nycu">交大</label>
+          <p class="small muted">未勾選時顯示全部學校</p>
+          <button type="button" class="btn" id="schools-reset">清除選擇</button>
+        </div>
+      </details>
+    </div>
+  </header>
+  <div class="nav-strip">
+    <nav class="container site-nav" aria-label="網站導覽" tabindex="0"><a href="index.html">首頁</a><a href="schools.html" aria-current="page">各校</a><a href="quiz.html">自測</a><a href="sources.html">考古題</a><div class="nav-group" role="group" aria-label="核心六科"><span>核心六科</span><a href="ds.html" data-nav-subject="ds">資結</a><a href="algo.html" data-nav-subject="algo">演算法</a><a href="co.html" data-nav-subject="co">計組</a><a href="os.html" data-nav-subject="os">作業系統</a><a href="dm.html" data-nav-subject="dm">離散</a><a href="la.html" data-nav-subject="la">線代</a></div><div class="nav-group" role="group" aria-label="加考"><span>加考</span><a href="prog.html" data-nav-subject="prog">程式<small>中正、中興、成大、中山、北科</small></a><a href="net.html" data-nav-subject="net">網路<small>中央、北科</small></a><a href="sec.html" data-nav-subject="sec">資安<small>政大、中央、北科、交大</small></a><a href="prob.html" data-nav-subject="prob">機率<small>政大</small></a></div></nav>
+  </div>
+  <main class="container" id="main">
+    <header class="page-head">
+      <h1>交大｜考試分析</h1>
+
+    </header>
+<nav class="toc" aria-label="本頁導覽"><a href="#structure">考試結構</a><a href="#style">出題風格</a><a href="#distribution">考點分布</a><a href="#templates">常態與重現題型</a><a href="#trend">趨勢解讀</a><a href="#traps">陷阱與答題慣例</a><a href="#priority">準備優先序</a><a href="#strategy">作答策略</a><a href="#similar">相似學校</a></nav>
+<nav class="school-switch" aria-label="各校切換"><a class="btn" href="schools.html#nycu">← 返回總覽</a><a class="btn" href="school-ccu.html">中正</a><a class="btn" href="school-nccu.html">政大</a><a class="btn" href="school-nchu.html">中興</a><a class="btn" href="school-ncku.html">成大</a><a class="btn" href="school-ncu.html">中央</a><a class="btn" href="school-nsysu.html">中山</a><a class="btn" href="school-nthu.html">清大</a><a class="btn" href="school-ntnu.html">臺師大</a><a class="btn" href="school-ntu.html">臺大</a><a class="btn" href="school-ntut.html">北科</a><a class="btn" href="school-nycu.html" aria-current="page">交大</a></nav><div class="school-hero info-card"><strong>106–115 學年</strong><span>樣本充足 · 30 卷</span><div class="markdown"><ul>
+<li><p><strong>先練複選的逐項判斷</strong>：多選占本校配分 40.7%，計算機系統卷第一段錯判選項會扣分，練習時要能逐項說明理由。</p></li>
+<li><p><strong>再練計組的數值表示與指令集</strong>：浮點數、整數表示與運算都是 8/10，本站其他校的比例都是 27.7%；指令集架構 8/10。</p></li>
+<li><p><strong>把圖演算法練到能實算</strong>：最小生成樹 10/10，網路流與最小割 9/10，後者在本站其他校的比例是 18.1%。</p></li>
+</ul></div></div><section id="structure"><h2>考試結構</h2><div class="table-scroll" tabindex="0" role="region" aria-label="各學年卷別"><table class="cmp-table "><thead><tr><th scope="col">學年</th><th scope="col">卷別</th><th scope="col">取得狀況</th><th scope="col">時間</th></tr></thead><tbody><tr><td>106</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>106</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>106</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>107</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>107</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>107</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>108</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>108</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>108</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>109</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>109</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>109</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>110</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>110</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>110</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>111</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>111</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>111</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>112</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>112</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>112</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>113</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>113</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>113</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>114</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>114</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>114</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr><tr><td>115</td><td>線性代數與離散數學</td><td>已取得</td><td>未載明</td></tr><tr><td>115</td><td>計算機系統（含作業系統及計算機組織）</td><td>已取得</td><td>未載明</td></tr><tr><td>115</td><td>資料結構與演算法</td><td>已取得</td><td>未載明</td></tr></tbody></table></div><h3>卷面規則彙整</h3><div class="table-scroll" tabindex="0" role="region" aria-label="計分方式"><table class="cmp-table "><thead><tr><th scope="col">計分方式</th><th scope="col">段數</th></tr></thead><tbody><tr><td>逐選項計分</td><td>10</td></tr><tr><td>全對給分</td><td>19</td></tr><tr><td>未載明</td><td>25</td></tr><tr><td>逐題計分</td><td>10</td></tr></tbody></table></div><div class="table-scroll" tabindex="0" role="region" aria-label="扣分方式"><table class="cmp-table "><thead><tr><th scope="col">扣分方式</th><th scope="col">段數</th></tr></thead><tbody><tr><td>有倒扣</td><td>21</td></tr><tr><td>其他明文規則</td><td>12</td></tr><tr><td>未載明</td><td>31</td></tr></tbody></table></div><div class="table-scroll" tabindex="0" role="region" aria-label="考試時間"><table class="cmp-table "><thead><tr><th scope="col">時間</th><th scope="col">卷數</th></tr></thead><tbody><tr><td>未載明</td><td>30</td></tr></tbody></table></div></section><section id="style"><h2>出題風格</h2><div class="info-card school-chart"><h3>作答形式（配分占比）</h3><div class="school-stack" role="img" aria-label="單選 12.2%，75 題、多選 40.7%，313 題、是非 4.5%，58 題、填充 1.6%，11 題、簡答 2.9%，24 題、計算 24.9%，171 題、證明 7.9%，42 題、程式 2.2%，8 題、設計 3.1%，15 題"><span class="stack-piece tone-0" style="width:12.248322%" title="單選 12.2%"></span><span class="stack-piece tone-1" style="width:40.738255%" title="多選 40.7%"></span><span class="stack-piece tone-2" style="width:4.496644%" title="是非 4.5%"></span><span class="stack-piece tone-3" style="width:1.610738%" title="填充 1.6%"></span><span class="stack-piece tone-4" style="width:2.852349%" title="簡答 2.9%"></span><span class="stack-piece tone-5" style="width:24.865772%" title="計算 24.9%"></span><span class="stack-piece tone-6" style="width:7.852349%" title="證明 7.9%"></span><span class="stack-piece tone-7" style="width:2.214765%" title="程式 2.2%"></span><span class="stack-piece tone-8" style="width:3.120805%" title="設計 3.1%"></span></div><ul class="stack-legend"><li><span class="stack-swatch tone-0"></span><span>單選</span><strong>12.2%</strong><span>75 題</span></li><li><span class="stack-swatch tone-1"></span><span>多選</span><strong>40.7%</strong><span>313 題</span></li><li><span class="stack-swatch tone-2"></span><span>是非</span><strong>4.5%</strong><span>58 題</span></li><li><span class="stack-swatch tone-3"></span><span>填充</span><strong>1.6%</strong><span>11 題</span></li><li><span class="stack-swatch tone-4"></span><span>簡答</span><strong>2.9%</strong><span>24 題</span></li><li><span class="stack-swatch tone-5"></span><span>計算</span><strong>24.9%</strong><span>171 題</span></li><li><span class="stack-swatch tone-6"></span><span>證明</span><strong>7.9%</strong><span>42 題</span></li><li><span class="stack-swatch tone-7"></span><span>程式</span><strong>2.2%</strong><span>8 題</span></li><li><span class="stack-swatch tone-8"></span><span>設計</span><strong>3.1%</strong><span>15 題</span></li></ul></div><div class="info-card school-chart"><h3>能力比重（配分占比）</h3><div class="school-stack" role="img" aria-label="計算 44.1%，314 題、觀念 35.5%，293 題、證明 10.0%，57 題、讀程式 3.1%，19 題、寫程式 4.2%，19 題、設計 3.1%，15 題"><span class="stack-piece tone-0" style="width:44.060403%" title="計算 44.1%"></span><span class="stack-piece tone-1" style="width:35.503356%" title="觀念 35.5%"></span><span class="stack-piece tone-2" style="width:10.000000%" title="證明 10.0%"></span><span class="stack-piece tone-3" style="width:3.104027%" title="讀程式 3.1%"></span><span class="stack-piece tone-4" style="width:4.211409%" title="寫程式 4.2%"></span><span class="stack-piece tone-5" style="width:3.120805%" title="設計 3.1%"></span></div><ul class="stack-legend"><li><span class="stack-swatch tone-0"></span><span>計算</span><strong>44.1%</strong><span>314 題</span></li><li><span class="stack-swatch tone-1"></span><span>觀念</span><strong>35.5%</strong><span>293 題</span></li><li><span class="stack-swatch tone-2"></span><span>證明</span><strong>10.0%</strong><span>57 題</span></li><li><span class="stack-swatch tone-3"></span><span>讀程式</span><strong>3.1%</strong><span>19 題</span></li><li><span class="stack-swatch tone-4"></span><span>寫程式</span><strong>4.2%</strong><span>19 題</span></li><li><span class="stack-swatch tone-5"></span><span>設計</span><strong>3.1%</strong><span>15 題</span></li></ul></div><div class="markdown"><ul>
+<li><p>計算機系統卷第一段是複選，選項逐一計分，判錯會扣分，整題空白不給分；扣分的下限依學年分成單題與整科兩種。<span class="claim-summary">查過 10 個學年，10 個學年命中（106、107、108、109、110、111、112、113、114、115）· 共 10 卷 · 反例 0 卷</span></p></li>
+<li><p>資料結構與演算法有些題目以程式或虛擬碼為材料，要追蹤執行、辨認用途、補寫、除錯，或分析正確性與效率。<span class="claim-summary">查過 10 個學年，9 個學年命中（106、107、108、109、111、112、113、114、115）· 共 45 題 · 反例 0 題</span></p></li>
+<li><p>計算機系統卷除作業系統與計組外，也有資訊安全的觀念題。<span class="claim-summary">查過 6 個學年，4 個學年命中（106、107、109、113）· 共 8 題 · 反例 0 題</span></p></li>
+<li><p>離散數學的數論題，有的要算整數解或極值，有的要說明整除性或補完證明。<span class="claim-summary">查過 7 個學年，6 個學年命中（107、109、110、112、113、115）· 共 7 題 · 反例 0 題</span></p></li>
+<li><p>線性代數有跨學年沿用同一矩陣、做同一運算的情形。<span class="claim-summary">查過 10 個學年，2 個學年命中（108、112）· 共 4 題 · 反例 0 題</span></p></li>
+</ul></div></section><section id="distribution"><h2>考點分布</h2><p class="small muted">藍｜本校配分　綠｜本站各校平均</p><ul class="school-bars"><li><div><strong>資料結構</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:14.315436%"></span></span><span>14.3%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:13.662525%"></span></span><span>13.7%</span></div></li><li><div><strong>演算法</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:18.419463%"></span></span><span>18.4%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:15.024607%"></span></span><span>15.0%</span></div></li><li><div><strong>計算機組織</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:16.993289%"></span></span><span>17.0%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:17.657526%"></span></span><span>17.7%</span></div></li><li><div><strong>作業系統</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:15.117450%"></span></span><span>15.1%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:16.448723%"></span></span><span>16.4%</span></div></li><li><div><strong>離散數學</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:16.785235%"></span></span><span>16.8%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:16.986291%"></span></span><span>17.0%</span></div></li><li><div><strong>線性代數</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:16.157718%"></span></span><span>16.2%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:12.225157%"></span></span><span>12.2%</span></div></li><li><div><strong>程式設計</strong><small>0 考次 · 不足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:0.667785%"></span></span><span>0.7%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:5.722849%"></span></span><span>5.7%</span></div></li><li><div><strong>計算機網路</strong><small>0 考次 · 不足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:0.000000%"></span></span><span>收錄卷未見</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:0.954746%"></span></span><span>1.0%</span></div></li><li><div><strong>資訊安全</strong><small>3 考次 · 不足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:1.140940%"></span></span><span>1.1%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:0.808386%"></span></span><span>0.8%</span></div></li><li><div><strong>機率</strong><small>2 考次 · 不足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:0.402685%"></span></span><span>0.4%</span></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill peer" style="width:0.509189%"></span></span><span>0.5%</span></div></li></ul><h3>偏高</h3><div class="table-scroll" tabindex="0" role="region" aria-label="偏高"><table class="cmp-table "><thead><tr><th scope="col">考點</th><th scope="col">本校命中／考次</th><th scope="col">本站其他校比例</th><th scope="col">差距</th></tr></thead><tbody><tr><td>網路流與最小割</td><td>9/10</td><td>18.1%</td><td>+71.9 個百分點</td></tr><tr><td>浮點數（IEEE 754）</td><td>8/10</td><td>27.7%</td><td>+52.3 個百分點</td></tr><tr><td>整數表示與運算（補數、溢位、加法器、乘除法）</td><td>8/10</td><td>27.7%</td><td>+52.3 個百分點</td></tr><tr><td>最小生成樹（Kruskal、Prim、Borůvka）</td><td>10/10</td><td>48.6%</td><td>+51.4 個百分點</td></tr></tbody></table></div><details class="reading school-details"><summary>其餘 8 項</summary><div class="school-details-body"><div class="table-scroll" tabindex="0" role="region" aria-label="偏高"><table class="cmp-table "><thead><tr><th scope="col">考點</th><th scope="col">本校命中／考次</th><th scope="col">本站其他校比例</th><th scope="col">差距</th></tr></thead><tbody><tr><td>指令集架構、定址模式、指令格式（MIPS／RISC-V）</td><td>8/10</td><td>36.1%</td><td>+43.9 個百分點</td></tr><tr><td>B 樹、B+ 樹</td><td>6/10</td><td>16.3%</td><td>+43.7 個百分點</td></tr><tr><td>紅黑樹</td><td>7/10</td><td>27.2%</td><td>+42.8 個百分點</td></tr><tr><td>分治法（合併排序、快速排序分析、最近點對、Strassen 等）</td><td>6/10</td><td>18.1%</td><td>+41.9 個百分點</td></tr><tr><td>檔案系統實作（配置方式、目錄、空閒空間管理）</td><td>9/10</td><td>49.5%</td><td>+40.5 個百分點</td></tr><tr><td>集合與函數（單射、滿射、可數性）</td><td>8/10</td><td>41.4%</td><td>+38.6 個百分點</td></tr><tr><td>鏈結串列（單向、雙向、環狀）操作</td><td>7/10</td><td>32.6%</td><td>+37.4 個百分點</td></tr><tr><td>單源最短路徑（Dijkstra、Bellman-Ford、DAG）</td><td>9/10</td><td>52.8%</td><td>+37.2 個百分點</td></tr></tbody></table></div></div></details><h3>偏低</h3><p class="muted">無達門檻考點。</p><h3>跨卷出題</h3><p>以下科目未獨立列於卷面考科，配分來自其他考卷。</p><details class="reading school-details"><summary>機率</summary><div class="school-details-body"><div class="table-scroll" tabindex="0" role="region" aria-label="機率"><table class="cmp-table "><thead><tr><th scope="col">學年</th><th scope="col">配分</th><th scope="col">命中考點</th></tr></thead><tbody><tr><td>106</td><td>7 分</td><td>狀態轉移與首次到達（隨機漫步、賭徒破產）</td></tr><tr><td>107</td><td>5 分</td><td>隨機變數與機率分布（離散、連續、幾何分布）</td></tr><tr><td>108</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>109</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>110</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>111</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>112</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>113</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>114</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>115</td><td>收錄卷未見</td><td>收錄卷未見</td></tr></tbody></table></div></div></details><details class="reading school-details"><summary>程式設計</summary><div class="school-details-body"><div class="table-scroll" tabindex="0" role="region" aria-label="程式設計"><table class="cmp-table "><thead><tr><th scope="col">學年</th><th scope="col">配分</th><th scope="col">命中考點</th></tr></thead><tbody><tr><td>106</td><td>3.5 分</td><td>標準與檔案輸入輸出、格式化與讀取錯誤</td></tr><tr><td>107</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>108</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>109</td><td>2.8 分</td><td>動態記憶體配置與釋放、物件有效期與無效存取</td></tr><tr><td>110</td><td>0.9 分</td><td>收錄卷未見</td></tr><tr><td>111</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>112</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>113</td><td>5.5 分</td><td>動態記憶體配置與釋放、物件有效期與無效存取</td></tr><tr><td>114</td><td>4.2 分</td><td>分支、迴圈與基本程式撰寫</td></tr><tr><td>115</td><td>3 分</td><td>收錄卷未見</td></tr></tbody></table></div></div></details><details class="reading school-details"><summary>資訊安全</summary><div class="school-details-body"><div class="table-scroll" tabindex="0" role="region" aria-label="資訊安全"><table class="cmp-table "><thead><tr><th scope="col">學年</th><th scope="col">配分</th><th scope="col">命中考點</th></tr></thead><tbody><tr><td>106</td><td>8 分</td><td>身分驗證與存取決策（多因子驗證、密碼鹽值、零信任）、實作弱點與防護（緩衝區溢位、旁通道、位址空間配置隨機化）</td></tr><tr><td>107</td><td>17 分</td><td>對稱式加密（古典密碼、AES）、密碼雜湊、訊息鑑別碼（MAC）與數位簽章、常見攻擊、惡意程式與防護（阻斷服務、中間人、重送、社交工程）、實作弱點與防護（緩衝區溢位、旁通道、位址空間配置隨機化）</td></tr><tr><td>108</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>109</td><td>4 分</td><td>金鑰交換、憑證與安全通訊（PKI、TLS、IPsec）</td></tr><tr><td>110</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>111</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>112</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>113</td><td>5 分</td><td>實作弱點與防護（緩衝區溢位、旁通道、位址空間配置隨機化）</td></tr><tr><td>114</td><td>收錄卷未見</td><td>收錄卷未見</td></tr><tr><td>115</td><td>收錄卷未見</td><td>收錄卷未見</td></tr></tbody></table></div></div></details></section><section id="templates"><h2>常態與重現題型</h2><div class="school-template-content"><article class="info-card school-chart"><strong>常態題型 7/10 考次</strong><div class="markdown"><h4>分頁計算</h4>
+<p>給定位址或記憶體條件，計算或判斷頁數、位址欄位、分頁表配置、存取時間或轉換後的位址。先把位址欄位切清楚，再算表格用量。<span class="claim-summary">7/10 考次（107、108、110、111、113、114、115）· 共 8 題 · 反例 0 題</span></p></div></article><article class="info-card school-chart"><strong>常態題型 10/10 考次</strong><div class="markdown"><h4>快取計算</h4>
+<p>給定組態、存取條件或效能參數，判斷快取配置、存取結果、失誤類別或效能。欄位切分與逐筆模擬都要練。<span class="claim-summary">10/10 考次（106、107、108、109、110、111、112、113、114、115）· 共 17 題 · 反例 0 題</span></p></div></article><article class="info-card school-chart"><strong>常態題型 8/10 考次</strong><div class="markdown"><h4>並行與同步</h4>
+<p>給定並行程式或共享資料的操作順序，判斷執行結果與正確性，或補上同步設定。練習時列出可能的交錯，再檢查互斥與原子性。<span class="claim-summary">8/10 考次（106、107、108、109、110、111、112、115）· 共 15 題 · 反例 0 題</span></p></div></article><article class="info-card school-chart"><strong>重現題型 5/10 考次</strong><div class="markdown"><h4>寫出邏輯式</h4>
+<p>依可用記號，把文字敘述改寫成邏輯式。練習時先分清條件，再按題意選用連接詞或量詞。<span class="claim-summary">5/10 考次（106、107、112、113、114）· 共 7 題 · 反例 0 題</span></p></div></article><article class="info-card school-chart"><strong>常態題型 7/10 考次</strong><div class="markdown"><h4>投影與最小平方</h4>
+<p>給定子空間、方程組或擬合資料，求正交投影或最小平方近似，按題意寫出分解結果、最近點、係數或殘差平方和。練習時先辨認要求的量，再核對答案的形式。<span class="claim-summary">7/10 考次（106、107、108、110、111、112、113）· 共 11 題 · 反例 0 題</span></p></div></article><article class="info-card school-chart"><strong>重現題型 5/10 考次</strong><div class="markdown"><h4>線代真偽判斷</h4>
+<p>逐項判斷線性代數敘述的真偽，部分題組判為假時要說明或舉反例。遇到不成立的敘述，練習找一個反例。<span class="claim-summary">5/10 考次（106、107、110、114、115）· 共 37 題 · 反例 0 題</span></p></div></article><article class="info-card school-chart"><strong>常態題型 9/10 考次</strong><div class="markdown"><h4>結構更新追蹤</h4>
+<p>對樹、堆積或雜湊表做插入或刪除，畫出結果，或判斷內容、位置、走訪順序與調整過程。練習時可逐步手畫，作答時依題意交出結果。<span class="claim-summary">9/10 考次（106、107、108、109、110、111、112、113、114）· 共 33 題 · 反例 0 題</span></p></div></article><article class="info-card school-chart"><strong>重現題型 3/10 考次</strong><div class="markdown"><h4>動態規劃設計</h4>
+<p>依最佳化目標寫出子問題之間的遞迴式，部分題目另要定義子問題或分析時間。練習時先定義狀態，再用小例子驗算遞迴式。<span class="claim-summary">3/10 考次（112、113、114）· 共 3 題 · 反例 0 題</span></p></div></article></div></section><section id="trend"><h2>趨勢解讀</h2><p class="small muted">● 命中　○ 未命中　— 無考次　× 缺卷</p><div class="table-scroll" tabindex="0" role="region" aria-label="考點十年點陣"><table class="cmp-table school-dots"><thead><tr><th scope="col">考點</th><th scope="col">106</th><th scope="col">107</th><th scope="col">108</th><th scope="col">109</th><th scope="col">110</th><th scope="col">111</th><th scope="col">112</th><th scope="col">113</th><th scope="col">114</th><th scope="col">115</th><th scope="col">次數差</th></tr></thead><tbody><tr><td>單週期與多週期資料路徑、控制</td><td><span class="trend-dot hit" title="106：命中" aria-label="106：命中">●</span></td><td><span class="trend-dot hit" title="107：命中" aria-label="107：命中">●</span></td><td><span class="trend-dot hit" title="108：命中" aria-label="108：命中">●</span></td><td><span class="trend-dot hit" title="109：命中" aria-label="109：命中">●</span></td><td><span class="trend-dot hit" title="110：命中" aria-label="110：命中">●</span></td><td><span class="trend-dot miss" title="111：未命中" aria-label="111：未命中">○</span></td><td><span class="trend-dot hit" title="112：命中" aria-label="112：命中">●</span></td><td><span class="trend-dot miss" title="113：未命中" aria-label="113：未命中">○</span></td><td><span class="trend-dot miss" title="114：未命中" aria-label="114：未命中">○</span></td><td><span class="trend-dot miss" title="115：未命中" aria-label="115：未命中">○</span></td><td>-4</td></tr></tbody></table></div><details class="reading school-details"><summary>其他考點</summary><div class="school-details-body"><div class="table-scroll" tabindex="0" role="region" aria-label="考點十年點陣"><table class="cmp-table school-dots"><thead><tr><th scope="col">考點</th><th scope="col">106</th><th scope="col">107</th><th scope="col">108</th><th scope="col">109</th><th scope="col">110</th><th scope="col">111</th><th scope="col">112</th><th scope="col">113</th><th scope="col">114</th><th scope="col">115</th><th scope="col">次數差</th></tr></thead><tbody><tr><td>P、NP、NP 完全、歸約</td><td><span class="trend-dot hit" title="106：命中" aria-label="106：命中">●</span></td><td><span class="trend-dot hit" title="107：命中" aria-label="107：命中">●</span></td><td><span class="trend-dot hit" title="108：命中" aria-label="108：命中">●</span></td><td><span class="trend-dot hit" title="109：命中" aria-label="109：命中">●</span></td><td><span class="trend-dot hit" title="110：命中" aria-label="110：命中">●</span></td><td><span class="trend-dot hit" title="111：命中" aria-label="111：命中">●</span></td><td><span class="trend-dot miss" title="112：未命中" aria-label="112：未命中">○</span></td><td><span class="trend-dot miss" title="113：未命中" aria-label="113：未命中">○</span></td><td><span class="trend-dot miss" title="114：未命中" aria-label="114：未命中">○</span></td><td><span class="trend-dot hit" title="115：命中" aria-label="115：命中">●</span></td><td>-3</td></tr><tr><td>I/O、匯流排、中斷、DMA、儲存裝置</td><td><span class="trend-dot miss" title="106：未命中" aria-label="106：未命中">○</span></td><td><span class="trend-dot miss" title="107：未命中" aria-label="107：未命中">○</span></td><td><span class="trend-dot miss" title="108：未命中" aria-label="108：未命中">○</span></td><td><span class="trend-dot miss" title="109：未命中" aria-label="109：未命中">○</span></td><td><span class="trend-dot miss" title="110：未命中" aria-label="110：未命中">○</span></td><td><span class="trend-dot hit" title="111：命中" aria-label="111：命中">●</span></td><td><span class="trend-dot hit" title="112：命中" aria-label="112：命中">●</span></td><td><span class="trend-dot hit" title="113：命中" aria-label="113：命中">●</span></td><td><span class="trend-dot miss" title="114：未命中" aria-label="114：未命中">○</span></td><td><span class="trend-dot miss" title="115：未命中" aria-label="115：未命中">○</span></td><td>+3</td></tr><tr><td>遞迴關係求解</td><td><span class="trend-dot hit" title="106：命中" aria-label="106：命中">●</span></td><td><span class="trend-dot hit" title="107：命中" aria-label="107：命中">●</span></td><td><span class="trend-dot hit" title="108：命中" aria-label="108：命中">●</span></td><td><span class="trend-dot hit" title="109：命中" aria-label="109：命中">●</span></td><td><span class="trend-dot hit" title="110：命中" aria-label="110：命中">●</span></td><td><span class="trend-dot hit" title="111：命中" aria-label="111：命中">●</span></td><td><span class="trend-dot miss" title="112：未命中" aria-label="112：未命中">○</span></td><td><span class="trend-dot miss" title="113：未命中" aria-label="113：未命中">○</span></td><td><span class="trend-dot miss" title="114：未命中" aria-label="114：未命中">○</span></td><td><span class="trend-dot hit" title="115：命中" aria-label="115：命中">●</span></td><td>-3</td></tr><tr><td>鏈結串列（單向、雙向、環狀）操作</td><td><span class="trend-dot hit" title="106：命中" aria-label="106：命中">●</span></td><td><span class="trend-dot hit" title="107：命中" aria-label="107：命中">●</span></td><td><span class="trend-dot hit" title="108：命中" aria-label="108：命中">●</span></td><td><span class="trend-dot hit" title="109：命中" aria-label="109：命中">●</span></td><td><span class="trend-dot hit" title="110：命中" aria-label="110：命中">●</span></td><td><span class="trend-dot hit" title="111：命中" aria-label="111：命中">●</span></td><td><span class="trend-dot miss" title="112：未命中" aria-label="112：未命中">○</span></td><td><span class="trend-dot miss" title="113：未命中" aria-label="113：未命中">○</span></td><td><span class="trend-dot miss" title="114：未命中" aria-label="114：未命中">○</span></td><td><span class="trend-dot hit" title="115：命中" aria-label="115：命中">●</span></td><td>-3</td></tr><tr><td>搜尋（二分搜尋、內插搜尋）</td><td><span class="trend-dot miss" title="106：未命中" aria-label="106：未命中">○</span></td><td><span class="trend-dot miss" title="107：未命中" aria-label="107：未命中">○</span></td><td><span class="trend-dot miss" title="108：未命中" aria-label="108：未命中">○</span></td><td><span class="trend-dot miss" title="109：未命中" aria-label="109：未命中">○</span></td><td><span class="trend-dot miss" title="110：未命中" aria-label="110：未命中">○</span></td><td><span class="trend-dot miss" title="111：未命中" aria-label="111：未命中">○</span></td><td><span class="trend-dot hit" title="112：命中" aria-label="112：命中">●</span></td><td><span class="trend-dot hit" title="113：命中" aria-label="113：命中">●</span></td><td><span class="trend-dot miss" title="114：未命中" aria-label="114：未命中">○</span></td><td><span class="trend-dot hit" title="115：命中" aria-label="115：命中">●</span></td><td>+3</td></tr><tr><td>線性變換與矩陣表示、基底變換</td><td><span class="trend-dot hit" title="106：命中" aria-label="106：命中">●</span></td><td><span class="trend-dot hit" title="107：命中" aria-label="107：命中">●</span></td><td><span class="trend-dot hit" title="108：命中" aria-label="108：命中">●</span></td><td><span class="trend-dot hit" title="109：命中" aria-label="109：命中">●</span></td><td><span class="trend-dot miss" title="110：未命中" aria-label="110：未命中">○</span></td><td><span class="trend-dot miss" title="111：未命中" aria-label="111：未命中">○</span></td><td><span class="trend-dot miss" title="112：未命中" aria-label="112：未命中">○</span></td><td><span class="trend-dot miss" title="113：未命中" aria-label="113：未命中">○</span></td><td><span class="trend-dot hit" title="114：命中" aria-label="114：命中">●</span></td><td><span class="trend-dot miss" title="115：未命中" aria-label="115：未命中">○</span></td><td>-3</td></tr><tr><td>號誌、互斥鎖、監視器與經典同步問題</td><td><span class="trend-dot hit" title="106：命中" aria-label="106：命中">●</span></td><td><span class="trend-dot hit" title="107：命中" aria-label="107：命中">●</span></td><td><span class="trend-dot hit" title="108：命中" aria-label="108：命中">●</span></td><td><span class="trend-dot hit" title="109：命中" aria-label="109：命中">●</span></td><td><span class="trend-dot hit" title="110：命中" aria-label="110：命中">●</span></td><td><span class="trend-dot hit" title="111：命中" aria-label="111：命中">●</span></td><td><span class="trend-dot hit" title="112：命中" aria-label="112：命中">●</span></td><td><span class="trend-dot miss" title="113：未命中" aria-label="113：未命中">○</span></td><td><span class="trend-dot miss" title="114：未命中" aria-label="114：未命中">○</span></td><td><span class="trend-dot miss" title="115：未命中" aria-label="115：未命中">○</span></td><td>-3</td></tr></tbody></table></div></div></details><div class="markdown"><p>腳本沒有偵測到卷制或科目結構的變化。考點上，單週期與多週期資料路徑由前期的 5/5 變成後期的 1/5，其餘考點前後兩期相差都不到 4 次。以上只描述收錄卷，不代表之後的走向。</p></div></section><section id="traps"><h2>陷阱與答題慣例</h2><div class="markdown"><ul>
+<li><p>離散數學與線性代數卷有時只對指定題目訂出答錯扣分，要看清適用範圍與扣分下限。<span class="claim-summary">查過 10 個學年，5 個學年命中（110、111、113、114、115）· 共 5 卷 · 反例 0 卷</span></p></li>
+<li><p>計算機系統卷第二段的題組要整組全對；資料結構與演算法有些卷別要求整組全對，有些多選題須選齊正確項目，也有單選逐題計分的卷別。<span class="claim-summary">查過 10 個學年，10 個學年命中（106、107、108、109、110、111、112、113、114、115）· 共 17 卷 · 反例 0 卷</span></p></li>
+<li><p>題幹的判斷方向會反過來，要求找出錯誤、不可能或不符合的項目。<span class="claim-summary">查過 10 個學年，5 個學年命中（106、109、110、111、113）· 共 11 題 · 反例 0 題</span></p></li>
+<li><p>有些選擇題按位作答，或問計算結果的數值性質與各量之間的等式。<span class="claim-summary">查過 10 個學年，7 個學年命中（108、109、110、111、112、113、114）· 共 12 題 · 反例 0 題</span></p></li>
+<li><p>程式題會要求找錯、指出位置並修正，或比較不同寫法是否符合要求。<span class="claim-summary">查過 10 個學年，4 個學年命中（110、112、114、115）· 共 8 題 · 反例 0 題</span></p></li>
+<li><p>判斷題要看清哪些結果才需附理由、證明或反例。<span class="claim-summary">查過 10 個學年，10 個學年命中（106、107、108、109、110、111、112、113、114、115）· 共 42 題 · 反例 0 題</span></p></li>
+</ul></div></section><section id="priority"><h2>準備優先序</h2><ul class="school-bars"><li><div><strong>資料結構</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:14.315436%"></span></span><span>14.3%</span></div></li><li><div><strong>演算法</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:18.419463%"></span></span><span>18.4%</span></div></li><li><div><strong>計算機組織</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:16.993289%"></span></span><span>17.0%</span></div></li><li><div><strong>作業系統</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:15.117450%"></span></span><span>15.1%</span></div></li><li><div><strong>離散數學</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:16.785235%"></span></span><span>16.8%</span></div></li><li><div><strong>線性代數</strong><small>10 考次 · 充足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:16.157718%"></span></span><span>16.2%</span></div></li><li><div><strong>程式設計</strong><small>0 考次 · 不足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:0.667785%"></span></span><span>0.7%</span></div></li><li><div><strong>計算機網路</strong><small>0 考次 · 不足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:0.000000%"></span></span><span>收錄卷未見</span></div></li><li><div><strong>資訊安全</strong><small>3 考次 · 不足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:1.140940%"></span></span><span>1.1%</span></div></li><li><div><strong>機率</strong><small>2 考次 · 不足</small></div><div class="school-bar-line"><span class="school-bar-track"><span class="school-bar-fill " style="width:0.402685%"></span></span><span>0.4%</span></div></li></ul><details class="reading school-details"><summary>本站必考考點</summary><div class="school-details-body"><ul><li>堆積與優先佇列（含 min-max、d-heap、leftist、binomial、Fibonacci heap） <span class="muted small">8/10 考次</span></li><li>比較式排序（插入、選擇、泡沫、合併、快速、堆積、Shell）與穩定性 <span class="muted small">4/10 考次</span></li><li>單源最短路徑（Dijkstra、Bellman-Ford、DAG） <span class="muted small">9/10 考次</span></li><li>最小生成樹（Kruskal、Prim、Borůvka） <span class="muted small">10/10 考次</span></li><li>P、NP、NP 完全、歸約 <span class="muted small">7/10 考次</span></li><li>遞迴式求解（主定理、代換法、遞迴樹） <span class="muted small">6/10 考次</span></li><li>管線化與危障（資料、控制、結構）、forwarding、stall <span class="muted small">10/10 考次</span></li><li>快取基本（映射方式、位址切分、命中率、AMAT、寫入策略、替換） <span class="muted small">10/10 考次</span></li><li>效能指標（CPI、MIPS、執行時間）與 Amdahl 定律 <span class="muted small">9/10 考次</span></li><li>連續配置、分段、分頁、分頁表結構 <span class="muted small">9/10 考次</span></li><li>排程演算法（FCFS、SJF、SRTF、RR、優先權、多層佇列）與計算 <span class="muted small">9/10 考次</span></li><li>行程狀態、PCB、行程建立（fork）與 IPC <span class="muted small">9/10 考次</span></li><li>需求分頁、缺頁處理、有效存取時間、工作集與 thrashing <span class="muted small">5/10 考次</span></li><li>檔案系統實作（配置方式、目錄、空閒空間管理） <span class="muted small">9/10 考次</span></li><li>基本計數、排列組合、鴿籠原理 <span class="muted small">7/10 考次</span></li><li>遞迴關係求解 <span class="muted small">7/10 考次</span></li><li>整除、同餘、GCD、模反元素、中國餘數定理 <span class="muted small">7/10 考次</span></li><li>命題邏輯與述詞邏輯 <span class="muted small">8/10 考次</span></li><li>關係、等價關係、偏序、Hasse 圖、格 <span class="muted small">8/10 考次</span></li><li>投影與最小平方法 <span class="muted small">7/10 考次</span></li><li>秩、零空間、四大基本子空間 <span class="muted small">7/10 考次</span></li><li>特徵值與特徵向量 <span class="muted small">5/10 考次</span></li></ul></div></details><div class="markdown"><ol start="1">
+<li><p><strong>本站必考中優先練的項目</strong>（其餘見收合清單）：管線化、快取基本、最小生成樹都是 10/10；單源最短路徑、效能指標、記憶體配置、排程、行程、檔案系統實作都是 9/10；堆積、命題邏輯與述詞邏輯、關係都是 8/10。</p></li>
+<li><p><strong>本校偏高的考點</strong>：網路流與最小割 9/10、浮點數及整數表示與運算各 8/10、指令集架構 8/10、紅黑樹 7/10、B 樹與 B+ 樹及分治法各 6/10。</p></li>
+<li><p><strong>重現題型</strong>：先練分頁、快取與同步這三種計組與系統的計算，再練線代的投影與真偽判斷，最後是結構追蹤與動態規劃。</p></li>
+</ol>
+<p>線性代數占本校配分 16.2%，本站各校平均 12.2%，比重不低，不宜放到最後。</p></div></section><section id="strategy"><h2>作答策略</h2><div class="markdown"><ul>
+<li><p><strong>時間與計分</strong>：30 卷都沒有載明考試時間，本頁不給配速。計算機系統卷第一段逐項計分，第二段整組全對才給分。其他卷別依各段說明，未寫明的計分或扣分方式列為未載明。</p></li>
+<li><p><strong>複選</strong>：先做有把握的判斷，再複查標記處；作答前先看該段是否要求全對、有無明訂倒扣。</p></li>
+<li><p><strong>離散數學與線性代數</strong>：部分試卷要求依題序作答，先寫答案再寫推導。<span class="claim-summary">查過 10 個學年，4 個學年命中（106、107、112、113）· 共 4 卷 · 反例 0 卷</span></p></li>
+</ul></div></section><section id="similar"><h2>相似學校</h2><div class="school-card-grid"><article class="info-card school-chart"><h3>政大</h3><dl class="school-metrics"><dt>考點相關</dt><dd>0.66</dd><dt>作答形式總變差</dt><dd>0.52</dd><dt>科目配分總變差</dt><dd>0.19</dd></dl></article><article class="info-card school-chart"><h3>臺師大</h3><dl class="school-metrics"><dt>考點相關</dt><dd>0.67</dd><dt>作答形式總變差</dt><dd>0.55</dd><dt>科目配分總變差</dt><dd>0.03</dd></dl></article></div><div class="markdown"><p>政大與臺師大符合本站相近條件。兩校和交大共有演算法、資料結構、離散數學、線性代數、作業系統，臺師大另有計組，這些科目的基礎題可以一起練。不能沿用的是作答形式：交大的複選配分最高，兩校的作答形式總變差分別約 0.5 與 0.6，模擬考仍以交大的卷制為準。</p></div></section><details class="reading school-details"><summary>口徑說明</summary><div class="school-details-body"><p>資料範圍為 106、107、108、109、110、111、112、113、114、115 學年已取得且有考點資料的收錄卷。本校 10 學年、30 卷，樣本等級 充足。作答形式及能力依配分加權，題數另列；雙考點依主次權重分配。</p><p>樣本充足 ≥ 8 考次，偏少 ≥ 4 考次，其餘不足。同卷衍生科目以 5 分為門檻。跨卷科目如未列於卷面，偏好以本頁考次為分母。</p><p>偏好須本校 ≥ 8 考次、其他校合計 ≥ 20 考次，至少 3 校各 ≥ 5 考次。偏高須命中 ≥ 4、差距 ≥ 25.0%、平滑倍數 ≥ 1.3；偏低須其他校比例 ≥ 40.0%、差距 ≤ −25.0%、命中 ≤ 3。</p><p>常態題型須 ≥ 8 考次、命中率 ≥ 60.0%，兩期各命中 ≥ 2 次、最近 3 次至少命中 1 次，並查遍有效學年。重現題型 ≥ 3 學年，曾重複 ≥ 2 學年。</p><p>趨勢兩期各 ≥ 4 考次；差 ≥ 4 次列正文，差 3 次列收合明細。相似校須至少 3 個共同核心科，各 ≥ 8 考次，考點相關 ≥ 0.60、科目配分總變差 ≤ 0.25。相關計算納入兩校各 ≥ 3 考次的核心考點。</p></div></details>
+  </main>
+  <footer class="container footer">
+    <span>資工所考古題衝刺站</span>
+    <a href="#top">回頁首 ↑</a>
+  </footer>
+  <script id="page-data" type="application/json">{"schools":{"ccu":"中正","nccu":"政大","nchu":"中興","ncku":"成大","ncu":"中央","nsysu":"中山","nthu":"清大","ntnu":"臺師大","ntu":"臺大","ntut":"北科","nycu":"交大"},"subjects":{"ds":"資料結構","algo":"演算法","co":"計算機組織","os":"作業系統","dm":"離散數學","la":"線性代數","prog":"程式設計","net":"計算機網路","sec":"資訊安全","prob":"機率"},"short":{"ds":"資結","algo":"演算法","co":"計組","os":"作業系統","dm":"離散","la":"線代","prog":"程式","net":"網路","sec":"資安","prob":"機率"},"offered":{"ds":["ccu","nccu","nchu","ncku","ncu","nsysu","nthu","ntnu","ntu","ntut","nycu"],"algo":["ccu","nccu","nchu","ncu","nthu","ntnu","ntu","ntut","nycu"],"co":["ccu","nchu","ncku","ncu","nsysu","nthu","ntnu","ntu","ntut","nycu"],"os":["ccu","nccu","nchu","ncku","ncu","nsysu","nthu","ntnu","ntu","ntut","nycu"],"dm":["ccu","nccu","nchu","ncku","ncu","nsysu","nthu","ntnu","ntu","ntut","nycu"],"la":["ccu","nccu","nchu","ncku","ncu","ntnu","ntu","nycu"],"prog":["ccu","nccu","nchu","ncku","ncu","nsysu","ntnu","ntu","ntut"],"net":["nccu","ncu","ntut"],"sec":["nccu","nchu","ncu","ntnu","ntu","ntut","nycu"],"prob":["nccu","nchu","ncku","nsysu","ntnu","nycu"]}}</script>
+  <script>'use strict';
+
+const byId = id => document.getElementById(id);
+const pageData = JSON.parse(byId('page-data').textContent);
+const HC = {
+  mathQueue: Promise.resolve(),
+  retype(root) {
+    const mathjax = window.MathJax;
+    if (!mathjax?.typesetPromise) {
+      HC.markWide(root);
+      return;
+    }
+    return HC.mathQueue = HC.mathQueue
+      .then(() => mathjax.startup.promise)
+      .then(() => root.isConnected && mathjax.typesetPromise([root]))
+      .then(() => HC.markWide(root))
+      .catch(error => console.error('MathJax 排版失敗', error));
+  },
+  // 量測公式與表格：比容器寬才處理。區塊公式先縮字級（最小 70%）塞進容器，
+  // （手機 55%）仍放不下才加 .is-wide（才會出現捲軸）；其餘一律不捲動。
+  markWide(root = document) {
+    const blockOf = el => {
+      let node = el.parentElement;
+      while (node && getComputedStyle(node).display.startsWith('inline')) node = node.parentElement;
+      return node || document.body;
+    };
+    root.querySelectorAll('mjx-container, .table-scroll, .site-nav').forEach(el => {
+      if (!el.getClientRects().length) return;
+      el.classList.remove('is-wide');
+      const display = el.getAttribute('display') === 'true';
+      const minScale = innerWidth < 600 ? 0.55 : 0.7;
+      if (el.matches('mjx-container')) el.style.fontSize = '';
+      if (el.matches('mjx-container') && !display) {
+        const room = blockOf(el).clientWidth;
+        const width = el.getBoundingClientRect().width;
+        if (width > room + 2 && room / width >= minScale) el.style.fontSize = `${Math.floor(room / width * 98)}%`;
+        el.classList.toggle('is-wide', el.getBoundingClientRect().width > room + 2);
+        return;
+      }
+      if (display && el.scrollWidth > el.clientWidth + 2) {
+        const ratio = el.clientWidth / el.scrollWidth;
+        if (ratio >= minScale) el.style.fontSize = `${Math.floor(ratio * 98)}%`;
+      }
+      el.classList.toggle('is-wide', el.scrollWidth > el.clientWidth + 2);
+    });
+  },
+  saved(key) {
+    try {
+      const value = JSON.parse(localStorage.getItem(key));
+      return new Set(Array.isArray(value) ? value : []);
+    } catch {
+      return new Set();
+    }
+  },
+  save(key, values) {
+    try {
+      localStorage.setItem(key, JSON.stringify([...values]));
+      return true;
+    } catch {
+      return false;
+    }
+  },
+};
+
+let wideTimer;
+window.addEventListener('resize', () => {
+  clearTimeout(wideTimer);
+  wideTimer = setTimeout(() => HC.markWide(), 150);
+});
+window.addEventListener('load', () => {
+  HC.markWide();
+  const nav = document.querySelector('.site-nav.is-wide');
+  const current = nav?.querySelector('[aria-current="page"]');
+  if (current) {
+    nav.scrollLeft = Math.max(0, current.getBoundingClientRect().right - nav.getBoundingClientRect().right + 12);
+  }
+});
+
+function revealMath(details) {
+  const content = details.querySelector(':scope > .lazy-math');
+  if (content) {
+    content.classList.remove('lazy-math');
+    HC.retype(content);
+  }
+}
+
+document.addEventListener('toggle', event => {
+  if (event.target.tagName === 'DETAILS' && event.target.open) {
+    revealMath(event.target);
+    HC.markWide(event.target);
+  }
+}, true);
+
+function revealHash() {
+  let id;
+  try {
+    id = decodeURIComponent(location.hash.slice(1));
+  } catch {
+    return;
+  }
+  const target = byId(id);
+  if (!target) return;
+  const ancestors = [];
+  for (let node = target; node; node = node.parentElement) {
+    if (node.tagName === 'DETAILS') ancestors.unshift(node);
+  }
+  if (ancestors.length) {
+    for (const details of ancestors) {
+      details.open = true;
+      revealMath(details);
+    }
+    requestAnimationFrame(() => {
+      window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top
+        - parseInt(getComputedStyle(target).scrollMarginTop, 10));
+    });
+  }
+}
+
+window.addEventListener('hashchange', revealHash);
+window.addEventListener('load', () => {
+  HC.retype(byId('main'));
+  revealHash();
+}, { once: true });
+
+const schoolKey = 'cs-grad-exam:schools';
+const allSchools = Object.keys(pageData.schools);
+const schoolInputs = [...byId('school-picker').querySelectorAll('input[type="checkbox"]')];
+let pickedSchools = new Set();
+
+HC.selectedSchools = () => pickedSchools.size ? [...pickedSchools] : allSchools;
+HC.schoolCounts = topic => HC.selectedSchools().reduce(([hits, total], school) => {
+  const [schoolHits, schoolTotal] = topic.counts[school] || [0, 0];
+  return [hits + schoolHits, total + schoolTotal];
+}, [0, 0]);
+HC.rankTopics = (topics, fallback = false) => topics.map(topic => {
+  const [hits, total] = HC.schoolCounts(topic);
+  return { ...topic, hits, total, selectedRate: total ? hits / total : fallback ? topic.rate : 0 };
+}).sort((a, b) => b.selectedRate - a.selectedRate || b.points - a.points || a.id.localeCompare(b.id));
+HC.percent = rate => `${Math.round(rate * 100)}%`;
+
+function updateSchools() {
+  const selected = HC.selectedSchools();
+  for (const input of schoolInputs) input.checked = pickedSchools.has(input.value);
+  byId('school-count').textContent = pickedSchools.size && selected.length !== allSchools.length
+    ? (selected.length === 1 ? pageData.schools[selected[0]] : `${selected.length} 校`) : '全部';
+  for (const link of document.querySelectorAll('[data-nav-subject]')) {
+    const hasExam = pageData.offered[link.dataset.navSubject].some(school => selected.includes(school));
+    link.classList.toggle('no-exam', !hasExam);
+    link.title = hasExam ? '' : '所選學校的收錄卷未見此科考次';
+  }
+  document.dispatchEvent(new Event('schoolschange'));
+}
+
+function readSchools() {
+  pickedSchools = new Set([...HC.saved(schoolKey)].filter(school => allSchools.includes(school)));
+  updateSchools();
+}
+
+for (const input of schoolInputs) {
+  input.addEventListener('change', () => {
+    if (input.checked) pickedSchools.add(input.value);
+    else pickedSchools.delete(input.value);
+    HC.save(schoolKey, pickedSchools);
+    updateSchools();
+  });
+}
+byId('schools-reset').addEventListener('click', () => {
+  pickedSchools.clear();
+  HC.save(schoolKey, pickedSchools);
+  updateSchools();
+});
+const picker = byId('school-picker');
+document.addEventListener('click', event => {
+  if (picker.open && !picker.contains(event.target)) picker.open = false;
+});
+picker.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && picker.open) {
+    picker.open = false;
+    picker.querySelector('summary').focus();
+  }
+});
+readSchools();
+
+const reviewKey = 'cs-grad-exam:review-v2';
+const legacyKey = 'cs-grad-exam:wrong-v1';
+const notesKey = 'cs-grad-exam:notes-v2';
+const lastKey = 'cs-grad-exam:last-study';
+const dayMs = 86400000;
+
+function readLocal(key, fallback, onReadError = fallback) {
+  let raw;
+  try {
+    raw = localStorage.getItem(key);
+  } catch {
+    return onReadError;
+  }
+  try {
+    return JSON.parse(raw) ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeLocal(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+const readFailed = Symbol('localStorage read failed');
+const unsavedReview = new Map();
+const isSkipped = entry => Number.isFinite(entry?.skipped);
+
+function readReview() {
+  const saved = readLocal(reviewKey, {}, readFailed);
+  const legacy = readLocal(legacyKey, [], readFailed);
+  if (saved === readFailed || legacy === readFailed) return null;
+  const review = Object.assign(Object.create(null), saved && typeof saved === 'object' ? saved : {});
+  const now = Date.now();
+  for (const [id, entry] of Object.entries(review)) {
+    if (!isSkipped(entry) && !Number.isFinite(entry?.added)) {
+      // Older review-v2 entries recorded the scheduled time as `due`.
+      review[id] = { added: Number.isFinite(entry?.due) ? entry.due : now };
+    }
+  }
+  for (const id of Array.isArray(legacy) ? legacy : []) {
+    if (!Object.hasOwn(review, id)) review[id] = { added: now };
+  }
+  return review;
+}
+
+let storedReview = readReview() ?? Object.create(null);
+let notes = Object.assign(Object.create(null), readLocal(notesKey, {}));
+let last = readLocal(lastKey, null);
+
+function reviewEntry(id) {
+  return unsavedReview.has(id) ? unsavedReview.get(id) : storedReview[id] ?? null;
+}
+
+function reviewIds() {
+  return [...new Set([...Object.keys(storedReview), ...unsavedReview.keys()])];
+}
+
+function refreshStoredReview() {
+  const latest = readReview();
+  if (latest === null) return false;
+  storedReview = latest;
+  return true;
+}
+
+HC.review = id => {
+  const entry = reviewEntry(id);
+  return isSkipped(entry) ? null : entry;
+};
+HC.skipped = id => isSkipped(reviewEntry(id));
+HC.wrongCount = () => reviewIds().filter(id => HC.review(id)).length;
+HC.note = id => notes[id] || '';
+HC.saveNote = (id, value) => {
+  notes = Object.assign(Object.create(null), readLocal(notesKey, notes), { [id]: value });
+  return writeLocal(notesKey, notes);
+};
+HC.lastStudy = () => last;
+HC.remember = (href, label) => {
+  last = { href, label };
+  writeLocal(lastKey, last);
+};
+function saveReviewEntry(id, { entry, saved = entry }, canRead) {
+  const next = Object.assign(Object.create(null), storedReview);
+  if (saved) next[id] = saved;
+  else delete next[id];
+  if (!canRead || !writeLocal(reviewKey, next)) {
+    unsavedReview.set(id, entry);
+    return false;
+  }
+  storedReview = next;
+  unsavedReview.delete(id);
+  // Undo can restore a page-only value over the restored saved value.
+  if (entry?.added !== saved?.added || entry?.skipped !== saved?.skipped) unsavedReview.set(id, entry);
+  try { localStorage.removeItem(legacyKey); } catch { /* Storage can be blocked. */ }
+  return true;
+}
+
+function updateReview(id, change) {
+  const update = () => {
+    if (id === undefined) refreshStoredReview();
+    const targets = id === undefined ? reviewIds().filter(HC.skipped) : [id];
+    const ids = [];
+    let stored = true;
+    for (const target of targets) {
+      const canRead = refreshStoredReview();
+      const next = change({
+        entry: reviewEntry(target),
+        saved: storedReview[target] ?? null,
+        pending: unsavedReview.has(target),
+      });
+      if (!next) continue;
+      if (!saveReviewEntry(target, next, canRead)) stored = false;
+      ids.push(target);
+    }
+    document.dispatchEvent(new CustomEvent('reviewchange', { detail: { ids } }));
+    return stored;
+  };
+  // Serialize cross-tab updates where the browser provides Web Locks.
+  return navigator.locks ? navigator.locks.request(reviewKey, update).catch(() => update()) : update();
+}
+
+HC.restoreSkipped = id => updateReview(id, ({ entry }) => isSkipped(entry) ? { entry: null } : null);
+
+const reviewControls = new WeakMap();
+const reviewWarning = '此瀏覽器目前無法保存';
+HC.reviewButtons = (root, id) => {
+  const wrong = el('button', '答錯', 'btn');
+  const correct = el('button', '已熟', 'btn');
+  const skip = el('button', '略過混題', 'btn');
+  const feedbackRow = el('span', undefined, 'review-feedback');
+  const status = el('span', '', 'small muted');
+  const undoButton = el('button', '復原', 'btn');
+  let undo = null;
+  let state;
+  status.setAttribute('role', 'status');
+  root.dataset.reviewId = id;
+  feedbackRow.append(status, undoButton);
+  root.replaceChildren(wrong, correct, skip, feedbackRow);
+  for (const button of [wrong, correct, skip, undoButton]) button.type = 'button';
+
+  const feedback = (label, stored) => {
+    status.textContent = stored ? label : [label, reviewWarning].filter(Boolean).join(' · ');
+  };
+  const sync = () => {
+    if (undo && reviewEntry(id)?.skipped !== undo.mark.skipped) undo = null;
+    undoButton.hidden = !undo;
+    const label = HC.skipped(id) ? '已略過混題' : HC.review(id) ? '在錯題本中' : '';
+    if (state === label) return;
+    state = label;
+    wrong.setAttribute('aria-pressed', String(Boolean(HC.review(id))));
+    skip.setAttribute('aria-pressed', String(HC.skipped(id)));
+    feedback(state, true);
+  };
+  wrong.addEventListener('click', async () => {
+    const stored = await updateReview(id, ({ entry }) => ({
+      entry: !entry || isSkipped(entry) ? { added: Date.now() } : entry,
+    }));
+    feedback(state, stored);
+  });
+  correct.addEventListener('click', async () => {
+    const stored = await updateReview(id, () => ({ entry: null }));
+    feedback(state || '已熟', stored);
+  });
+  skip.addEventListener('click', async () => {
+    let transition;
+    const stored = await updateReview(id, previous => {
+      if (isSkipped(previous.entry)) return null;
+      const mark = { skipped: Date.now() };
+      transition = { previous, mark };
+      return { entry: mark };
+    });
+    if (transition && reviewEntry(id) === transition.mark) undo = transition;
+    sync();
+    if (transition) feedback(state, stored);
+  });
+  undoButton.addEventListener('click', async () => {
+    const { previous, mark } = undo;
+    const stored = await updateReview(id, ({ entry, saved, pending }) => entry?.skipped === mark.skipped
+      ? { entry: previous.entry, saved: pending ? saved : previous.saved }
+      : null);
+    sync();
+    feedback(state || '已恢復抽題', stored);
+    skip.focus();
+  });
+  reviewControls.set(root, sync);
+  sync();
+};
+document.querySelectorAll('[data-review-id]').forEach(root => HC.reviewButtons(root, root.dataset.reviewId));
+document.addEventListener('reviewchange', () => {
+  document.querySelectorAll('[data-review-id]').forEach(root => reviewControls.get(root)?.());
+});
+window.addEventListener('storage', event => {
+  if (event.key === schoolKey || event.key === null) readSchools();
+  if (event.key === reviewKey || event.key === legacyKey || event.key === null) {
+    if (refreshStoredReview()) {
+      document.dispatchEvent(new CustomEvent('reviewchange', { detail: { remote: true } }));
+    }
+  }
+  if (event.key === lastKey) {
+    last = readLocal(lastKey, null);
+    document.dispatchEvent(new Event('laststudychange'));
+  }
+});
+
+function el(tag, value, className) {
+  const node = document.createElement(tag);
+  if (value !== undefined) node.textContent = value;
+  if (className) node.className = className;
+  return node;
+}
+
+</script>
+</body>
+</html>

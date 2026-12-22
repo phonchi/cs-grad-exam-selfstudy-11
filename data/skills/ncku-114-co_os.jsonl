@@ -1,0 +1,19 @@
+{"qno": "1(a)", "skill": "concept", "by": "opus"}
+{"qno": "1(b)", "skill": "concept", "by": "opus", "checked_by": "astra"}
+{"qno": "1(c)", "skill": "concept", "by": "opus"}
+{"qno": "2(a)", "skill": "concept", "by": "opus", "note": "依無記憶性判斷，不需實際機率運算"}
+{"qno": "2(b)", "skill": "calc", "by": "opus", "note": "須由分布參數算出期望值再比較；原卷 OCR 缺敘述，依整卷詳解確認"}
+{"qno": "2(c)", "skill": "calc", "by": "opus", "note": "須計算期望值；原卷 OCR 缺敘述，依整卷詳解確認"}
+{"qno": "3(a)", "skill": "concept", "by": "opus"}
+{"qno": "3(b)", "skill": "concept", "by": "opus"}
+{"qno": "3(c)", "skill": "concept", "by": "opus"}
+{"qno": "3(d)", "skill": "concept", "by": "opus"}
+{"qno": "4(a)", "skill": "concept", "by": "opus"}
+{"qno": "4(b)", "skill": "concept", "by": "opus"}
+{"qno": "4(c)", "skill": "concept", "by": "opus"}
+{"qno": "4(d)", "skill": "concept", "by": "opus"}
+{"qno": "4(e)", "skill": "concept", "by": "opus"}
+{"qno": "4(f)", "skill": "calc", "by": "opus", "note": "須由立即值位數推算可達範圍"}
+{"qno": "5(a)", "skill": "concept", "by": "opus"}
+{"qno": "5(b)", "skill": "concept", "by": "opus"}
+{"qno": "5(d)", "skill": "concept", "by": "opus"}

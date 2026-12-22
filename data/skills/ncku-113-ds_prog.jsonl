@@ -1,0 +1,18 @@
+{"qno": "1(i)", "skill": "calc", "by": "opus", "note": "須模擬插入"}
+{"qno": "1(ii)", "skill": "calc", "by": "opus", "note": "須在給定樹上找出替代節點"}
+{"qno": "2(i)", "skill": "calc", "by": "opus", "note": "須模擬建堆"}
+{"qno": "2(ii)", "skill": "calc", "by": "opus", "note": "須模擬建堆", "checked_by": "astra"}
+{"qno": "2(iii)", "skill": "calc", "by": "opus", "note": "須模擬建堆與刪除"}
+{"qno": "3(i)", "skill": "calc", "by": "opus", "note": "須重建樹再走訪"}
+{"qno": "3(ii)", "skill": "calc", "by": "opus", "note": "須重建樹再走訪"}
+{"qno": "4(i)", "skill": "calc", "by": "opus", "note": "須在給定圖上檢查走訪序列"}
+{"qno": "4(ii)", "skill": "calc", "by": "opus", "note": "須在給定圖上求生成樹"}
+{"qno": "5(i)", "skill": "calc", "by": "opus", "note": "須計算雜湊並查表", "checked_by": "astra"}
+{"qno": "5(ii)", "skill": "calc", "by": "opus", "note": "須代入最佳雜湊數公式"}
+{"qno": "6", "skill": "calc", "by": "opus", "note": "須模擬刪除與合併"}
+{"qno": "7", "skill": "calc", "by": "opus", "note": "須模擬多次操作", "checked_by": "astra"}
+{"qno": "8", "skill": "calc", "by": "opus", "note": "須模擬插入與重新著色"}
+{"qno": "9", "skill": "calc", "by": "opus", "note": "須模擬插入或刪除"}
+{"qno": "10", "skill": "calc", "by": "opus", "note": "須實際轉換結構後比對", "checked_by": "astra"}
+{"qno": "13", "skill": "code", "by": "opus", "note": "須寫出可計算下一狀態的演算法步驟。", "prev": "concept", "checked_by": "astra"}
+{"qno": "14", "skill": "concept", "by": "opus", "note": "寫出比較排序下界並說明理由"}

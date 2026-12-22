@@ -1,0 +1,14 @@
+{"qno": "1(I)", "skill": "calc", "by": "opus", "note": "須依狀態機轉移計數"}
+{"qno": "1(II)", "skill": "calc", "by": "opus", "note": "須依狀態機轉移計數", "checked_by": "astra"}
+{"qno": "2", "skill": "calc", "by": "opus", "note": "須在上下限下計數"}
+{"qno": "3", "skill": "calc", "by": "opus"}
+{"qno": "4", "skill": "calc", "by": "opus", "note": "須求解或代入檢驗遞迴式"}
+{"qno": "5", "skill": "concept", "by": "opus", "note": "依秩與解的關係判斷"}
+{"qno": "6", "skill": "concept", "by": "opus", "note": "依行列式性質判斷可逆條件"}
+{"qno": "7", "skill": "concept", "by": "opus"}
+{"qno": "8", "skill": "calc", "by": "opus", "note": "須對給定矩陣求特徵值與特徵空間"}
+{"qno": "9(a)", "skill": "concept", "by": "opus"}
+{"qno": "9(b)", "skill": "concept", "by": "opus"}
+{"qno": "9(c)", "skill": "concept", "by": "opus"}
+{"qno": "9(d)", "skill": "concept", "by": "opus"}
+{"qno": "9(e)", "skill": "concept", "by": "opus", "checked_by": "astra"}

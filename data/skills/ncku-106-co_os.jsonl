@@ -1,0 +1,13 @@
+{"qno": "1(1)", "skill": "concept", "by": "opus", "note": "依位址轉譯架構辨識名稱"}
+{"qno": "1(2)", "skill": "concept", "by": "opus", "note": "依位址轉譯架構辨識名稱"}
+{"qno": "1(3)", "skill": "concept", "by": "opus", "note": "依位址轉譯架構辨識名稱"}
+{"qno": "1(4)", "skill": "concept", "by": "opus"}
+{"qno": "1(5)", "skill": "concept", "by": "opus", "checked_by": "astra"}
+{"qno": "2(1)", "skill": "calc", "by": "opus", "note": "須逐對指令分析暫存器相依；原卷 OCR 缺指令序列，依整卷詳解確認"}
+{"qno": "2(2)", "skill": "calc", "by": "opus", "note": "須逐指令推算管線停滯"}
+{"qno": "2(3)", "skill": "calc", "by": "opus", "note": "須依管線時序判斷停滯並安排順序"}
+{"qno": "3(1)", "skill": "concept", "by": "opus"}
+{"qno": "3(2)", "skill": "concept", "by": "opus"}
+{"qno": "3(3)", "skill": "concept", "by": "opus"}
+{"qno": "4", "skill": "concept", "by": "opus", "note": "比較兩種通訊模型的特性"}
+{"qno": "5", "skill": "concept", "by": "opus", "note": "說明成因、偵測與處理"}
