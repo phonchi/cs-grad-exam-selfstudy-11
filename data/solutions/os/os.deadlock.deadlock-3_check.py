@@ -27,4 +27,19 @@ assert history == [(1, 11, 5, 2), (2, 11, 5, 2), (2, 11, 6, 4),
                    (2, 11, 7, 8), (3, 14, 12, 12)]
 assert round_ends == [(2, 11, 5, 2), (3, 14, 12, 12)]
 assert work == tuple(a + sum(col) for a, col in zip(available, zip(*allocation)))
+
+# 圖上的數字要和答案一致
+import sys; sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[3] / "tools/site"))
+from figure_blocks import blocks
+figs = blocks(__file__.replace("_check.py", ".md"), "解答")
+rows = figs[0][2]
+cells = lambda row: [c.strip() for c in row.split("|")[1].split(",")]
+done = {}
+for r in rows:
+    for i, c in enumerate(cells(r)):
+        if c.endswith("*"):
+            done[int(c[1])] = i
+assert [done[k] for k in sorted(done)] == sequence
+assert [c for c in cells(rows[0]) if c.endswith("!")] == ["缺 A!", "缺 A!", "缺 D!"]
+
 print("OK os.deadlock.deadlock-3")

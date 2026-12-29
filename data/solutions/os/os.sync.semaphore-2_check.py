@@ -25,4 +25,14 @@ assert initial == 4
 assert remaining_connections(initial) == reported == 3
 # Alternative interpretation: one connection was already in use initially.
 assert remaining_connections(3) == 2
+
+# 圖上的數字要和答案一致
+import sys; sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[3] / "tools/site"))
+from figure_blocks import blocks
+figs = blocks(__file__.replace("_check.py", ".md"), "解答")
+rows = figs[0][2]
+cells = lambda row: [c.strip() for c in row.split("|")[1].split(",")]
+assert all(int(cells(r)[-1]) == sum(c == "空*" for c in cells(r)) for r in rows)
+assert [int(cells(r)[-1]) for r in rows] == [initial, initial - 1, initial - 2, reported]
+
 print("OK os.sync.semaphore-2")

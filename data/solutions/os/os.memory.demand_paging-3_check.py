@@ -22,4 +22,14 @@ assert maximum == 3
 attempts = maximum + 1  # 初次執行加上每次重新啟動
 assert attempts == 4
 assert count_restarts((1, 2, 3)) == 3
+
+# 圖上的數字要和答案一致
+import sys; sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[3] / "tools/site"))
+from figure_blocks import blocks
+figs = blocks(__file__.replace("_check.py", ".md"), "解答")
+rows = figs[0][2]
+cells = lambda row: [c.strip() for c in row.split("|")[1].split(",")]
+assert len(rows) == attempts and sum(r.count("缺頁") for r in rows) == maximum
+assert all(cells(r).index("缺頁!") == i + 1 for i, r in enumerate(rows[:-1]))
+
 print("OK os.memory.demand_paging-3")

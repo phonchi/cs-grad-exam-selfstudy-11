@@ -10,6 +10,19 @@ source: 國立清華大學 107 學年度 碩士班考試入學試題 計算機�
 
 ## 解答
 
+```fig-seq
+title: CPU 只在頭尾出現，中間由 DMA 搬
+caption: 以讀磁碟為例，由上往下是時間。資料從裝置直接進記憶體，不經過 CPU 的暫存器。
+cols: CPU, DMA, 記憶體, 裝置
+CPU > DMA | 設位址、長度 | n
+CPU | 做別的事 | own
+裝置 > DMA | 資料就緒 | m
+DMA > 記憶體 | 直接寫入 | g
+DMA | 重複到傳完 | shared
+DMA > CPU | 中斷：好了 | r
+CPU | 叫醒行程 | own
+```
+
 例如把磁碟上的一個資料區塊讀入主記憶體，其流程如下。
 
 1. 中央處理器（Central Processing Unit，CPU）透過驅動程式設定 DMA 控制器及裝置，包括讀取命令、資料來源、目的緩衝區的 DMA 位址、傳輸長度與方向。
