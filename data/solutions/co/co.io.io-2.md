@@ -11,8 +11,9 @@ source: 國立成功大學 107 學年度 碩士班招生考試試題 計算機�
 ## 解答
 
 ```fig-graph
-title: 位址落在哪一段，決定送去記憶體還是裝置
+title: 同樣是 lw、sw，**位址落在哪一段**決定送去記憶體還是裝置
 caption: 同樣是 lw、sw。位址對應到控制暫存器時，寫進去就是下命令。
+terms: co/MMIO, co/lw, co/sw, !控制暫存器|control register=寫進去就是對裝置下命令, !狀態暫存器|status register=讀它可以知道裝置做到哪裡, !資料暫存器|data register=要傳的資料放在這裡
 height: 192
 n cpu | 4,66,64,38 | CPU / sw、lw | own
 n dec | 114,66,72,38 | 位址解碼 / 看範圍 | box

@@ -19,8 +19,9 @@ DONE: ...
 ## 解答
 
 ```fig-graph
-title: 從 F0008000 起每條加 4，就排出兩個標籤
+title: 從 F0008000 起**每條加 4**，就排出 ELSE 和 DONE 的位址
 caption: 箭頭畫的是跳躍目標，不代表執行時一定會跳。右邊是 bne：位移從下一條 F0008008 起算，再往下 1 條就是 ELSE。左邊是 j，直接去 DONE。
+terms: !bne|branch if not equal=兩個暫存器不相等就跳, !j|jump=無條件跳到目標, !slt|set less than=前者小於後者就設成 1，否則設成 0, !位移|offset=從分支的下一條起算，要再往下幾條指令, !標籤|label=替某一行程式取的名字，組譯時換成位址
 height: 166
 n a | 86,4,164,26 | F0008000 slt | box
 n b | 86,36,164,26 | F0008004 bne | box

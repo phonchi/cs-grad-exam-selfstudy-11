@@ -11,8 +11,9 @@ source: 國立清華大學 107 學年度 碩士班考試入學試題 計算機�
 ## 解答
 
 ```fig-seq
-title: CPU 只在頭尾出現，中間由 DMA 搬
+title: CPU 只管頭尾，**中間整批由 DMA 搬進記憶體**
 caption: 以讀磁碟為例，由上往下是時間。資料從裝置直接進記憶體，不經過 CPU 的暫存器。
+terms: co/DMA, co/CPU, os/interrupt, !裝置|device=這裡指磁碟這類輸入輸出設備
 cols: CPU, DMA, 記憶體, 裝置
 CPU > DMA | 設位址、長度 | n
 CPU | 做別的事 | own

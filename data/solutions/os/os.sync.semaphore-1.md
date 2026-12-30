@@ -19,15 +19,16 @@ source: 國立成功大學 110 學年度 碩士班招生考試試題 計算機�
 ## 解答
 
 ```fig-seq
-title: PUT 等掃描讀完才進來，日誌落盤才回覆
-caption: 掃描全程拿著讀鎖，所以不會讀到改一半的資料。PUT 先寫日誌再改資料，斷電也救得回來。
+title: PUT 等掃描讀完才進來，**日誌寫進磁碟才回覆**
+caption: 掃描全程拿著讀鎖，所以不會讀到改一半的資料；斜線是 PUT 在等。PUT 先寫日誌再改資料，斷電也救得回來。
+terms: os/readers-writers problem, os/WAL, !SCAN|範圍掃描=一次讀出一段範圍的鍵值, !PUT|寫入=把一個鍵的值換成新的, !讀鎖、寫鎖|讀寫鎖 read-write lock=讀鎖可以很多人一起拿，寫鎖只能一個人拿, !寫進磁碟|寫進磁碟=資料真的寫進磁碟，斷電也不會不見
 cols: SCAN, PUT, 日誌
 SCAN | 拿讀鎖 / 讀完整段 | own
 PUT | 等讀者放鎖 | ready
 SCAN > PUT | 放掉讀鎖 | n
 PUT | 取得寫鎖 | own
 PUT > 日誌 | 鍵、新值、提交 | n
-日誌 > PUT | 已經落盤 | g
+日誌 > PUT | 已寫進磁碟 | g
 PUT | 改資料和索引 / 放寫鎖並回覆 | own
 ```
 

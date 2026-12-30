@@ -21,16 +21,18 @@ source: 國立清華大學 107 學年度 碩士班考試入學試題 計算機�
 ## 解答
 
 ```fig-gantt
-title: 不搶占的兩種：每個行程只上台一次
-caption: SJF 看誰短，優先權看誰數字小，順序完全不同，但都在 42 結束。
+title: 不搶占的兩種：每個行程**只上台一次**，順序卻完全不同
+caption: SJF 看誰短，優先權看誰數字小，兩種都在 42 結束。
+terms: os/SJF=要用 CPU 的時間最短的先做, os/priority scheduling, os/preemptive
 unit: 毫秒
 SJF | P3 0-5, P5 5-12, P2 12-20, P4 20-30, P1 30-42
 優先權 | P2 0-8, P1 8-20, P5 20-27, P3 27-32, P4 32-42
 ```
 
 ```fig-gantt
-title: RR：做滿 5 就換人，沒做完的回隊尾
+title: RR 每人**做滿 5 就換人**，最長的 P1 拖到 42 才做完
 caption: 單位是毫秒。P3 只要 5，一次就做完。P2、P5、P1 最後一次都不到 5，做完馬上換人。
+terms: os/RR, os/time slice, os/ready queue
 | P1 0-5, P2 5-10, P3 10-15, P4 15-20, P5 20-25, P1 25-30, P2 30-33, P4 33-38, P5 38-40, P1 40-42
 ```
 

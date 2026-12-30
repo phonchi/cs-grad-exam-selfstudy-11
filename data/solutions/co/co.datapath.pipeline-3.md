@@ -21,8 +21,9 @@ source: 國立成功大學 112 學年度 碩士班招生考試試題 計算機�
 ## 解答
 
 ```fig-graph
-title: 大家共用一個時脈，要等最慢的 MEM
+title: 時脈要配合**最慢的 MEM，每一階都給 200 ps**
 caption: 寬度照延遲畫，單位是 ps。先做完的階段在虛線那段空等下一個時脈邊緣。
+terms: co/clock cycle, co/IF, co/ID, co/EX, co/MEM, co/WB
 height: 172
 t 44,14 | 0 | mute
 t 284,14 | 200 | red
